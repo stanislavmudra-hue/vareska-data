@@ -1,38 +1,38 @@
 {
  "market": "at",
  "currency": "EUR",
- "date": "2026-11-28",
- "generatedAt": "2026-11-28T09:41:31Z",
- "status": "ok",
+ "date": "2026-11-29",
+ "generatedAt": "2026-11-29T09:46:25Z",
+ "status": "warning",
  "ok": true,
  "run": {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "startedAt": null,
-  "finishedAt": "2026-11-28T09:41:31Z",
+  "finishedAt": "2026-11-29T09:46:25Z",
   "durationSec": null,
-  "offers": 193,
-  "deals": 12,
-  "priced": 24,
-  "matched": 12,
-  "review": 63,
-  "unmatched": 116,
+  "offers": 230,
+  "deals": 8,
+  "priced": 23,
+  "matched": 8,
+  "review": 71,
+  "unmatched": 146,
   "ok": true
  },
- "lastSuccessfulRun": "2026-11-28",
- "pricesUpdated": "2026-11-28",
+ "lastSuccessfulRun": "2026-11-29",
+ "pricesUpdated": "2026-11-29",
  "sources": {
   "lidl_at": {
    "label": "lidl_at",
    "ok": true,
    "skipped": false,
-   "items": 193,
-   "matched": 12,
+   "items": 230,
+   "matched": 8,
    "requests": 16,
-   "durationSec": 15.5,
+   "durationSec": 16.0,
    "error": null,
    "robots": null,
    "notes": [
-    "16 categories, 193 products"
+    "18 categories, 230 products"
    ],
    "tier": "primary",
    "fetchedAt": null
@@ -68,9 +68,9 @@
    "notFetched": true
   },
   "lidl": {
-   "priced": 24,
-   "deals": 12,
-   "rowsToday": 12,
+   "priced": 23,
+   "deals": 8,
+   "rowsToday": 8,
    "missingToday": false,
    "notFetched": false
   },
@@ -97,44 +97,16 @@
   "penny",
   "mpreis"
  ],
- "stale": 17,
- "dropped": 0,
- "warnings": [],
+ "stale": 23,
+ "dropped": 1,
+ "warnings": [
+  "1 stale price(s) dropped (> 21 days)"
+ ],
  "validation": {
   "ok": true,
   "errors": []
  },
  "recentRuns": [
-  {
-   "date": "2026-11-12",
-   "market": "at",
-   "generatedAt": "2026-11-12T09:04:48Z",
-   "durationSec": null,
-   "status": "warning",
-   "ok": true,
-   "offers": 167,
-   "perSource": {
-    "lidl_at": 167
-   },
-   "matched": 8,
-   "review": 60,
-   "unmatched": 96,
-   "deals": 8,
-   "priced": 29,
-   "pairsPriced": 29,
-   "perStore": {
-    "billa": 0,
-    "spar": 0,
-    "interspar": 0,
-    "hofer": 0,
-    "lidl": 29,
-    "penny": 0,
-    "mpreis": 0
-   },
-   "stale": 25,
-   "dropped": 2,
-   "warnings": 1
-  },
   {
    "date": "2026-11-16",
    "market": "at",
@@ -524,6 +496,36 @@
    "stale": 17,
    "dropped": 0,
    "warnings": 0
+  },
+  {
+   "date": "2026-11-29",
+   "market": "at",
+   "generatedAt": "2026-11-29T09:46:25Z",
+   "durationSec": null,
+   "status": "warning",
+   "ok": true,
+   "offers": 230,
+   "perSource": {
+    "lidl_at": 230
+   },
+   "matched": 8,
+   "review": 71,
+   "unmatched": 146,
+   "deals": 8,
+   "priced": 23,
+   "pairsPriced": 23,
+   "perStore": {
+    "billa": 0,
+    "spar": 0,
+    "interspar": 0,
+    "hofer": 0,
+    "lidl": 23,
+    "penny": 0,
+    "mpreis": 0
+   },
+   "stale": 23,
+   "dropped": 1,
+   "warnings": 1
   }
  ]
 }
