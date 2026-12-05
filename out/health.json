@@ -2,8 +2,8 @@
  "v": 1,
  "market": "cz",
  "currency": "CZK",
- "run": "2026-12-04T02:44:21+00:00",
- "today": "2026-12-04",
+ "run": "2026-12-05T10:00:08+00:00",
+ "today": "2026-12-05",
  "sources": {
   "globus": {
    "source": "globus",
@@ -14,7 +14,7 @@
     "globus": 1395
    },
    "requests": 15,
-   "elapsed_s": 41.9,
+   "elapsed_s": 38.5,
    "notes": [
     "house 4005: totalCount=1370, offers=1395"
    ],
@@ -24,15 +24,15 @@
   "lidl": {
    "source": "lidl",
    "ok": true,
-   "count": 79,
+   "count": 78,
    "error": null,
    "stores": {
-    "lidl": 79
+    "lidl": 78
    },
-   "requests": 14,
-   "elapsed_s": 13.3,
+   "requests": 15,
+   "elapsed_s": 14.2,
    "notes": [
-    "15 categories, 79 products"
+    "16 categories, 78 products"
    ],
    "tier": "primary",
    "market": "cz"
@@ -62,7 +62,7 @@
     "albert": 986
    },
    "requests": 6,
-   "elapsed_s": 5.2,
+   "elapsed_s": 6.2,
    "notes": [
     "Albert - 49HM_akcni_letak (2026-12-02..2026-12-08): 31 spreads, 520 offers",
     "Albert - 49HM_akcni_katalog_xmass (2026-12-02..2026-12-24): 17 spreads, 60 offers",
@@ -80,7 +80,7 @@
     "billa": 358
    },
    "requests": 5,
-   "elapsed_s": 4.3,
+   "elapsed_s": 3.9,
    "notes": [
     "velky-letak-2-12-8-12-2026: 23 spreads, 318 offers",
     "maly-letak-2-12-8-12-2026: 6 spreads, 40 offers"
@@ -95,7 +95,7 @@
    "error": null,
    "stores": {},
    "requests": 2,
-   "elapsed_s": 2.3,
+   "elapsed_s": 1.7,
    "notes": [
     "02.12.2026 - 08.12.2026: 2026-12-02..2026-12-08",
     "02.12.2026 - 08.12.2026: 2026-12-02..2026-12-08",
@@ -137,21 +137,21 @@
   "kupi": {
    "source": "kupi",
    "ok": true,
-   "count": 802,
+   "count": 861,
    "error": null,
    "stores": {
-    "billa": 169,
-    "globus": 97,
-    "albert": 198,
-    "penny": 112,
-    "tesco": 99,
-    "kaufland": 87,
-    "lidl": 40
+    "billa": 168,
+    "globus": 95,
+    "albert": 195,
+    "penny": 111,
+    "tesco": 97,
+    "kaufland": 83,
+    "lidl": 112
    },
    "requests": 171,
-   "elapsed_s": 172.2,
+   "elapsed_s": 172.0,
    "notes": [
-    "170 terms, 0 failed, 802 offers"
+    "170 terms, 0 failed, 861 offers"
    ],
    "tier": "fallback",
    "market": "cz"
@@ -167,9 +167,9 @@
    "cf_mitigated": null
   },
   "www.lidl.cz": {
-   "requests": 14,
+   "requests": 15,
    "statuses": {
-    "200": 14
+    "200": 15
    },
    "server": "myracloud",
    "cf_mitigated": null
@@ -425,6 +425,6 @@
   }
  ],
  "notFetched": [],
- "requests_made": 215,
+ "requests_made": 216,
  "cache_hits": 0
 }

@@ -1,25 +1,25 @@
 {
  "market": "cz",
  "currency": "CZK",
- "date": "2026-12-04",
- "generatedAt": "2026-12-04T02:49:05Z",
+ "date": "2026-12-05",
+ "generatedAt": "2026-12-05T10:04:54Z",
  "status": "ok",
  "ok": true,
  "run": {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "startedAt": null,
-  "finishedAt": "2026-12-04T02:49:05Z",
+  "finishedAt": "2026-12-05T10:04:54Z",
   "durationSec": null,
-  "offers": 3661,
-  "deals": 852,
+  "offers": 3719,
+  "deals": 910,
   "priced": 302,
-  "matched": 1155,
-  "review": 623,
-  "unmatched": 1104,
+  "matched": 1220,
+  "review": 630,
+  "unmatched": 1107,
   "ok": true
  },
- "lastSuccessfulRun": "2026-12-04",
- "pricesUpdated": "2026-12-04",
+ "lastSuccessfulRun": "2026-12-05",
+ "pricesUpdated": "2026-12-05",
  "sources": {
   "albert-text": {
    "label": "albert-text",
@@ -28,7 +28,7 @@
    "items": 986,
    "matched": 163,
    "requests": 6,
-   "durationSec": 5.2,
+   "durationSec": 6.2,
    "error": null,
    "robots": null,
    "notes": [
@@ -46,7 +46,7 @@
    "items": 358,
    "matched": 70,
    "requests": 5,
-   "durationSec": 4.3,
+   "durationSec": 3.9,
    "error": null,
    "robots": null,
    "notes": [
@@ -63,7 +63,7 @@
    "items": 1395,
    "matched": 136,
    "requests": 15,
-   "durationSec": 41.9,
+   "durationSec": 38.5,
    "error": null,
    "robots": null,
    "notes": [
@@ -79,7 +79,7 @@
    "items": 0,
    "matched": null,
    "requests": 2,
-   "durationSec": 2.3,
+   "durationSec": 1.7,
    "error": null,
    "robots": null,
    "notes": [
@@ -95,14 +95,14 @@
    "label": "kupi",
    "ok": true,
    "skipped": false,
-   "items": 802,
-   "matched": 744,
+   "items": 861,
+   "matched": 803,
    "requests": 171,
-   "durationSec": 172.2,
+   "durationSec": 172.0,
    "error": null,
    "robots": null,
    "notes": [
-    "170 terms, 0 failed, 802 offers"
+    "170 terms, 0 failed, 861 offers"
    ],
    "tier": "fallback",
    "fetchedAt": null
@@ -111,14 +111,14 @@
    "label": "lidl",
    "ok": true,
    "skipped": false,
-   "items": 79,
-   "matched": 27,
-   "requests": 14,
-   "durationSec": 13.3,
+   "items": 78,
+   "matched": 33,
+   "requests": 15,
+   "durationSec": 14.2,
    "error": null,
    "robots": null,
    "notes": [
-    "15 categories, 79 products"
+    "16 categories, 78 products"
    ],
    "tier": "primary",
    "fetchedAt": null
@@ -144,55 +144,55 @@
   "albert": {
    "priced": 202,
    "deals": 225,
-   "rowsToday": 346,
+   "rowsToday": 344,
    "missingToday": false,
    "notFetched": false
   },
   "lidl": {
    "priced": 132,
-   "deals": 65,
-   "rowsToday": 66,
+   "deals": 127,
+   "rowsToday": 143,
    "missingToday": false,
    "notFetched": false
   },
   "kaufland": {
    "priced": 117,
-   "deals": 72,
-   "rowsToday": 82,
+   "deals": 70,
+   "rowsToday": 78,
    "missingToday": false,
    "notFetched": false
   },
   "tesco": {
    "priced": 98,
-   "deals": 84,
-   "rowsToday": 91,
+   "deals": 83,
+   "rowsToday": 89,
    "missingToday": false,
    "notFetched": false
   },
   "billa": {
    "priced": 167,
    "deals": 174,
-   "rowsToday": 234,
+   "rowsToday": 233,
    "missingToday": false,
    "notFetched": false
   },
   "penny": {
    "priced": 128,
    "deals": 107,
-   "rowsToday": 119,
+   "rowsToday": 118,
    "missingToday": false,
    "notFetched": false
   },
   "globus": {
    "priced": 172,
-   "deals": 125,
-   "rowsToday": 217,
+   "deals": 124,
+   "rowsToday": 215,
    "missingToday": false,
    "notFetched": false
   }
  },
  "notFetched": [],
- "stale": 471,
+ "stale": 472,
  "dropped": 0,
  "warnings": [],
  "validation": {
@@ -200,41 +200,6 @@
   "errors": []
  },
  "recentRuns": [
-  {
-   "date": "2026-11-20",
-   "market": "cz",
-   "generatedAt": "2026-11-20T09:34:39Z",
-   "durationSec": null,
-   "status": "ok",
-   "ok": true,
-   "offers": 3706,
-   "perSource": {
-    "albert-text": 948,
-    "billa-text": 371,
-    "globus": 1287,
-    "kupi": 777,
-    "lidl": 272,
-    "penny": 51
-   },
-   "matched": 1217,
-   "review": 633,
-   "unmatched": 1032,
-   "deals": 821,
-   "priced": 304,
-   "pairsPriced": 1010,
-   "perStore": {
-    "albert": 197,
-    "lidl": 144,
-    "kaufland": 116,
-    "tesco": 98,
-    "billa": 159,
-    "penny": 123,
-    "globus": 173
-   },
-   "stale": 428,
-   "dropped": 0,
-   "warnings": 0
-  },
   {
    "date": "2026-11-21",
    "market": "cz",
@@ -682,6 +647,41 @@
     "globus": 172
    },
    "stale": 471,
+   "dropped": 0,
+   "warnings": 0
+  },
+  {
+   "date": "2026-12-05",
+   "market": "cz",
+   "generatedAt": "2026-12-05T10:04:54Z",
+   "durationSec": null,
+   "status": "ok",
+   "ok": true,
+   "offers": 3719,
+   "perSource": {
+    "albert-text": 986,
+    "billa-text": 358,
+    "globus": 1395,
+    "kupi": 861,
+    "lidl": 78,
+    "penny": 41
+   },
+   "matched": 1220,
+   "review": 630,
+   "unmatched": 1107,
+   "deals": 910,
+   "priced": 302,
+   "pairsPriced": 1016,
+   "perStore": {
+    "albert": 202,
+    "lidl": 132,
+    "kaufland": 117,
+    "tesco": 98,
+    "billa": 167,
+    "penny": 128,
+    "globus": 172
+   },
+   "stale": 472,
    "dropped": 0,
    "warnings": 0
   }

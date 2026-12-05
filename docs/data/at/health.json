@@ -1,14 +1,14 @@
 {
  "market": "at",
  "currency": "EUR",
- "date": "2026-12-04",
- "generatedAt": "2026-12-04T02:49:06Z",
- "status": "warning",
+ "date": "2026-12-05",
+ "generatedAt": "2026-12-05T10:04:55Z",
+ "status": "ok",
  "ok": true,
  "run": {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "startedAt": null,
-  "finishedAt": "2026-12-04T02:49:06Z",
+  "finishedAt": "2026-12-05T10:04:55Z",
   "durationSec": null,
   "offers": 189,
   "deals": 4,
@@ -18,8 +18,8 @@
   "unmatched": 125,
   "ok": true
  },
- "lastSuccessfulRun": "2026-12-04",
- "pricesUpdated": "2026-12-04",
+ "lastSuccessfulRun": "2026-12-05",
+ "pricesUpdated": "2026-12-05",
  "sources": {
   "lidl_at": {
    "label": "lidl_at",
@@ -28,7 +28,7 @@
    "items": 189,
    "matched": 4,
    "requests": 15,
-   "durationSec": 14.2,
+   "durationSec": 19.7,
    "error": null,
    "robots": null,
    "notes": [
@@ -98,45 +98,13 @@
   "mpreis"
  ],
  "stale": 22,
- "dropped": 4,
- "warnings": [
-  "4 stale price(s) dropped (> 21 days)"
- ],
+ "dropped": 0,
+ "warnings": [],
  "validation": {
   "ok": true,
   "errors": []
  },
  "recentRuns": [
-  {
-   "date": "2026-11-20",
-   "market": "at",
-   "generatedAt": "2026-11-20T09:34:40Z",
-   "durationSec": null,
-   "status": "ok",
-   "ok": true,
-   "offers": 186,
-   "perSource": {
-    "lidl_at": 186
-   },
-   "matched": 9,
-   "review": 61,
-   "unmatched": 113,
-   "deals": 9,
-   "priced": 26,
-   "pairsPriced": 26,
-   "perStore": {
-    "billa": 0,
-    "spar": 0,
-    "interspar": 0,
-    "hofer": 0,
-    "lidl": 26,
-    "penny": 0,
-    "mpreis": 0
-   },
-   "stale": 24,
-   "dropped": 0,
-   "warnings": 0
-  },
   {
    "date": "2026-11-21",
    "market": "at",
@@ -526,6 +494,36 @@
    "stale": 22,
    "dropped": 4,
    "warnings": 1
+  },
+  {
+   "date": "2026-12-05",
+   "market": "at",
+   "generatedAt": "2026-12-05T10:04:55Z",
+   "durationSec": null,
+   "status": "ok",
+   "ok": true,
+   "offers": 189,
+   "perSource": {
+    "lidl_at": 189
+   },
+   "matched": 4,
+   "review": 54,
+   "unmatched": 125,
+   "deals": 4,
+   "priced": 24,
+   "pairsPriced": 24,
+   "perStore": {
+    "billa": 0,
+    "spar": 0,
+    "interspar": 0,
+    "hofer": 0,
+    "lidl": 24,
+    "penny": 0,
+    "mpreis": 0
+   },
+   "stale": 22,
+   "dropped": 0,
+   "warnings": 0
   }
  ]
 }
