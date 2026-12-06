@@ -2,21 +2,21 @@
  "v": 1,
  "market": "cz",
  "currency": "CZK",
- "run": "2026-12-05T10:00:08+00:00",
- "today": "2026-12-05",
+ "run": "2026-12-06T09:43:43+00:00",
+ "today": "2026-12-06",
  "sources": {
   "globus": {
    "source": "globus",
    "ok": true,
-   "count": 1395,
+   "count": 1295,
    "error": null,
    "stores": {
-    "globus": 1395
+    "globus": 1295
    },
-   "requests": 15,
-   "elapsed_s": 38.5,
+   "requests": 14,
+   "elapsed_s": 33.9,
    "notes": [
-    "house 4005: totalCount=1370, offers=1395"
+    "house 4005: totalCount=1298, offers=1295"
    ],
    "tier": "primary",
    "market": "cz"
@@ -24,15 +24,15 @@
   "lidl": {
    "source": "lidl",
    "ok": true,
-   "count": 78,
+   "count": 77,
    "error": null,
    "stores": {
-    "lidl": 78
+    "lidl": 77
    },
    "requests": 15,
-   "elapsed_s": 14.2,
+   "elapsed_s": 14.5,
    "notes": [
-    "16 categories, 78 products"
+    "16 categories, 77 products"
    ],
    "tier": "primary",
    "market": "cz"
@@ -62,7 +62,7 @@
     "albert": 986
    },
    "requests": 6,
-   "elapsed_s": 6.2,
+   "elapsed_s": 5.6,
    "notes": [
     "Albert - 49HM_akcni_letak (2026-12-02..2026-12-08): 31 spreads, 520 offers",
     "Albert - 49HM_akcni_katalog_xmass (2026-12-02..2026-12-24): 17 spreads, 60 offers",
@@ -80,7 +80,7 @@
     "billa": 358
    },
    "requests": 5,
-   "elapsed_s": 3.9,
+   "elapsed_s": 4.1,
    "notes": [
     "velky-letak-2-12-8-12-2026: 23 spreads, 318 offers",
     "maly-letak-2-12-8-12-2026: 6 spreads, 40 offers"
@@ -98,7 +98,10 @@
    "elapsed_s": 1.7,
    "notes": [
     "02.12.2026 - 08.12.2026: 2026-12-02..2026-12-08",
+    "09.12.2026 - 15.12.2026: 2026-12-09..2026-12-15",
+    "07.12.2026 - 08.12.2026: 2026-12-07..2026-12-08",
     "02.12.2026 - 08.12.2026: 2026-12-02..2026-12-08",
+    "09.12.2026 - 15.12.2026: 2026-12-09..2026-12-15",
     "25.11.2026 - 24.12.2026: 2026-11-25..2026-12-24",
     "metadata only - Kaufland prices come from the kupi provider"
    ],
@@ -114,11 +117,38 @@
     },
     {
      "name": "Kaufland",
+     "title": "09.12.2026 - 15.12.2026",
+     "offer_from": "2026-12-09",
+     "offer_to": "2026-12-15",
+     "published": "2026-12-06",
+     "pdf": "https://assets.leaflets.schwarz/leaflets/pdfs/01a232da-6258-754c-8a17-c00e3aeba77b/Kaufland-09-12-2026-15-12-2026-00.pdf",
+     "subcategory": "KDZ"
+    },
+    {
+     "name": "Kaufland",
+     "title": "07.12.2026 - 08.12.2026",
+     "offer_from": "2026-12-07",
+     "offer_to": "2026-12-08",
+     "published": "2026-12-06",
+     "pdf": "https://assets.leaflets.schwarz/leaflets/pdfs/01a2123c-e098-7539-a9cc-5fa5348f9eee/Kaufland-07-12-2026-08-12-2026-00.pdf",
+     "subcategory": "Leaflet1"
+    },
+    {
+     "name": "Kaufland",
      "title": "02.12.2026 - 08.12.2026",
      "offer_from": "2026-12-02",
      "offer_to": "2026-12-08",
      "published": "2026-11-29",
      "pdf": "https://assets.leaflets.schwarz/leaflets/pdfs/01a21e0a-0626-7a3f-bee7-b0f795be7127/Kaufland-02-12-2026-08-12-2026-00.pdf",
+     "subcategory": "Hyper1"
+    },
+    {
+     "name": "Kaufland",
+     "title": "09.12.2026 - 15.12.2026",
+     "offer_from": "2026-12-09",
+     "offer_to": "2026-12-15",
+     "published": "2026-12-06",
+     "pdf": "https://assets.leaflets.schwarz/leaflets/pdfs/01a24216-8a09-7c63-bb42-8890106e561e/Kaufland-09-12-2026-15-12-2026-00.pdf",
      "subcategory": "Hyper1"
     },
     {
@@ -136,22 +166,14 @@
   },
   "kupi": {
    "source": "kupi",
-   "ok": true,
-   "count": 861,
-   "error": null,
-   "stores": {
-    "billa": 168,
-    "globus": 95,
-    "albert": 195,
-    "penny": 111,
-    "tesco": 97,
-    "kaufland": 83,
-    "lidl": 112
-   },
-   "requests": 171,
-   "elapsed_s": 172.0,
+   "ok": false,
+   "count": 0,
+   "error": "blocked: HTTP 403 bot protection (cloudflare) for https://www.kupi.cz/hledej?f=m%C3%A1slo",
+   "stores": {},
+   "requests": 2,
+   "elapsed_s": 1.1,
    "notes": [
-    "170 terms, 0 failed, 861 offers"
+    "stopped at term maslo: blocked/robots"
    ],
    "tier": "fallback",
    "market": "cz"
@@ -159,9 +181,9 @@
  },
  "hosts": {
   "www.globus.cz": {
-   "requests": 15,
+   "requests": 14,
    "statuses": {
-    "200": 15
+    "200": 14
    },
    "server": "cloudflare",
    "cf_mitigated": null
@@ -226,12 +248,12 @@
    "cf_mitigated": null
   },
   "www.kupi.cz": {
-   "requests": 171,
+   "requests": 2,
    "statuses": {
-    "200": 171
+    "403": 2
    },
    "server": "cloudflare",
-   "cf_mitigated": null
+   "cf_mitigated": "challenge"
   }
  },
  "robots": [
@@ -376,55 +398,14 @@
   },
   {
    "host": "www.kupi.cz",
-   "status": 200,
-   "error": null,
-   "rules": 148,
-   "disallow": [
-    "Disallow: /",
-    "Disallow: /",
-    "Disallow: /",
-    "Disallow: /welcome",
-    "Disallow: /404",
-    "Disallow: /login",
-    "Disallow: /popup/*",
-    "Disallow: /logging",
-    "Disallow: /get-locality-by-gps",
-    "Disallow: /nakupni-listek",
-    "Disallow: /get-mesto",
-    "Disallow: /get-slevy",
-    "Disallow: /get-letaky",
-    "Disallow: /get-akce",
-    "Disallow: /get-znacky",
-    "Disallow: /hlidani",
-    "Disallow: /uzivatel",
-    "Disallow: /oblibene",
-    "Disallow: /oblibene-kategorie",
-    "Disallow: /set-oblibene-letaky",
-    "Disallow: /send",
-    "Disallow: /kupici",
-    "Disallow: /objednavka",
-    "Disallow: /redir/*",
-    "Disallow: /nakup/*",
-    "Disallow: /mailing",
-    "Disallow: /redir.php",
-    "Disallow: /tipy",
-    "Disallow: /letak2/*",
-    "Disallow: /letak-dots/*",
-    "Disallow: /mailing/unsubscribe/*",
-    "Disallow: /magazin/pr-clanky",
-    "Disallow: /magazin/clanek-nahled/*",
-    "Disallow: /uzivatel/autorizace",
-    "Disallow: /prihlasit/facebook",
-    "Disallow: /oauth/*",
-    "Disallow: /odhlasit-se",
-    "Disallow: /prihlasit/facebook/overeni",
-    "Disallow: /prihlasit/facebook/potvrzeni-uctu",
-    "Disallow: /letak/nahled/*"
-   ],
+   "status": 403,
+   "error": "blocked: HTTP 403 bot protection (cloudflare) for https://www.kupi.cz/robots.txt",
+   "rules": 0,
+   "disallow": [],
    "crawl_delay": null
   }
  ],
  "notFetched": [],
- "requests_made": 216,
+ "requests_made": 46,
  "cache_hits": 0
 }
