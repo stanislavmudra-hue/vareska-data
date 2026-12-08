@@ -1,6 +1,31 @@
 {
- "date": "2026-12-07",
+ "date": "2026-12-08",
  "review": [
+  {
+   "ingredientId": "jeleni_maso",
+   "store": "lidl",
+   "source": "lidl_sk",
+   "title": "Jelení guláš",
+   "czkPerKg": 11.65,
+   "price": 6.99,
+   "validFrom": "2026-12-12",
+   "validTo": "2026-12-13",
+   "confidence": 0.839,
+   "status": "review",
+   "club": false,
+   "suggestions": [
+    {
+     "ingredientId": "jeleni_maso",
+     "score": 0.839,
+     "via": "jelení",
+     "nameCs": "jelení maso",
+     "name": "jelenie mäso"
+    }
+   ],
+   "pack": "600 g",
+   "url": "https://www.lidl.sk/q/api/category/c/jedlo-a-napoje/s10068374?assortment=SK&locale=sk_SK&version=v2.0.0&fetchsize=200",
+   "promo": true
+  },
   {
    "ingredientId": "mandarinka",
    "store": "lidl",
@@ -24,6 +49,46 @@
     }
    ],
    "pack": "1 kg",
+   "url": "https://www.lidl.sk/q/api/category/c/jedlo-a-napoje/s10068374?assortment=SK&locale=sk_SK&version=v2.0.0&fetchsize=200",
+   "promo": true
+  },
+  {
+   "ingredientId": "hovezi_nizky_rostenec",
+   "store": "lidl",
+   "source": "lidl_sk",
+   "title": "Angus Striploin Steak",
+   "czkPerKg": 33.96,
+   "price": 8.49,
+   "originalPrice": 9.99,
+   "validFrom": "2026-12-12",
+   "validTo": "2026-12-13",
+   "confidence": 0.836,
+   "status": "review",
+   "club": false,
+   "suggestions": [
+    {
+     "ingredientId": "hovezi_nizky_rostenec",
+     "score": 0.836,
+     "via": "striploin steak",
+     "nameCs": "hovězí nízký roštěnec",
+     "name": "hovädzí nízky roštenec"
+    },
+    {
+     "ingredientId": "hovezi_rostenec",
+     "score": 0.714,
+     "via": "steak",
+     "nameCs": "hovězí roštěná",
+     "name": "hovädzia roštenka"
+    },
+    {
+     "ingredientId": "tbone_steak",
+     "score": 0.678,
+     "via": "steak s kostí",
+     "nameCs": "T-bone steak",
+     "name": "T-bone steak"
+    }
+   ],
+   "pack": "250 g",
    "url": "https://www.lidl.sk/q/api/category/c/jedlo-a-napoje/s10068374?assortment=SK&locale=sk_SK&version=v2.0.0&fetchsize=200",
    "promo": true
   },
@@ -238,6 +303,34 @@
   {
    "store": "lidl",
    "source": "lidl_sk",
+   "title": "Jameson",
+   "czkPerKg": 19.99,
+   "price": 13.99,
+   "originalPrice": 17.99,
+   "validFrom": "2026-12-12",
+   "validTo": "2026-12-13",
+   "confidence": 0.4,
+   "status": "unmatched",
+   "club": false,
+   "suggestions": [
+    {
+     "ingredientId": "jam_hliza",
+     "score": 0.4,
+     "via": "jam",
+     "nameCs": "jam",
+     "name": "jam",
+     "reasons": [
+      "hint-category:vegetable"
+     ]
+    }
+   ],
+   "pack": "0.7 l",
+   "url": "https://www.lidl.sk/q/api/category/c/jedlo-a-napoje/s10068374?assortment=SK&locale=sk_SK&version=v2.0.0&fetchsize=200",
+   "promo": true
+  },
+  {
+   "store": "lidl",
+   "source": "lidl_sk",
    "title": "Koktejlové paradajky kríčkové",
    "czkPerKg": 2.98,
    "price": 1.49,
@@ -275,8 +368,22 @@
    "pack": "1 kg",
    "url": "https://www.lidl.sk/q/api/category/c/jedlo-a-napoje/s10068374?assortment=SK&locale=sk_SK&version=v2.0.0&fetchsize=200",
    "promo": true
+  },
+  {
+   "store": "lidl",
+   "source": "lidl_sk",
+   "title": "Pilsner Urquell",
+   "price": 1.29,
+   "validFrom": "2026-12-12",
+   "validTo": "2026-12-13",
+   "confidence": 0.0,
+   "status": "unmatched",
+   "club": false,
+   "pack": "0.5 l",
+   "url": "https://www.lidl.sk/q/api/category/c/jedlo-a-napoje/s10068374?assortment=SK&locale=sk_SK&version=v2.0.0&fetchsize=200",
+   "promo": true
   }
  ],
- "reviewTotal": 5,
- "unmatchedTotal": 4
+ "reviewTotal": 7,
+ "unmatchedTotal": 6
 }

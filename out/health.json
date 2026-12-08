@@ -2,8 +2,8 @@
  "v": 1,
  "market": "cz",
  "currency": "CZK",
- "run": "2026-12-07T10:50:02+00:00",
- "today": "2026-12-07",
+ "run": "2026-12-08T12:40:21+00:00",
+ "today": "2026-12-08",
  "sources": {
   "globus": {
    "source": "globus",
@@ -14,7 +14,7 @@
     "globus": 1295
    },
    "requests": 14,
-   "elapsed_s": 35.9,
+   "elapsed_s": 31.1,
    "notes": [
     "house 4005: totalCount=1289, offers=1295"
    ],
@@ -24,15 +24,15 @@
   "lidl": {
    "source": "lidl",
    "ok": true,
-   "count": 70,
+   "count": 106,
    "error": null,
    "stores": {
-    "lidl": 70
+    "lidl": 106
    },
-   "requests": 13,
-   "elapsed_s": 12.5,
+   "requests": 15,
+   "elapsed_s": 16.4,
    "notes": [
-    "14 categories, 70 products"
+    "16 categories, 106 products"
    ],
    "tier": "primary",
    "market": "cz"
@@ -40,15 +40,15 @@
   "penny": {
    "source": "penny",
    "ok": true,
-   "count": 41,
+   "count": 73,
    "error": null,
    "stores": {
-    "penny": 41
+    "penny": 73
    },
    "requests": 2,
-   "elapsed_s": 1.3,
+   "elapsed_s": 1.5,
    "notes": [
-    "total=31, offers=41"
+    "total=56, offers=73"
    ],
    "tier": "primary",
    "market": "cz"
@@ -56,17 +56,16 @@
   "albert": {
    "source": "albert",
    "ok": true,
-   "count": 1820,
+   "count": 1762,
    "error": null,
    "stores": {
-    "albert": 1820
+    "albert": 1762
    },
-   "requests": 8,
-   "elapsed_s": 7.6,
+   "requests": 7,
+   "elapsed_s": 6.5,
    "notes": [
     "Albert - 49HM_akcni_letak (2026-12-02..2026-12-08): 31 spreads, 520 offers",
-    "Albert - 49HM_akcni_katalog_xmass (2026-12-02..2026-12-24): 17 spreads, 60 offers",
-    "Albert - 49SM_akcni_letak (2026-12-02..2026-12-08): 27 spreads, 406 offers",
+    "Albert - 49SM_akcni_letak (2026-12-02..2026-12-08): 27 spreads, 408 offers",
     "Albert - 50HM_akcni_letak (2026-12-09..2026-12-15): 32 spreads, 465 offers",
     "Albert - 50SM_akcni_letak (2026-12-09..2026-12-15): 26 spreads, 369 offers"
    ],
@@ -99,7 +98,7 @@
    "error": null,
    "stores": {},
    "requests": 2,
-   "elapsed_s": 2.4,
+   "elapsed_s": 1.8,
    "notes": [
     "02.12.2026 - 08.12.2026: 2026-12-02..2026-12-08",
     "09.12.2026 - 15.12.2026: 2026-12-09..2026-12-15",
@@ -170,14 +169,22 @@
   },
   "kupi": {
    "source": "kupi",
-   "ok": false,
-   "count": 0,
-   "error": "blocked: HTTP 403 bot protection (cloudflare) for https://www.kupi.cz/hledej?f=m%C3%A1slo",
-   "stores": {},
-   "requests": 2,
-   "elapsed_s": 1.0,
+   "ok": true,
+   "count": 1287,
+   "error": null,
+   "stores": {
+    "albert": 315,
+    "billa": 238,
+    "globus": 144,
+    "tesco": 160,
+    "penny": 191,
+    "kaufland": 168,
+    "lidl": 71
+   },
+   "requests": 171,
+   "elapsed_s": 181.3,
    "notes": [
-    "stopped at term maslo: blocked/robots"
+    "170 terms, 0 failed, 1287 offers"
    ],
    "tier": "fallback",
    "market": "cz"
@@ -193,9 +200,9 @@
    "cf_mitigated": null
   },
   "www.lidl.cz": {
-   "requests": 13,
+   "requests": 15,
    "statuses": {
-    "200": 13
+    "200": 15
    },
    "server": "myracloud",
    "cf_mitigated": null
@@ -217,10 +224,10 @@
    "cf_mitigated": null
   },
   "letaky.albert.cz": {
-   "requests": 6,
+   "requests": 5,
    "statuses": {
     "404": 1,
-    "200": 5
+    "200": 4
    },
    "server": "Apache",
    "cf_mitigated": null
@@ -252,12 +259,12 @@
    "cf_mitigated": null
   },
   "www.kupi.cz": {
-   "requests": 2,
+   "requests": 171,
    "statuses": {
-    "403": 2
+    "200": 171
    },
    "server": "cloudflare",
-   "cf_mitigated": "challenge"
+   "cf_mitigated": null
   }
  },
  "robots": [
@@ -402,14 +409,55 @@
   },
   {
    "host": "www.kupi.cz",
-   "status": 403,
-   "error": "blocked: HTTP 403 bot protection (cloudflare) for https://www.kupi.cz/robots.txt",
-   "rules": 0,
-   "disallow": [],
+   "status": 200,
+   "error": null,
+   "rules": 148,
+   "disallow": [
+    "Disallow: /",
+    "Disallow: /",
+    "Disallow: /",
+    "Disallow: /welcome",
+    "Disallow: /404",
+    "Disallow: /login",
+    "Disallow: /popup/*",
+    "Disallow: /logging",
+    "Disallow: /get-locality-by-gps",
+    "Disallow: /nakupni-listek",
+    "Disallow: /get-mesto",
+    "Disallow: /get-slevy",
+    "Disallow: /get-letaky",
+    "Disallow: /get-akce",
+    "Disallow: /get-znacky",
+    "Disallow: /hlidani",
+    "Disallow: /uzivatel",
+    "Disallow: /oblibene",
+    "Disallow: /oblibene-kategorie",
+    "Disallow: /set-oblibene-letaky",
+    "Disallow: /send",
+    "Disallow: /kupici",
+    "Disallow: /objednavka",
+    "Disallow: /redir/*",
+    "Disallow: /nakup/*",
+    "Disallow: /mailing",
+    "Disallow: /redir.php",
+    "Disallow: /tipy",
+    "Disallow: /letak2/*",
+    "Disallow: /letak-dots/*",
+    "Disallow: /mailing/unsubscribe/*",
+    "Disallow: /magazin/pr-clanky",
+    "Disallow: /magazin/clanek-nahled/*",
+    "Disallow: /uzivatel/autorizace",
+    "Disallow: /prihlasit/facebook",
+    "Disallow: /oauth/*",
+    "Disallow: /odhlasit-se",
+    "Disallow: /prihlasit/facebook/overeni",
+    "Disallow: /prihlasit/facebook/potvrzeni-uctu",
+    "Disallow: /letak/nahled/*"
+   ],
    "crawl_delay": null
   }
  ],
  "notFetched": [],
- "requests_made": 48,
+ "requests_made": 218,
  "cache_hits": 0
 }

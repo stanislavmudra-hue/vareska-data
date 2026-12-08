@@ -1,64 +1,62 @@
 {
  "market": "cz",
  "currency": "CZK",
- "date": "2026-12-07",
- "generatedAt": "2026-12-07T10:51:56Z",
+ "date": "2026-12-08",
+ "generatedAt": "2026-12-08T12:45:12Z",
  "startedAt": null,
  "durationSec": null,
- "status": "warning",
+ "status": "ok",
  "ok": true,
- "warnings": [
-  "store 'kaufland' had no matched rows today (carry-forward only)",
-  "store 'tesco' had no matched rows today (carry-forward only)",
-  "source 'kupi' failed: blocked: HTTP 403 bot protection (cloudflare) for https://www.kupi.cz/hledej?f=m%C3%A1slo"
- ],
+ "warnings": [],
  "validation": {
   "ok": true,
   "errors": []
  },
  "offers": {
   "perSource": {
-   "albert-text": 1820,
+   "albert-text": 1762,
    "billa-text": 726,
    "globus": 1295,
-   "lidl": 70,
-   "penny": 41
+   "kupi": 1287,
+   "lidl": 106,
+   "penny": 73
   },
-  "total": 3952,
+  "total": 5249,
   "path": "out/offers.json"
  },
  "matching": {
   "path": "out/matched.json",
-  "generated": "2026-12-07",
-  "matched": 626,
-  "review": 832,
-  "unmatched": 1501,
-  "ignored": 993,
+  "generated": "2026-12-08",
+  "matched": 1878,
+  "review": 889,
+  "unmatched": 1472,
+  "ignored": 1010,
   "byStatus": {
-   "matched": 626
+   "matched": 1878
   },
   "matchedPerSource": {
-   "albert-text": 304,
+   "albert-text": 302,
    "billa-text": 146,
    "globus": 134,
-   "lidl": 27,
-   "penny": 15
+   "kupi": 1220,
+   "lidl": 48,
+   "penny": 28
   },
   "matchedPerStore": {
-   "albert": 304,
-   "lidl": 27,
-   "kaufland": 0,
-   "tesco": 0,
-   "billa": 146,
-   "penny": 15,
-   "globus": 134
+   "albert": 600,
+   "lidl": 118,
+   "kaufland": 161,
+   "tesco": 147,
+   "billa": 377,
+   "penny": 206,
+   "globus": 269
   },
-  "promoRows": 567,
+  "promoRows": 1820,
   "mapperStats": {
-   "matched": 626,
-   "review": 832,
-   "unmatched": 1501,
-   "ignored": 993
+   "matched": 1878,
+   "review": 889,
+   "unmatched": 1472,
+   "ignored": 1010
   }
  },
  "build": {
@@ -68,95 +66,50 @@
   "catalogPath": "catalog/ingredients.json",
   "catalogSize": 1191,
   "skipped": {},
-  "previousUpdated": "2026-12-06",
-  "today": "2026-12-07",
-  "rows": 626,
+  "previousUpdated": "2026-12-07",
+  "today": "2026-12-08",
+  "rows": 1878,
   "rowsPerStore": {
-   "albert": 304,
-   "billa": 146,
-   "globus": 134,
-   "lidl": 27,
-   "penny": 15
+   "albert": 600,
+   "billa": 377,
+   "globus": 269,
+   "kaufland": 161,
+   "lidl": 118,
+   "penny": 206,
+   "tesco": 147
   },
   "rowsPerSource": {
-   "albert-text": 304,
+   "albert-text": 302,
    "billa-text": 146,
    "globus": 134,
-   "lidl": 27,
-   "penny": 15
+   "kupi": 1220,
+   "lidl": 48,
+   "penny": 28
   },
-  "promoRows": 567,
-  "clubRows": 115,
-  "ingredientsPriced": 303,
-  "pairsPriced": 1017,
-  "pairsFresh": 209,
-  "pairsFromPromoOnly": 181,
+  "promoRows": 1820,
+  "clubRows": 298,
+  "ingredientsPriced": 304,
+  "pairsPriced": 1023,
+  "pairsFresh": 512,
+  "pairsFromPromoOnly": 484,
   "storesPriced": {
    "albert": 202,
-   "lidl": 133,
-   "kaufland": 117,
+   "lidl": 138,
+   "kaufland": 118,
    "tesco": 98,
    "billa": 167,
    "penny": 128,
    "globus": 172
   },
-  "deals": 524,
-  "dealsCarried": 144,
+  "deals": 1269,
+  "dealsCarried": 0,
   "stale": [
-   {
-    "ingredientId": "anglicka_slanina",
-    "store": "albert",
-    "czkPerKg": 215.8,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
-    "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "anglicka_slanina",
-    "store": "billa",
-    "czkPerKg": 224.0,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
-    "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "anglicka_slanina",
-    "store": "kaufland",
-    "czkPerKg": 199.0,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
-    "reason": "store_missing"
-   },
    {
     "ingredientId": "anglicka_slanina",
     "store": "lidl",
     "czkPerKg": 249.0,
     "lastSeen": "2026-12-05",
-    "ageDays": 2,
-    "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "anglicka_slanina",
-    "store": "penny",
-    "czkPerKg": 189.4,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
-    "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "anglicka_slanina",
-    "store": "tesco",
-    "czkPerKg": 214.0,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
-    "reason": "store_missing"
-   },
-   {
-    "ingredientId": "arasidy",
-    "store": "billa",
-    "czkPerKg": 241.8,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
+    "ageDays": 3,
     "reason": "not_matched_today"
    },
    {
@@ -164,23 +117,7 @@
     "store": "globus",
     "czkPerKg": 228.0,
     "lastSeen": "2026-12-05",
-    "ageDays": 2,
-    "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "arasidy",
-    "store": "kaufland",
-    "czkPerKg": 219.8,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
-    "reason": "store_missing"
-   },
-   {
-    "ingredientId": "arasidy",
-    "store": "penny",
-    "czkPerKg": 119.5,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
+    "ageDays": 3,
     "reason": "not_matched_today"
    },
    {
@@ -188,15 +125,7 @@
     "store": "tesco",
     "czkPerKg": 84.9,
     "lastSeen": "2026-11-26",
-    "ageDays": 11,
-    "reason": "store_missing"
-   },
-   {
-    "ingredientId": "avokado",
-    "store": "albert",
-    "czkPerKg": 146.8,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
+    "ageDays": 12,
     "reason": "not_matched_today"
    },
    {
@@ -204,7 +133,7 @@
     "store": "billa",
     "czkPerKg": 193.5,
     "lastSeen": "2026-12-05",
-    "ageDays": 2,
+    "ageDays": 3,
     "reason": "not_matched_today"
    },
    {
@@ -212,23 +141,15 @@
     "store": "globus",
     "czkPerKg": 193.5,
     "lastSeen": "2026-12-01",
-    "ageDays": 6,
+    "ageDays": 7,
     "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "avokado",
-    "store": "kaufland",
-    "czkPerKg": 132.1,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
-    "reason": "store_missing"
    },
    {
     "ingredientId": "avokado",
     "store": "lidl",
     "czkPerKg": 99.4,
     "lastSeen": "2026-12-05",
-    "ageDays": 2,
+    "ageDays": 3,
     "reason": "not_matched_today"
    },
    {
@@ -236,31 +157,15 @@
     "store": "penny",
     "czkPerKg": 75.9,
     "lastSeen": "2026-12-01",
-    "ageDays": 6,
+    "ageDays": 7,
     "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "avokado",
-    "store": "tesco",
-    "czkPerKg": 164.1,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
-    "reason": "store_missing"
    },
    {
     "ingredientId": "bageta",
     "store": "lidl",
     "czkPerKg": 299.5,
     "lastSeen": "2026-11-20",
-    "ageDays": 17,
-    "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "balkansky_syr",
-    "store": "billa",
-    "czkPerKg": 149.5,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
+    "ageDays": 18,
     "reason": "not_matched_today"
    },
    {
@@ -268,7 +173,7 @@
     "store": "globus",
     "czkPerKg": 164.5,
     "lastSeen": "2026-11-24",
-    "ageDays": 13,
+    "ageDays": 14,
     "reason": "not_matched_today"
    },
    {
@@ -276,7 +181,7 @@
     "store": "lidl",
     "czkPerKg": 149.5,
     "lastSeen": "2026-12-05",
-    "ageDays": 2,
+    "ageDays": 3,
     "reason": "not_matched_today"
    },
    {
@@ -284,23 +189,15 @@
     "store": "penny",
     "czkPerKg": 174.5,
     "lastSeen": "2026-12-01",
-    "ageDays": 6,
+    "ageDays": 7,
     "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "balkansky_syr",
-    "store": "tesco",
-    "czkPerKg": 260.0,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
-    "reason": "store_missing"
    },
    {
     "ingredientId": "banan",
     "store": "billa",
     "czkPerKg": 21.9,
     "lastSeen": "2026-12-05",
-    "ageDays": 2,
+    "ageDays": 3,
     "reason": "not_matched_today"
    },
    {
@@ -308,7 +205,7 @@
     "store": "globus",
     "czkPerKg": 21.9,
     "lastSeen": "2026-12-01",
-    "ageDays": 6,
+    "ageDays": 7,
     "reason": "not_matched_today"
    },
    {
@@ -316,15 +213,15 @@
     "store": "kaufland",
     "czkPerKg": 20.9,
     "lastSeen": "2026-12-01",
-    "ageDays": 6,
-    "reason": "store_missing"
+    "ageDays": 7,
+    "reason": "not_matched_today"
    },
    {
     "ingredientId": "banan",
     "store": "lidl",
     "czkPerKg": 17.9,
     "lastSeen": "2026-12-06",
-    "ageDays": 1,
+    "ageDays": 2,
     "reason": "not_matched_today"
    },
    {
@@ -332,23 +229,15 @@
     "store": "penny",
     "czkPerKg": 21.9,
     "lastSeen": "2026-12-05",
-    "ageDays": 2,
+    "ageDays": 3,
     "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "banan",
-    "store": "tesco",
-    "czkPerKg": 19.9,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
-    "reason": "store_missing"
    },
    {
     "ingredientId": "batat",
     "store": "albert",
     "czkPerKg": 39.9,
     "lastSeen": "2026-12-01",
-    "ageDays": 6,
+    "ageDays": 7,
     "reason": "not_matched_today"
    },
    {
@@ -356,7 +245,7 @@
     "store": "billa",
     "czkPerKg": 29.9,
     "lastSeen": "2026-12-01",
-    "ageDays": 6,
+    "ageDays": 7,
     "reason": "not_matched_today"
    },
    {
@@ -364,15 +253,15 @@
     "store": "kaufland",
     "czkPerKg": 36.9,
     "lastSeen": "2026-11-24",
-    "ageDays": 13,
-    "reason": "store_missing"
+    "ageDays": 14,
+    "reason": "not_matched_today"
    },
    {
     "ingredientId": "batat",
     "store": "penny",
     "czkPerKg": 24.9,
     "lastSeen": "2026-11-22",
-    "ageDays": 15,
+    "ageDays": 16,
     "reason": "not_matched_today"
    },
    {
@@ -380,15 +269,15 @@
     "store": "tesco",
     "czkPerKg": 24.9,
     "lastSeen": "2026-12-01",
-    "ageDays": 6,
-    "reason": "store_missing"
+    "ageDays": 7,
+    "reason": "not_matched_today"
    },
    {
     "ingredientId": "bbq_omacka",
     "store": "albert",
     "czkPerKg": 130.3,
     "lastSeen": "2026-11-17",
-    "ageDays": 20,
+    "ageDays": 21,
     "reason": "not_matched_today"
    },
    {
@@ -396,23 +285,7 @@
     "store": "albert",
     "czkPerKg": 483.6,
     "lastSeen": "2026-11-17",
-    "ageDays": 20,
-    "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "boruvky",
-    "store": "billa",
-    "czkPerKg": 359.2,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
-    "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "boruvky",
-    "store": "globus",
-    "czkPerKg": 399.3,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
+    "ageDays": 21,
     "reason": "not_matched_today"
    },
    {
@@ -420,15 +293,15 @@
     "store": "kaufland",
     "czkPerKg": 299.7,
     "lastSeen": "2026-11-24",
-    "ageDays": 13,
-    "reason": "store_missing"
+    "ageDays": 14,
+    "reason": "not_matched_today"
    },
    {
     "ingredientId": "boruvky",
     "store": "penny",
     "czkPerKg": 319.2,
     "lastSeen": "2026-12-05",
-    "ageDays": 2,
+    "ageDays": 3,
     "reason": "not_matched_today"
    },
    {
@@ -436,15 +309,15 @@
     "store": "tesco",
     "czkPerKg": 439.2,
     "lastSeen": "2026-12-01",
-    "ageDays": 6,
-    "reason": "store_missing"
+    "ageDays": 7,
+    "reason": "not_matched_today"
    },
    {
     "ingredientId": "bramborove_knedliky_hotove",
     "store": "globus",
     "czkPerKg": 65.8,
     "lastSeen": "2026-11-17",
-    "ageDays": 20,
+    "ageDays": 21,
     "reason": "not_matched_today"
    },
    {
@@ -452,31 +325,15 @@
     "store": "albert",
     "czkPerKg": 14.0,
     "lastSeen": "2026-12-01",
-    "ageDays": 6,
+    "ageDays": 7,
     "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "brambory",
-    "store": "billa",
-    "czkPerKg": 17.4,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
-    "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "brambory",
-    "store": "kaufland",
-    "czkPerKg": 17.4,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
-    "reason": "store_missing"
    },
    {
     "ingredientId": "brambory",
     "store": "lidl",
     "czkPerKg": 13.9,
     "lastSeen": "2026-12-06",
-    "ageDays": 1,
+    "ageDays": 2,
     "reason": "not_matched_today"
    },
    {
@@ -484,23 +341,15 @@
     "store": "penny",
     "czkPerKg": 10.0,
     "lastSeen": "2026-12-01",
-    "ageDays": 6,
+    "ageDays": 7,
     "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "brambory",
-    "store": "tesco",
-    "czkPerKg": 16.9,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
-    "reason": "store_missing"
    },
    {
     "ingredientId": "brokolice_mrazena",
     "store": "albert",
     "czkPerKg": 166.3,
     "lastSeen": "2026-12-01",
-    "ageDays": 6,
+    "ageDays": 7,
     "reason": "not_matched_today"
    },
    {
@@ -508,7 +357,7 @@
     "store": "globus",
     "czkPerKg": 49.8,
     "lastSeen": "2026-12-01",
-    "ageDays": 6,
+    "ageDays": 7,
     "reason": "not_matched_today"
    },
    {
@@ -516,15 +365,15 @@
     "store": "kaufland",
     "czkPerKg": 55.8,
     "lastSeen": "2026-12-01",
-    "ageDays": 6,
-    "reason": "store_missing"
+    "ageDays": 7,
+    "reason": "not_matched_today"
    },
    {
     "ingredientId": "brokolice_mrazena",
     "store": "lidl",
     "czkPerKg": 49.8,
     "lastSeen": "2026-11-25",
-    "ageDays": 12,
+    "ageDays": 13,
     "reason": "not_matched_today"
    },
    {
@@ -532,23 +381,15 @@
     "store": "penny",
     "czkPerKg": 55.8,
     "lastSeen": "2026-11-29",
-    "ageDays": 8,
+    "ageDays": 9,
     "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "brokolice_mrazena",
-    "store": "tesco",
-    "czkPerKg": 55.8,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
-    "reason": "store_missing"
    },
    {
     "ingredientId": "brusinky_kompot",
     "store": "billa",
     "czkPerKg": 208.8,
     "lastSeen": "2026-12-01",
-    "ageDays": 6,
+    "ageDays": 7,
     "reason": "not_matched_today"
    },
    {
@@ -556,15 +397,7 @@
     "store": "globus",
     "czkPerKg": 223.2,
     "lastSeen": "2026-11-24",
-    "ageDays": 13,
-    "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "bujon_kostka",
-    "store": "billa",
-    "czkPerKg": 166.1,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
+    "ageDays": 14,
     "reason": "not_matched_today"
    },
    {
@@ -572,15 +405,7 @@
     "store": "kaufland",
     "czkPerKg": 178.1,
     "lastSeen": "2026-12-01",
-    "ageDays": 6,
-    "reason": "store_missing"
-   },
-   {
-    "ingredientId": "bujon_kostka",
-    "store": "lidl",
-    "czkPerKg": 221.7,
-    "lastSeen": "2026-12-01",
-    "ageDays": 6,
+    "ageDays": 7,
     "reason": "not_matched_today"
    },
    {
@@ -588,7 +413,7 @@
     "store": "penny",
     "czkPerKg": 166.1,
     "lastSeen": "2026-12-01",
-    "ageDays": 6,
+    "ageDays": 7,
     "reason": "not_matched_today"
    },
    {
@@ -596,15 +421,15 @@
     "store": "tesco",
     "czkPerKg": 331.7,
     "lastSeen": "2026-12-01",
-    "ageDays": 6,
-    "reason": "store_missing"
+    "ageDays": 7,
+    "reason": "not_matched_today"
    },
    {
     "ingredientId": "bulgur",
     "store": "albert",
     "czkPerKg": 89.8,
     "lastSeen": "2026-12-01",
-    "ageDays": 6,
+    "ageDays": 7,
     "reason": "not_matched_today"
    },
    {
@@ -612,7 +437,7 @@
     "store": "albert",
     "czkPerKg": 397.3,
     "lastSeen": "2026-12-01",
-    "ageDays": 6,
+    "ageDays": 7,
     "reason": "not_matched_today"
    },
    {
@@ -620,7 +445,7 @@
     "store": "albert",
     "czkPerKg": 330.0,
     "lastSeen": "2026-12-01",
-    "ageDays": 6,
+    "ageDays": 7,
     "reason": "not_matched_today"
    },
    {
@@ -628,7 +453,7 @@
     "store": "billa",
     "czkPerKg": 947.5,
     "lastSeen": "2026-11-24",
-    "ageDays": 13,
+    "ageDays": 14,
     "reason": "not_matched_today"
    },
    {
@@ -636,7 +461,7 @@
     "store": "billa",
     "czkPerKg": 266.0,
     "lastSeen": "2026-12-01",
-    "ageDays": 6,
+    "ageDays": 7,
     "reason": "not_matched_today"
    },
    {
@@ -644,7 +469,7 @@
     "store": "lidl",
     "czkPerKg": 299.5,
     "lastSeen": "2026-11-25",
-    "ageDays": 12,
+    "ageDays": 13,
     "reason": "not_matched_today"
    },
    {
@@ -652,7 +477,7 @@
     "store": "billa",
     "czkPerKg": 19.9,
     "lastSeen": "2026-11-24",
-    "ageDays": 13,
+    "ageDays": 14,
     "reason": "not_matched_today"
    },
    {
@@ -660,15 +485,15 @@
     "store": "kaufland",
     "czkPerKg": 19.9,
     "lastSeen": "2026-11-24",
-    "ageDays": 13,
-    "reason": "store_missing"
+    "ageDays": 14,
+    "reason": "not_matched_today"
    },
    {
     "ingredientId": "celer_bulva",
     "store": "penny",
     "czkPerKg": 19.9,
     "lastSeen": "2026-11-29",
-    "ageDays": 8,
+    "ageDays": 9,
     "reason": "not_matched_today"
    },
    {
@@ -676,15 +501,15 @@
     "store": "tesco",
     "czkPerKg": 19.9,
     "lastSeen": "2026-11-17",
-    "ageDays": 20,
-    "reason": "store_missing"
+    "ageDays": 21,
+    "reason": "not_matched_today"
    },
    {
     "ingredientId": "celer_rapikaty",
     "store": "albert",
     "czkPerKg": 53.2,
     "lastSeen": "2026-12-01",
-    "ageDays": 6,
+    "ageDays": 7,
     "reason": "not_matched_today"
    },
    {
@@ -692,15 +517,7 @@
     "store": "albert",
     "czkPerKg": 16.9,
     "lastSeen": "2026-11-24",
-    "ageDays": 13,
-    "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "cervena_repa",
-    "store": "billa",
-    "czkPerKg": 55.8,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
+    "ageDays": 14,
     "reason": "not_matched_today"
    },
    {
@@ -708,15 +525,15 @@
     "store": "kaufland",
     "czkPerKg": 34.2,
     "lastSeen": "2026-12-01",
-    "ageDays": 6,
-    "reason": "store_missing"
+    "ageDays": 7,
+    "reason": "not_matched_today"
    },
    {
     "ingredientId": "cervena_repa",
     "store": "lidl",
     "czkPerKg": 29.8,
     "lastSeen": "2026-12-05",
-    "ageDays": 2,
+    "ageDays": 3,
     "reason": "not_matched_today"
    },
    {
@@ -724,7 +541,7 @@
     "store": "penny",
     "czkPerKg": 29.8,
     "lastSeen": "2026-11-22",
-    "ageDays": 15,
+    "ageDays": 16,
     "reason": "not_matched_today"
    },
    {
@@ -732,7 +549,7 @@
     "store": "albert",
     "czkPerKg": 259.0,
     "lastSeen": "2026-11-26",
-    "ageDays": 11,
+    "ageDays": 12,
     "reason": "not_matched_today"
    },
    {
@@ -740,7 +557,7 @@
     "store": "billa",
     "czkPerKg": 129.0,
     "lastSeen": "2026-12-01",
-    "ageDays": 6,
+    "ageDays": 7,
     "reason": "not_matched_today"
    },
    {
@@ -748,7 +565,7 @@
     "store": "globus",
     "czkPerKg": 151.6,
     "lastSeen": "2026-12-01",
-    "ageDays": 6,
+    "ageDays": 7,
     "reason": "not_matched_today"
    },
    {
@@ -756,63 +573,31 @@
     "store": "kaufland",
     "czkPerKg": 151.6,
     "lastSeen": "2026-11-24",
-    "ageDays": 13,
-    "reason": "store_missing"
+    "ageDays": 14,
+    "reason": "not_matched_today"
    },
    {
     "ingredientId": "cesnek",
     "store": "penny",
     "czkPerKg": 79.8,
     "lastSeen": "2026-11-24",
-    "ageDays": 13,
+    "ageDays": 14,
     "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "cesnek",
-    "store": "tesco",
-    "czkPerKg": 99.0,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
-    "reason": "store_missing"
-   },
-   {
-    "ingredientId": "chleb",
-    "store": "kaufland",
-    "czkPerKg": 99.7,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
-    "reason": "store_missing"
    },
    {
     "ingredientId": "chleb",
     "store": "lidl",
     "czkPerKg": 48.9,
     "lastSeen": "2026-12-05",
-    "ageDays": 2,
+    "ageDays": 3,
     "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "chleb",
-    "store": "penny",
-    "czkPerKg": 74.8,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
-    "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "chleb",
-    "store": "tesco",
-    "czkPerKg": 68.0,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
-    "reason": "store_missing"
    },
    {
     "ingredientId": "chobotnice",
     "store": "globus",
     "czkPerKg": 489.0,
     "lastSeen": "2026-11-17",
-    "ageDays": 20,
+    "ageDays": 21,
     "reason": "not_matched_today"
    },
    {
@@ -820,7 +605,7 @@
     "store": "billa",
     "czkPerKg": 11.9,
     "lastSeen": "2026-12-01",
-    "ageDays": 6,
+    "ageDays": 7,
     "reason": "not_matched_today"
    },
    {
@@ -828,23 +613,15 @@
     "store": "kaufland",
     "czkPerKg": 11.9,
     "lastSeen": "2026-12-05",
-    "ageDays": 2,
-    "reason": "store_missing"
+    "ageDays": 3,
+    "reason": "not_matched_today"
    },
    {
     "ingredientId": "cibule",
     "store": "lidl",
     "czkPerKg": 12.9,
     "lastSeen": "2026-11-29",
-    "ageDays": 8,
-    "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "cibule",
-    "store": "penny",
-    "czkPerKg": 12.9,
-    "lastSeen": "2026-11-29",
-    "ageDays": 8,
+    "ageDays": 9,
     "reason": "not_matched_today"
    },
    {
@@ -852,15 +629,7 @@
     "store": "tesco",
     "czkPerKg": 13.3,
     "lastSeen": "2026-12-01",
-    "ageDays": 6,
-    "reason": "store_missing"
-   },
-   {
-    "ingredientId": "citron",
-    "store": "albert",
-    "czkPerKg": 79.8,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
+    "ageDays": 7,
     "reason": "not_matched_today"
    },
    {
@@ -868,23 +637,15 @@
     "store": "billa",
     "czkPerKg": 43.8,
     "lastSeen": "2026-12-01",
-    "ageDays": 6,
+    "ageDays": 7,
     "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "citron",
-    "store": "kaufland",
-    "czkPerKg": 39.9,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
-    "reason": "store_missing"
    },
    {
     "ingredientId": "citron",
     "store": "lidl",
     "czkPerKg": 29.9,
     "lastSeen": "2026-11-25",
-    "ageDays": 12,
+    "ageDays": 13,
     "reason": "not_matched_today"
    },
    {
@@ -892,23 +653,15 @@
     "store": "penny",
     "czkPerKg": 29.9,
     "lastSeen": "2026-12-05",
-    "ageDays": 2,
+    "ageDays": 3,
     "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "citron",
-    "store": "tesco",
-    "czkPerKg": 49.8,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
-    "reason": "store_missing"
    },
    {
     "ingredientId": "cizrna_sterilovana",
     "store": "albert",
     "czkPerKg": 76.9,
     "lastSeen": "2026-12-01",
-    "ageDays": 6,
+    "ageDays": 7,
     "reason": "not_matched_today"
    },
    {
@@ -916,15 +669,7 @@
     "store": "billa",
     "czkPerKg": 49.8,
     "lastSeen": "2026-11-17",
-    "ageDays": 20,
-    "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "cizrna_sterilovana",
-    "store": "penny",
-    "czkPerKg": 37.2,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
+    "ageDays": 21,
     "reason": "not_matched_today"
    },
    {
@@ -932,15 +677,7 @@
     "store": "albert",
     "czkPerKg": 60.8,
     "lastSeen": "2026-12-01",
-    "ageDays": 6,
-    "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "cocka_cervena",
-    "store": "billa",
-    "czkPerKg": 59.8,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
+    "ageDays": 7,
     "reason": "not_matched_today"
    },
    {
@@ -948,31 +685,15 @@
     "store": "kaufland",
     "czkPerKg": 55.3,
     "lastSeen": "2026-11-17",
-    "ageDays": 20,
-    "reason": "store_missing"
+    "ageDays": 21,
+    "reason": "not_matched_today"
    },
    {
     "ingredientId": "cocka_cervena",
     "store": "penny",
     "czkPerKg": 58.1,
     "lastSeen": "2026-11-24",
-    "ageDays": 13,
-    "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "cocka_hneda",
-    "store": "penny",
-    "czkPerKg": 49.8,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
-    "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "cocka_sterilovana",
-    "store": "albert",
-    "czkPerKg": 59.8,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
+    "ageDays": 14,
     "reason": "not_matched_today"
    },
    {
@@ -980,15 +701,15 @@
     "store": "kaufland",
     "czkPerKg": 57.8,
     "lastSeen": "2026-11-17",
-    "ageDays": 20,
-    "reason": "store_missing"
+    "ageDays": 21,
+    "reason": "not_matched_today"
    },
    {
     "ingredientId": "cokolada_horka",
     "store": "globus",
     "czkPerKg": 298.9,
     "lastSeen": "2026-11-24",
-    "ageDays": 13,
+    "ageDays": 14,
     "reason": "not_matched_today"
    },
    {
@@ -996,7 +717,7 @@
     "store": "penny",
     "czkPerKg": 254.4,
     "lastSeen": "2026-11-17",
-    "ageDays": 20,
+    "ageDays": 21,
     "reason": "not_matched_today"
    },
    {
@@ -1004,7 +725,7 @@
     "store": "albert",
     "czkPerKg": 399.0,
     "lastSeen": "2026-12-01",
-    "ageDays": 6,
+    "ageDays": 7,
     "reason": "not_matched_today"
    },
    {
@@ -1012,7 +733,7 @@
     "store": "globus",
     "czkPerKg": 249.0,
     "lastSeen": "2026-11-24",
-    "ageDays": 13,
+    "ageDays": 14,
     "reason": "not_matched_today"
    },
    {
@@ -1020,7 +741,7 @@
     "store": "albert",
     "czkPerKg": 1184.3,
     "lastSeen": "2026-12-01",
-    "ageDays": 6,
+    "ageDays": 7,
     "reason": "not_matched_today"
    },
    {
@@ -1028,7 +749,7 @@
     "store": "lidl",
     "czkPerKg": 138.3,
     "lastSeen": "2026-11-29",
-    "ageDays": 8,
+    "ageDays": 9,
     "reason": "not_matched_today"
    },
    {
@@ -1036,7 +757,7 @@
     "store": "albert",
     "czkPerKg": 49.9,
     "lastSeen": "2026-11-24",
-    "ageDays": 13,
+    "ageDays": 14,
     "reason": "not_matched_today"
    },
    {
@@ -1044,15 +765,15 @@
     "store": "kaufland",
     "czkPerKg": 69.8,
     "lastSeen": "2026-11-24",
-    "ageDays": 13,
-    "reason": "store_missing"
+    "ageDays": 14,
+    "reason": "not_matched_today"
    },
    {
     "ingredientId": "cuketa",
     "store": "lidl",
     "czkPerKg": 43.0,
     "lastSeen": "2026-12-01",
-    "ageDays": 6,
+    "ageDays": 7,
     "reason": "not_matched_today"
    },
    {
@@ -1060,7 +781,7 @@
     "store": "albert",
     "czkPerKg": 10.9,
     "lastSeen": "2026-12-01",
-    "ageDays": 6,
+    "ageDays": 7,
     "reason": "not_matched_today"
    },
    {
@@ -1068,7 +789,7 @@
     "store": "billa",
     "czkPerKg": 14.9,
     "lastSeen": "2026-11-17",
-    "ageDays": 20,
+    "ageDays": 21,
     "reason": "not_matched_today"
    },
    {
@@ -1076,7 +797,7 @@
     "store": "globus",
     "czkPerKg": 14.9,
     "lastSeen": "2026-11-24",
-    "ageDays": 13,
+    "ageDays": 14,
     "reason": "not_matched_today"
    },
    {
@@ -1084,23 +805,15 @@
     "store": "kaufland",
     "czkPerKg": 14.9,
     "lastSeen": "2026-12-01",
-    "ageDays": 6,
-    "reason": "store_missing"
+    "ageDays": 7,
+    "reason": "not_matched_today"
    },
    {
     "ingredientId": "cukr",
     "store": "lidl",
     "czkPerKg": 9.9,
     "lastSeen": "2026-12-05",
-    "ageDays": 2,
-    "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "cukr",
-    "store": "penny",
-    "czkPerKg": 15.9,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
+    "ageDays": 3,
     "reason": "not_matched_today"
    },
    {
@@ -1108,15 +821,15 @@
     "store": "tesco",
     "czkPerKg": 9.9,
     "lastSeen": "2026-11-27",
-    "ageDays": 10,
-    "reason": "store_missing"
+    "ageDays": 11,
+    "reason": "not_matched_today"
    },
    {
     "ingredientId": "cukr_moucka",
     "store": "albert",
     "czkPerKg": 21.9,
     "lastSeen": "2026-11-24",
-    "ageDays": 13,
+    "ageDays": 14,
     "reason": "not_matched_today"
    },
    {
@@ -1124,7 +837,7 @@
     "store": "globus",
     "czkPerKg": 19.9,
     "lastSeen": "2026-11-24",
-    "ageDays": 13,
+    "ageDays": 14,
     "reason": "not_matched_today"
    },
    {
@@ -1132,7 +845,7 @@
     "store": "lidl",
     "czkPerKg": 19.9,
     "lastSeen": "2026-11-20",
-    "ageDays": 17,
+    "ageDays": 18,
     "reason": "not_matched_today"
    },
    {
@@ -1140,7 +853,7 @@
     "store": "billa",
     "czkPerKg": 239.8,
     "lastSeen": "2026-12-01",
-    "ageDays": 6,
+    "ageDays": 7,
     "reason": "not_matched_today"
    },
    {
@@ -1148,7 +861,7 @@
     "store": "albert",
     "czkPerKg": 99.5,
     "lastSeen": "2026-12-01",
-    "ageDays": 6,
+    "ageDays": 7,
     "reason": "not_matched_today"
    },
    {
@@ -1156,7 +869,7 @@
     "store": "albert",
     "czkPerKg": 169.0,
     "lastSeen": "2026-11-24",
-    "ageDays": 13,
+    "ageDays": 14,
     "reason": "not_matched_today"
    },
    {
@@ -1164,31 +877,15 @@
     "store": "penny",
     "czkPerKg": 159.0,
     "lastSeen": "2026-11-24",
-    "ageDays": 13,
+    "ageDays": 14,
     "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "drozdi_cerstve",
-    "store": "kaufland",
-    "czkPerKg": 92.9,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
-    "reason": "store_missing"
    },
    {
     "ingredientId": "drozdi_cerstve",
     "store": "penny",
     "czkPerKg": 49.0,
     "lastSeen": "2026-12-01",
-    "ageDays": 6,
-    "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "drozdi_susene",
-    "store": "billa",
-    "czkPerKg": 785.7,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
+    "ageDays": 7,
     "reason": "not_matched_today"
    },
    {
@@ -1196,7 +893,7 @@
     "store": "globus",
     "czkPerKg": 199.5,
     "lastSeen": "2026-11-17",
-    "ageDays": 20,
+    "ageDays": 21,
     "reason": "not_matched_today"
    },
    {
@@ -1204,7 +901,7 @@
     "store": "billa",
     "czkPerKg": 117.4,
     "lastSeen": "2026-12-01",
-    "ageDays": 6,
+    "ageDays": 7,
     "reason": "not_matched_today"
    },
    {
@@ -1212,7 +909,7 @@
     "store": "globus",
     "czkPerKg": 32.0,
     "lastSeen": "2026-12-01",
-    "ageDays": 6,
+    "ageDays": 7,
     "reason": "not_matched_today"
    },
    {
@@ -1220,7 +917,7 @@
     "store": "albert",
     "czkPerKg": 131.7,
     "lastSeen": "2026-12-05",
-    "ageDays": 2,
+    "ageDays": 3,
     "reason": "not_matched_today"
    },
    {
@@ -1228,63 +925,15 @@
     "store": "billa",
     "czkPerKg": 189.4,
     "lastSeen": "2026-12-01",
-    "ageDays": 6,
+    "ageDays": 7,
     "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "eidam",
-    "store": "kaufland",
-    "czkPerKg": 199.0,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
-    "reason": "store_missing"
-   },
-   {
-    "ingredientId": "eidam",
-    "store": "tesco",
-    "czkPerKg": 199.0,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
-    "reason": "store_missing"
-   },
-   {
-    "ingredientId": "emental",
-    "store": "albert",
-    "czkPerKg": 232.7,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
-    "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "emental",
-    "store": "globus",
-    "czkPerKg": 299.0,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
-    "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "emental",
-    "store": "kaufland",
-    "czkPerKg": 186.0,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
-    "reason": "store_missing"
    },
    {
     "ingredientId": "emental",
     "store": "penny",
     "czkPerKg": 191.6,
     "lastSeen": "2026-12-05",
-    "ageDays": 2,
-    "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "fazole_bile_sterilovane",
-    "store": "penny",
-    "czkPerKg": 62.1,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
+    "ageDays": 3,
     "reason": "not_matched_today"
    },
    {
@@ -1292,15 +941,15 @@
     "store": "tesco",
     "czkPerKg": 108.2,
     "lastSeen": "2026-12-01",
-    "ageDays": 6,
-    "reason": "store_missing"
+    "ageDays": 7,
+    "reason": "not_matched_today"
    },
    {
     "ingredientId": "fazole_cervene_sterilovane",
     "store": "billa",
     "czkPerKg": 37.2,
     "lastSeen": "2026-12-01",
-    "ageDays": 6,
+    "ageDays": 7,
     "reason": "not_matched_today"
    },
    {
@@ -1308,7 +957,7 @@
     "store": "globus",
     "czkPerKg": 92.8,
     "lastSeen": "2026-11-17",
-    "ageDays": 20,
+    "ageDays": 21,
     "reason": "not_matched_today"
    },
    {
@@ -1316,7 +965,7 @@
     "store": "penny",
     "czkPerKg": 35.5,
     "lastSeen": "2026-11-24",
-    "ageDays": 13,
+    "ageDays": 14,
     "reason": "not_matched_today"
    },
    {
@@ -1324,15 +973,7 @@
     "store": "billa",
     "czkPerKg": 206.0,
     "lastSeen": "2026-12-01",
-    "ageDays": 6,
-    "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "feta",
-    "store": "albert",
-    "czkPerKg": 324.5,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
+    "ageDays": 7,
     "reason": "not_matched_today"
    },
    {
@@ -1340,7 +981,7 @@
     "store": "globus",
     "czkPerKg": 238.0,
     "lastSeen": "2026-11-24",
-    "ageDays": 13,
+    "ageDays": 14,
     "reason": "not_matched_today"
    },
    {
@@ -1348,7 +989,7 @@
     "store": "lidl",
     "czkPerKg": 31.8,
     "lastSeen": "2026-11-20",
-    "ageDays": 17,
+    "ageDays": 18,
     "reason": "not_matched_today"
    },
    {
@@ -1356,7 +997,7 @@
     "store": "albert",
     "czkPerKg": 464.3,
     "lastSeen": "2026-12-01",
-    "ageDays": 6,
+    "ageDays": 7,
     "reason": "not_matched_today"
    },
    {
@@ -1364,7 +1005,7 @@
     "store": "billa",
     "czkPerKg": 509.9,
     "lastSeen": "2026-12-01",
-    "ageDays": 6,
+    "ageDays": 7,
     "reason": "not_matched_today"
    },
    {
@@ -1372,7 +1013,7 @@
     "store": "albert",
     "czkPerKg": 454.4,
     "lastSeen": "2026-12-01",
-    "ageDays": 6,
+    "ageDays": 7,
     "reason": "not_matched_today"
    },
    {
@@ -1380,7 +1021,7 @@
     "store": "lidl",
     "czkPerKg": 683.7,
     "lastSeen": "2026-11-20",
-    "ageDays": 17,
+    "ageDays": 18,
     "reason": "not_matched_today"
    },
    {
@@ -1388,7 +1029,7 @@
     "store": "albert",
     "czkPerKg": 91.5,
     "lastSeen": "2026-11-24",
-    "ageDays": 13,
+    "ageDays": 14,
     "reason": "not_matched_today"
    },
    {
@@ -1396,7 +1037,7 @@
     "store": "globus",
     "czkPerKg": 49.8,
     "lastSeen": "2026-11-17",
-    "ageDays": 20,
+    "ageDays": 21,
     "reason": "not_matched_today"
    },
    {
@@ -1404,15 +1045,7 @@
     "store": "lidl",
     "czkPerKg": 29.9,
     "lastSeen": "2026-11-18",
-    "ageDays": 19,
-    "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "gouda",
-    "store": "albert",
-    "czkPerKg": 339.0,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
+    "ageDays": 20,
     "reason": "not_matched_today"
    },
    {
@@ -1420,31 +1053,15 @@
     "store": "billa",
     "czkPerKg": 501.6,
     "lastSeen": "2026-12-05",
-    "ageDays": 2,
+    "ageDays": 3,
     "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "gouda",
-    "store": "kaufland",
-    "czkPerKg": 159.0,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
-    "reason": "store_missing"
    },
    {
     "ingredientId": "gouda",
     "store": "lidl",
     "czkPerKg": 119.8,
     "lastSeen": "2026-12-05",
-    "ageDays": 2,
-    "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "gouda",
-    "store": "penny",
-    "czkPerKg": 159.6,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
+    "ageDays": 3,
     "reason": "not_matched_today"
    },
    {
@@ -1452,15 +1069,15 @@
     "store": "tesco",
     "czkPerKg": 149.0,
     "lastSeen": "2026-12-01",
-    "ageDays": 6,
-    "reason": "store_missing"
+    "ageDays": 7,
+    "reason": "not_matched_today"
    },
    {
     "ingredientId": "granatove_jablko",
     "store": "globus",
     "czkPerKg": 79.6,
     "lastSeen": "2026-11-24",
-    "ageDays": 13,
+    "ageDays": 14,
     "reason": "not_matched_today"
    },
    {
@@ -1468,7 +1085,7 @@
     "store": "lidl",
     "czkPerKg": 79.6,
     "lastSeen": "2026-11-25",
-    "ageDays": 12,
+    "ageDays": 13,
     "reason": "not_matched_today"
    },
    {
@@ -1476,39 +1093,15 @@
     "store": "albert",
     "czkPerKg": 199.0,
     "lastSeen": "2026-12-01",
-    "ageDays": 6,
+    "ageDays": 7,
     "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "hermelin",
-    "store": "globus",
-    "czkPerKg": 249.2,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
-    "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "hermelin",
-    "store": "kaufland",
-    "czkPerKg": 299.5,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
-    "reason": "store_missing"
    },
    {
     "ingredientId": "hermelin",
     "store": "lidl",
     "czkPerKg": 249.5,
     "lastSeen": "2026-12-01",
-    "ageDays": 6,
-    "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "hermelin",
-    "store": "penny",
-    "czkPerKg": 299.0,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
+    "ageDays": 7,
     "reason": "not_matched_today"
    },
    {
@@ -1516,15 +1109,15 @@
     "store": "tesco",
     "czkPerKg": 299.0,
     "lastSeen": "2026-11-24",
-    "ageDays": 13,
-    "reason": "store_missing"
+    "ageDays": 14,
+    "reason": "not_matched_today"
    },
    {
     "ingredientId": "hliva_ustricna",
     "store": "billa",
     "czkPerKg": 174.5,
     "lastSeen": "2026-12-01",
-    "ageDays": 6,
+    "ageDays": 7,
     "reason": "not_matched_today"
    },
    {
@@ -1532,7 +1125,7 @@
     "store": "lidl",
     "czkPerKg": 133.0,
     "lastSeen": "2026-11-29",
-    "ageDays": 8,
+    "ageDays": 9,
     "reason": "not_matched_today"
    },
    {
@@ -1540,7 +1133,7 @@
     "store": "albert",
     "czkPerKg": 27.7,
     "lastSeen": "2026-12-01",
-    "ageDays": 6,
+    "ageDays": 7,
     "reason": "not_matched_today"
    },
    {
@@ -1548,31 +1141,7 @@
     "store": "kaufland",
     "czkPerKg": 64.2,
     "lastSeen": "2026-12-01",
-    "ageDays": 6,
-    "reason": "store_missing"
-   },
-   {
-    "ingredientId": "horcice",
-    "store": "penny",
-    "czkPerKg": 24.8,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
-    "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "horcice",
-    "store": "tesco",
-    "czkPerKg": 46.6,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
-    "reason": "store_missing"
-   },
-   {
-    "ingredientId": "horcice_dijonska",
-    "store": "billa",
-    "czkPerKg": 224.5,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
+    "ageDays": 7,
     "reason": "not_matched_today"
    },
    {
@@ -1580,7 +1149,7 @@
     "store": "penny",
     "czkPerKg": 76.5,
     "lastSeen": "2026-12-01",
-    "ageDays": 6,
+    "ageDays": 7,
     "reason": "not_matched_today"
    },
    {
@@ -1588,7 +1157,7 @@
     "store": "albert",
     "czkPerKg": 38.2,
     "lastSeen": "2026-11-17",
-    "ageDays": 20,
+    "ageDays": 21,
     "reason": "not_matched_today"
    },
    {
@@ -1596,7 +1165,7 @@
     "store": "billa",
     "czkPerKg": 74.8,
     "lastSeen": "2026-12-01",
-    "ageDays": 6,
+    "ageDays": 7,
     "reason": "not_matched_today"
    },
    {
@@ -1604,15 +1173,7 @@
     "store": "globus",
     "czkPerKg": 21.5,
     "lastSeen": "2026-11-17",
-    "ageDays": 20,
-    "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "hovezi_kliska",
-    "store": "albert",
-    "czkPerKg": 249.0,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
+    "ageDays": 21,
     "reason": "not_matched_today"
    },
    {
@@ -1620,7 +1181,7 @@
     "store": "globus",
     "czkPerKg": 229.0,
     "lastSeen": "2026-11-24",
-    "ageDays": 13,
+    "ageDays": 14,
     "reason": "not_matched_today"
    },
    {
@@ -1628,15 +1189,15 @@
     "store": "kaufland",
     "czkPerKg": 259.9,
     "lastSeen": "2026-11-22",
-    "ageDays": 15,
-    "reason": "store_missing"
+    "ageDays": 16,
+    "reason": "not_matched_today"
    },
    {
     "ingredientId": "hovezi_kliska",
     "store": "lidl",
     "czkPerKg": 249.9,
     "lastSeen": "2026-12-01",
-    "ageDays": 6,
+    "ageDays": 7,
     "reason": "not_matched_today"
    },
    {
@@ -1644,23 +1205,15 @@
     "store": "penny",
     "czkPerKg": 219.9,
     "lastSeen": "2026-12-05",
-    "ageDays": 2,
+    "ageDays": 3,
     "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "hovezi_kliska",
-    "store": "tesco",
-    "czkPerKg": 249.9,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
-    "reason": "store_missing"
    },
    {
     "ingredientId": "hovezi_kosti",
     "store": "billa",
     "czkPerKg": 17.7,
     "lastSeen": "2026-11-24",
-    "ageDays": 13,
+    "ageDays": 14,
     "reason": "not_matched_today"
    },
    {
@@ -1668,7 +1221,7 @@
     "store": "albert",
     "czkPerKg": 657.5,
     "lastSeen": "2026-11-17",
-    "ageDays": 20,
+    "ageDays": 21,
     "reason": "not_matched_today"
    },
    {
@@ -1676,7 +1229,7 @@
     "store": "lidl",
     "czkPerKg": 799.0,
     "lastSeen": "2026-11-20",
-    "ageDays": 17,
+    "ageDays": 18,
     "reason": "not_matched_today"
    },
    {
@@ -1684,15 +1237,7 @@
     "store": "lidl",
     "czkPerKg": 299.9,
     "lastSeen": "2026-11-25",
-    "ageDays": 12,
-    "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "hovezi_zadni",
-    "store": "albert",
-    "czkPerKg": 359.0,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
+    "ageDays": 13,
     "reason": "not_matched_today"
    },
    {
@@ -1700,7 +1245,7 @@
     "store": "billa",
     "czkPerKg": 319.6,
     "lastSeen": "2026-12-01",
-    "ageDays": 6,
+    "ageDays": 7,
     "reason": "not_matched_today"
    },
    {
@@ -1708,15 +1253,15 @@
     "store": "kaufland",
     "czkPerKg": 289.9,
     "lastSeen": "2026-12-01",
-    "ageDays": 6,
-    "reason": "store_missing"
+    "ageDays": 7,
+    "reason": "not_matched_today"
    },
    {
     "ingredientId": "hovezi_zadni",
     "store": "lidl",
     "czkPerKg": 349.9,
     "lastSeen": "2026-11-29",
-    "ageDays": 8,
+    "ageDays": 9,
     "reason": "not_matched_today"
    },
    {
@@ -1724,7 +1269,7 @@
     "store": "billa",
     "czkPerKg": 189.9,
     "lastSeen": "2026-12-01",
-    "ageDays": 6,
+    "ageDays": 7,
     "reason": "not_matched_today"
    },
    {
@@ -1732,7 +1277,7 @@
     "store": "globus",
     "czkPerKg": 49.8,
     "lastSeen": "2026-11-24",
-    "ageDays": 13,
+    "ageDays": 14,
     "reason": "not_matched_today"
    },
    {
@@ -1740,7 +1285,7 @@
     "store": "albert",
     "czkPerKg": 99.7,
     "lastSeen": "2026-12-01",
-    "ageDays": 6,
+    "ageDays": 7,
     "reason": "not_matched_today"
    },
    {
@@ -1748,7 +1293,7 @@
     "store": "albert",
     "czkPerKg": 78.1,
     "lastSeen": "2026-11-24",
-    "ageDays": 13,
+    "ageDays": 14,
     "reason": "not_matched_today"
    },
    {
@@ -1756,7 +1301,7 @@
     "store": "billa",
     "czkPerKg": 85.4,
     "lastSeen": "2026-11-24",
-    "ageDays": 13,
+    "ageDays": 14,
     "reason": "not_matched_today"
    },
    {
@@ -1764,7 +1309,7 @@
     "store": "albert",
     "czkPerKg": 62.2,
     "lastSeen": "2026-11-24",
-    "ageDays": 13,
+    "ageDays": 14,
     "reason": "not_matched_today"
    },
    {
@@ -1772,7 +1317,7 @@
     "store": "billa",
     "czkPerKg": 85.4,
     "lastSeen": "2026-11-24",
-    "ageDays": 13,
+    "ageDays": 14,
     "reason": "not_matched_today"
    },
    {
@@ -1780,7 +1325,7 @@
     "store": "globus",
     "czkPerKg": 99.8,
     "lastSeen": "2026-11-24",
-    "ageDays": 13,
+    "ageDays": 14,
     "reason": "not_matched_today"
    },
    {
@@ -1788,46 +1333,14 @@
     "store": "kaufland",
     "czkPerKg": 43.5,
     "lastSeen": "2026-12-01",
-    "ageDays": 6,
-    "reason": "store_missing"
-   },
-   {
-    "ingredientId": "hrasek_mrazeny",
-    "store": "penny",
-    "czkPerKg": 62.2,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
+    "ageDays": 7,
     "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "hrasek_mrazeny",
-    "store": "tesco",
-    "czkPerKg": 124.7,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
-    "reason": "store_missing"
    },
    {
     "ingredientId": "hrozny",
     "store": "lidl",
     "czkPerKg": 99.8,
     "lastSeen": "2026-12-06",
-    "ageDays": 1,
-    "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "hruska",
-    "store": "albert",
-    "czkPerKg": 114.3,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
-    "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "hruska",
-    "store": "billa",
-    "czkPerKg": 129.4,
-    "lastSeen": "2026-12-05",
     "ageDays": 2,
     "reason": "not_matched_today"
    },
@@ -1836,7 +1349,7 @@
     "store": "globus",
     "czkPerKg": 24.9,
     "lastSeen": "2026-11-24",
-    "ageDays": 13,
+    "ageDays": 14,
     "reason": "not_matched_today"
    },
    {
@@ -1844,23 +1357,15 @@
     "store": "kaufland",
     "czkPerKg": 29.9,
     "lastSeen": "2026-12-01",
-    "ageDays": 6,
-    "reason": "store_missing"
+    "ageDays": 7,
+    "reason": "not_matched_today"
    },
    {
     "ingredientId": "hruska",
     "store": "lidl",
     "czkPerKg": 29.9,
     "lastSeen": "2026-11-29",
-    "ageDays": 8,
-    "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "hruska",
-    "store": "penny",
-    "czkPerKg": 71.7,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
+    "ageDays": 9,
     "reason": "not_matched_today"
    },
    {
@@ -1868,15 +1373,15 @@
     "store": "tesco",
     "czkPerKg": 34.9,
     "lastSeen": "2026-11-29",
-    "ageDays": 8,
-    "reason": "store_missing"
+    "ageDays": 9,
+    "reason": "not_matched_today"
    },
    {
     "ingredientId": "hummus",
     "store": "lidl",
     "czkPerKg": 199.5,
     "lastSeen": "2026-11-20",
-    "ageDays": 17,
+    "ageDays": 18,
     "reason": "not_matched_today"
    },
    {
@@ -1884,7 +1389,7 @@
     "store": "albert",
     "czkPerKg": 575.0,
     "lastSeen": "2026-11-17",
-    "ageDays": 20,
+    "ageDays": 21,
     "reason": "not_matched_today"
    },
    {
@@ -1892,87 +1397,31 @@
     "store": "globus",
     "czkPerKg": 499.0,
     "lastSeen": "2026-11-17",
-    "ageDays": 20,
+    "ageDays": 21,
     "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "jablko",
-    "store": "albert",
-    "czkPerKg": 39.9,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
-    "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "jablko",
-    "store": "billa",
-    "czkPerKg": 34.9,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
-    "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "jablko",
-    "store": "kaufland",
-    "czkPerKg": 22.2,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
-    "reason": "store_missing"
    },
    {
     "ingredientId": "jablko",
     "store": "lidl",
     "czkPerKg": 17.9,
     "lastSeen": "2026-12-05",
-    "ageDays": 2,
+    "ageDays": 3,
     "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "jablko",
-    "store": "penny",
-    "czkPerKg": 19.9,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
-    "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "jablko",
-    "store": "tesco",
-    "czkPerKg": 19.9,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
-    "reason": "store_missing"
    },
    {
     "ingredientId": "jahody",
     "store": "globus",
     "czkPerKg": 239.6,
     "lastSeen": "2026-12-01",
-    "ageDays": 6,
+    "ageDays": 7,
     "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "jahody",
-    "store": "kaufland",
-    "czkPerKg": 279.6,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
-    "reason": "store_missing"
    },
    {
     "ingredientId": "jaternice",
     "store": "billa",
     "czkPerKg": 133.0,
     "lastSeen": "2026-12-01",
-    "ageDays": 6,
-    "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "jehneci_kyta",
-    "store": "albert",
-    "czkPerKg": 559.4,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
+    "ageDays": 7,
     "reason": "not_matched_today"
    },
    {
@@ -1980,87 +1429,15 @@
     "store": "kaufland",
     "czkPerKg": 299.9,
     "lastSeen": "2026-12-01",
-    "ageDays": 6,
-    "reason": "store_missing"
-   },
-   {
-    "ingredientId": "jogurt_bily",
-    "store": "kaufland",
-    "czkPerKg": 44.3,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
-    "reason": "store_missing"
-   },
-   {
-    "ingredientId": "jogurt_bily",
-    "store": "lidl",
-    "czkPerKg": 33.8,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
+    "ageDays": 7,
     "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "jogurt_bily",
-    "store": "penny",
-    "czkPerKg": 63.0,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
-    "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "jogurt_bily",
-    "store": "tesco",
-    "czkPerKg": 79.3,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
-    "reason": "store_missing"
    },
    {
     "ingredientId": "jogurt_ovocny",
     "store": "globus",
     "czkPerKg": 52.7,
     "lastSeen": "2026-11-24",
-    "ageDays": 13,
-    "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "jogurt_recky",
-    "store": "globus",
-    "czkPerKg": 49.9,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
-    "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "jogurt_recky",
-    "store": "kaufland",
-    "czkPerKg": 106.4,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
-    "reason": "store_missing"
-   },
-   {
-    "ingredientId": "jogurt_recky",
-    "store": "penny",
-    "czkPerKg": 92.7,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
-    "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "jogurt_recky",
-    "store": "tesco",
-    "czkPerKg": 79.2,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
-    "reason": "store_missing"
-   },
-   {
-    "ingredientId": "kachna_cela",
-    "store": "albert",
-    "czkPerKg": 99.9,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
+    "ageDays": 14,
     "reason": "not_matched_today"
    },
    {
@@ -2068,23 +1445,15 @@
     "store": "globus",
     "czkPerKg": 99.9,
     "lastSeen": "2026-11-17",
-    "ageDays": 20,
+    "ageDays": 21,
     "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "kachna_cela",
-    "store": "kaufland",
-    "czkPerKg": 79.9,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
-    "reason": "store_missing"
    },
    {
     "ingredientId": "kachna_cela",
     "store": "penny",
     "czkPerKg": 79.9,
     "lastSeen": "2026-12-05",
-    "ageDays": 2,
+    "ageDays": 3,
     "reason": "not_matched_today"
    },
    {
@@ -2092,15 +1461,15 @@
     "store": "tesco",
     "czkPerKg": 119.9,
     "lastSeen": "2026-11-17",
-    "ageDays": 20,
-    "reason": "store_missing"
+    "ageDays": 21,
+    "reason": "not_matched_today"
    },
    {
     "ingredientId": "kachni_prsa",
     "store": "lidl",
     "czkPerKg": 219.9,
     "lastSeen": "2026-12-01",
-    "ageDays": 6,
+    "ageDays": 7,
     "reason": "not_matched_today"
    },
    {
@@ -2108,7 +1477,7 @@
     "store": "albert",
     "czkPerKg": 236.2,
     "lastSeen": "2026-12-01",
-    "ageDays": 6,
+    "ageDays": 7,
     "reason": "not_matched_today"
    },
    {
@@ -2116,7 +1485,7 @@
     "store": "billa",
     "czkPerKg": 282.8,
     "lastSeen": "2026-11-17",
-    "ageDays": 20,
+    "ageDays": 21,
     "reason": "not_matched_today"
    },
    {
@@ -2124,55 +1493,23 @@
     "store": "lidl",
     "czkPerKg": 219.9,
     "lastSeen": "2026-12-01",
-    "ageDays": 6,
+    "ageDays": 7,
     "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "kakao",
-    "store": "albert",
-    "czkPerKg": 399.0,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
-    "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "kakao",
-    "store": "kaufland",
-    "czkPerKg": 449.0,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
-    "reason": "store_missing"
    },
    {
     "ingredientId": "kakao",
     "store": "lidl",
     "czkPerKg": 641.4,
     "lastSeen": "2026-11-29",
-    "ageDays": 8,
+    "ageDays": 9,
     "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "kakao",
-    "store": "penny",
-    "czkPerKg": 299.0,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
-    "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "kakao",
-    "store": "tesco",
-    "czkPerKg": 499.0,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
-    "reason": "store_missing"
    },
    {
     "ingredientId": "kaki",
     "store": "globus",
     "czkPerKg": 52.4,
     "lastSeen": "2026-12-01",
-    "ageDays": 6,
+    "ageDays": 7,
     "reason": "not_matched_today"
    },
    {
@@ -2180,7 +1517,7 @@
     "store": "lidl",
     "czkPerKg": 75.9,
     "lastSeen": "2026-11-26",
-    "ageDays": 11,
+    "ageDays": 12,
     "reason": "not_matched_today"
    },
    {
@@ -2188,7 +1525,7 @@
     "store": "penny",
     "czkPerKg": 58.2,
     "lastSeen": "2026-11-17",
-    "ageDays": 20,
+    "ageDays": 21,
     "reason": "not_matched_today"
    },
    {
@@ -2196,7 +1533,7 @@
     "store": "billa",
     "czkPerKg": 299.8,
     "lastSeen": "2026-11-17",
-    "ageDays": 20,
+    "ageDays": 21,
     "reason": "not_matched_today"
    },
    {
@@ -2204,15 +1541,7 @@
     "store": "globus",
     "czkPerKg": 199.5,
     "lastSeen": "2026-11-17",
-    "ageDays": 20,
-    "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "kapr",
-    "store": "albert",
-    "czkPerKg": 219.0,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
+    "ageDays": 21,
     "reason": "not_matched_today"
    },
    {
@@ -2220,23 +1549,15 @@
     "store": "globus",
     "czkPerKg": 229.0,
     "lastSeen": "2026-12-01",
-    "ageDays": 6,
+    "ageDays": 7,
     "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "kapr",
-    "store": "kaufland",
-    "czkPerKg": 266.5,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
-    "reason": "store_missing"
    },
    {
     "ingredientId": "kapr",
     "store": "lidl",
     "czkPerKg": 219.0,
     "lastSeen": "2026-11-29",
-    "ageDays": 8,
+    "ageDays": 9,
     "reason": "not_matched_today"
    },
    {
@@ -2244,7 +1565,7 @@
     "store": "billa",
     "czkPerKg": 71.1,
     "lastSeen": "2026-12-01",
-    "ageDays": 6,
+    "ageDays": 7,
     "reason": "not_matched_today"
    },
    {
@@ -2252,7 +1573,7 @@
     "store": "globus",
     "czkPerKg": 69.9,
     "lastSeen": "2026-11-24",
-    "ageDays": 13,
+    "ageDays": 14,
     "reason": "not_matched_today"
    },
    {
@@ -2260,7 +1581,7 @@
     "store": "billa",
     "czkPerKg": 149.6,
     "lastSeen": "2026-11-17",
-    "ageDays": 20,
+    "ageDays": 21,
     "reason": "not_matched_today"
    },
    {
@@ -2268,7 +1589,7 @@
     "store": "globus",
     "czkPerKg": 99.9,
     "lastSeen": "2026-11-24",
-    "ageDays": 13,
+    "ageDays": 14,
     "reason": "not_matched_today"
    },
    {
@@ -2276,15 +1597,7 @@
     "store": "billa",
     "czkPerKg": 999.2,
     "lastSeen": "2026-11-17",
-    "ageDays": 20,
-    "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "kava_mleta",
-    "store": "albert",
-    "czkPerKg": 359.6,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
+    "ageDays": 21,
     "reason": "not_matched_today"
    },
    {
@@ -2292,31 +1605,7 @@
     "store": "globus",
     "czkPerKg": 209.9,
     "lastSeen": "2026-12-01",
-    "ageDays": 6,
-    "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "kava_mleta",
-    "store": "kaufland",
-    "czkPerKg": 384.3,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
-    "reason": "store_missing"
-   },
-   {
-    "ingredientId": "kava_mleta",
-    "store": "lidl",
-    "czkPerKg": 291.3,
-    "lastSeen": "2026-11-29",
-    "ageDays": 8,
-    "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "kava_mleta",
-    "store": "penny",
-    "czkPerKg": 332.7,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
+    "ageDays": 7,
     "reason": "not_matched_today"
    },
    {
@@ -2324,55 +1613,15 @@
     "store": "tesco",
     "czkPerKg": 339.6,
     "lastSeen": "2026-11-24",
-    "ageDays": 13,
-    "reason": "store_missing"
-   },
-   {
-    "ingredientId": "kecup",
-    "store": "billa",
-    "czkPerKg": 98.7,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
+    "ageDays": 14,
     "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "kecup",
-    "store": "kaufland",
-    "czkPerKg": 59.9,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
-    "reason": "store_missing"
    },
    {
     "ingredientId": "kecup",
     "store": "lidl",
     "czkPerKg": 31.9,
     "lastSeen": "2026-12-01",
-    "ageDays": 6,
-    "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "kecup",
-    "store": "penny",
-    "czkPerKg": 55.4,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
-    "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "kecup",
-    "store": "tesco",
-    "czkPerKg": 61.0,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
-    "reason": "store_missing"
-   },
-   {
-    "ingredientId": "kedlubna",
-    "store": "albert",
-    "czkPerKg": 43.0,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
+    "ageDays": 7,
     "reason": "not_matched_today"
    },
    {
@@ -2380,23 +1629,15 @@
     "store": "billa",
     "czkPerKg": 49.7,
     "lastSeen": "2026-12-01",
-    "ageDays": 6,
+    "ageDays": 7,
     "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "kedlubna",
-    "store": "kaufland",
-    "czkPerKg": 43.0,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
-    "reason": "store_missing"
    },
    {
     "ingredientId": "kedlubna",
     "store": "lidl",
     "czkPerKg": 39.7,
     "lastSeen": "2026-11-25",
-    "ageDays": 12,
+    "ageDays": 13,
     "reason": "not_matched_today"
    },
    {
@@ -2404,7 +1645,7 @@
     "store": "penny",
     "czkPerKg": 39.7,
     "lastSeen": "2026-11-29",
-    "ageDays": 8,
+    "ageDays": 9,
     "reason": "not_matched_today"
    },
    {
@@ -2412,63 +1653,15 @@
     "store": "tesco",
     "czkPerKg": 43.0,
     "lastSeen": "2026-11-17",
-    "ageDays": 20,
-    "reason": "store_missing"
-   },
-   {
-    "ingredientId": "kefir",
-    "store": "kaufland",
-    "czkPerKg": 32.7,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
-    "reason": "store_missing"
+    "ageDays": 21,
+    "reason": "not_matched_today"
    },
    {
     "ingredientId": "kefir",
     "store": "lidl",
     "czkPerKg": 23.1,
     "lastSeen": "2026-11-24",
-    "ageDays": 13,
-    "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "kefir",
-    "store": "penny",
-    "czkPerKg": 33.1,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
-    "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "kefir",
-    "store": "tesco",
-    "czkPerKg": 81.8,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
-    "reason": "store_missing"
-   },
-   {
-    "ingredientId": "kiwi",
-    "store": "albert",
-    "czkPerKg": 105.3,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
-    "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "kiwi",
-    "store": "billa",
-    "czkPerKg": 92.0,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
-    "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "kiwi",
-    "store": "globus",
-    "czkPerKg": 49.9,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
+    "ageDays": 14,
     "reason": "not_matched_today"
    },
    {
@@ -2476,15 +1669,15 @@
     "store": "kaufland",
     "czkPerKg": 78.7,
     "lastSeen": "2026-12-01",
-    "ageDays": 6,
-    "reason": "store_missing"
+    "ageDays": 7,
+    "reason": "not_matched_today"
    },
    {
     "ingredientId": "kiwi",
     "store": "lidl",
     "czkPerKg": 132.0,
     "lastSeen": "2026-11-24",
-    "ageDays": 13,
+    "ageDays": 14,
     "reason": "not_matched_today"
    },
    {
@@ -2492,63 +1685,23 @@
     "store": "penny",
     "czkPerKg": 65.3,
     "lastSeen": "2026-12-05",
-    "ageDays": 2,
+    "ageDays": 3,
     "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "kiwi",
-    "store": "tesco",
-    "czkPerKg": 49.9,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
-    "reason": "store_missing"
    },
    {
     "ingredientId": "klicky_fazolove",
     "store": "albert",
     "czkPerKg": 191.6,
     "lastSeen": "2026-11-17",
-    "ageDays": 20,
+    "ageDays": 21,
     "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "klobasa",
-    "store": "kaufland",
-    "czkPerKg": 159.0,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
-    "reason": "store_missing"
    },
    {
     "ingredientId": "klobasa",
     "store": "lidl",
     "czkPerKg": 299.5,
     "lastSeen": "2026-11-24",
-    "ageDays": 13,
-    "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "klobasa",
-    "store": "penny",
-    "czkPerKg": 234.5,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
-    "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "klobasa",
-    "store": "tesco",
-    "czkPerKg": 266.5,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
-    "reason": "store_missing"
-   },
-   {
-    "ingredientId": "kokosove_mleko",
-    "store": "albert",
-    "czkPerKg": 92.2,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
+    "ageDays": 14,
     "reason": "not_matched_today"
    },
    {
@@ -2556,15 +1709,7 @@
     "store": "billa",
     "czkPerKg": 107.2,
     "lastSeen": "2026-12-01",
-    "ageDays": 6,
-    "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "kokosove_mleko",
-    "store": "penny",
-    "czkPerKg": 62.2,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
+    "ageDays": 7,
     "reason": "not_matched_today"
    },
    {
@@ -2572,15 +1717,7 @@
     "store": "billa",
     "czkPerKg": 21.3,
     "lastSeen": "2026-12-01",
-    "ageDays": 6,
-    "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "kompot_ananasovy",
-    "store": "billa",
-    "czkPerKg": 42.4,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
+    "ageDays": 7,
     "reason": "not_matched_today"
    },
    {
@@ -2588,7 +1725,7 @@
     "store": "globus",
     "czkPerKg": 54.8,
     "lastSeen": "2026-11-17",
-    "ageDays": 20,
+    "ageDays": 21,
     "reason": "not_matched_today"
    },
    {
@@ -2596,31 +1733,7 @@
     "store": "globus",
     "czkPerKg": 87.9,
     "lastSeen": "2026-11-24",
-    "ageDays": 13,
-    "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "kozi_syr",
-    "store": "albert",
-    "czkPerKg": 399.0,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
-    "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "kozi_syr",
-    "store": "billa",
-    "czkPerKg": 689.0,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
-    "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "kozi_syr",
-    "store": "globus",
-    "czkPerKg": 549.0,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
+    "ageDays": 14,
     "reason": "not_matched_today"
    },
    {
@@ -2628,15 +1741,15 @@
     "store": "kaufland",
     "czkPerKg": 441.8,
     "lastSeen": "2026-12-01",
-    "ageDays": 6,
-    "reason": "store_missing"
+    "ageDays": 7,
+    "reason": "not_matched_today"
    },
    {
     "ingredientId": "kralik",
     "store": "albert",
     "czkPerKg": 199.0,
     "lastSeen": "2026-11-24",
-    "ageDays": 13,
+    "ageDays": 14,
     "reason": "not_matched_today"
    },
    {
@@ -2644,7 +1757,7 @@
     "store": "billa",
     "czkPerKg": 199.9,
     "lastSeen": "2026-11-17",
-    "ageDays": 20,
+    "ageDays": 21,
     "reason": "not_matched_today"
    },
    {
@@ -2652,7 +1765,7 @@
     "store": "globus",
     "czkPerKg": 239.0,
     "lastSeen": "2026-11-24",
-    "ageDays": 13,
+    "ageDays": 14,
     "reason": "not_matched_today"
    },
    {
@@ -2660,47 +1773,15 @@
     "store": "kaufland",
     "czkPerKg": 184.9,
     "lastSeen": "2026-12-01",
-    "ageDays": 6,
-    "reason": "store_missing"
+    "ageDays": 7,
+    "reason": "not_matched_today"
    },
    {
     "ingredientId": "kralik",
     "store": "lidl",
     "czkPerKg": 199.9,
     "lastSeen": "2026-12-05",
-    "ageDays": 2,
-    "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "krevety",
-    "store": "billa",
-    "czkPerKg": 519.6,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
-    "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "krevety",
-    "store": "kaufland",
-    "czkPerKg": 499.5,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
-    "reason": "store_missing"
-   },
-   {
-    "ingredientId": "krevety",
-    "store": "lidl",
-    "czkPerKg": 319.7,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
-    "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "krevety",
-    "store": "penny",
-    "czkPerKg": 359.6,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
+    "ageDays": 3,
     "reason": "not_matched_today"
    },
    {
@@ -2708,15 +1789,15 @@
     "store": "tesco",
     "czkPerKg": 332.9,
     "lastSeen": "2026-11-17",
-    "ageDays": 20,
-    "reason": "store_missing"
+    "ageDays": 21,
+    "reason": "not_matched_today"
    },
    {
     "ingredientId": "kruti_prsa",
     "store": "billa",
     "czkPerKg": 189.9,
     "lastSeen": "2026-11-24",
-    "ageDays": 13,
+    "ageDays": 14,
     "reason": "not_matched_today"
    },
    {
@@ -2724,7 +1805,7 @@
     "store": "globus",
     "czkPerKg": 219.9,
     "lastSeen": "2026-11-17",
-    "ageDays": 20,
+    "ageDays": 21,
     "reason": "not_matched_today"
    },
    {
@@ -2732,15 +1813,7 @@
     "store": "kaufland",
     "czkPerKg": 189.9,
     "lastSeen": "2026-11-29",
-    "ageDays": 8,
-    "reason": "store_missing"
-   },
-   {
-    "ingredientId": "kruti_prsa",
-    "store": "penny",
-    "czkPerKg": 199.9,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
+    "ageDays": 9,
     "reason": "not_matched_today"
    },
    {
@@ -2748,7 +1821,7 @@
     "store": "globus",
     "czkPerKg": 209.0,
     "lastSeen": "2026-11-17",
-    "ageDays": 20,
+    "ageDays": 21,
     "reason": "not_matched_today"
    },
    {
@@ -2756,7 +1829,7 @@
     "store": "globus",
     "czkPerKg": 87.2,
     "lastSeen": "2026-12-01",
-    "ageDays": 6,
+    "ageDays": 7,
     "reason": "not_matched_today"
    },
    {
@@ -2764,7 +1837,7 @@
     "store": "penny",
     "czkPerKg": 69.8,
     "lastSeen": "2026-11-24",
-    "ageDays": 13,
+    "ageDays": 14,
     "reason": "not_matched_today"
    },
    {
@@ -2772,7 +1845,7 @@
     "store": "globus",
     "czkPerKg": 39.9,
     "lastSeen": "2026-12-01",
-    "ageDays": 6,
+    "ageDays": 7,
     "reason": "not_matched_today"
    },
    {
@@ -2780,23 +1853,15 @@
     "store": "kaufland",
     "czkPerKg": 69.9,
     "lastSeen": "2026-11-24",
-    "ageDays": 13,
-    "reason": "store_missing"
+    "ageDays": 14,
+    "reason": "not_matched_today"
    },
    {
     "ingredientId": "kure_cele",
     "store": "lidl",
     "czkPerKg": 49.9,
     "lastSeen": "2026-12-05",
-    "ageDays": 2,
-    "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "kure_cele",
-    "store": "penny",
-    "czkPerKg": 49.9,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
+    "ageDays": 3,
     "reason": "not_matched_today"
    },
    {
@@ -2804,23 +1869,15 @@
     "store": "tesco",
     "czkPerKg": 64.9,
     "lastSeen": "2026-11-29",
-    "ageDays": 8,
-    "reason": "store_missing"
-   },
-   {
-    "ingredientId": "kureci_jatra",
-    "store": "kaufland",
-    "czkPerKg": 72.9,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
-    "reason": "store_missing"
+    "ageDays": 9,
+    "reason": "not_matched_today"
    },
    {
     "ingredientId": "kureci_jatra",
     "store": "penny",
     "czkPerKg": 39.8,
     "lastSeen": "2026-12-01",
-    "ageDays": 6,
+    "ageDays": 7,
     "reason": "not_matched_today"
    },
    {
@@ -2828,7 +1885,7 @@
     "store": "billa",
     "czkPerKg": 159.0,
     "lastSeen": "2026-12-01",
-    "ageDays": 6,
+    "ageDays": 7,
     "reason": "not_matched_today"
    },
    {
@@ -2836,15 +1893,15 @@
     "store": "kaufland",
     "czkPerKg": 79.9,
     "lastSeen": "2026-11-24",
-    "ageDays": 13,
-    "reason": "store_missing"
+    "ageDays": 14,
+    "reason": "not_matched_today"
    },
    {
     "ingredientId": "kureci_kridla",
     "store": "lidl",
     "czkPerKg": 119.9,
     "lastSeen": "2026-11-29",
-    "ageDays": 8,
+    "ageDays": 9,
     "reason": "not_matched_today"
    },
    {
@@ -2852,15 +1909,15 @@
     "store": "tesco",
     "czkPerKg": 79.9,
     "lastSeen": "2026-11-17",
-    "ageDays": 20,
-    "reason": "store_missing"
+    "ageDays": 21,
+    "reason": "not_matched_today"
    },
    {
     "ingredientId": "kureci_nugety",
     "store": "albert",
     "czkPerKg": 235.7,
     "lastSeen": "2026-12-01",
-    "ageDays": 6,
+    "ageDays": 7,
     "reason": "not_matched_today"
    },
    {
@@ -2868,7 +1925,7 @@
     "store": "albert",
     "czkPerKg": 129.9,
     "lastSeen": "2026-12-05",
-    "ageDays": 2,
+    "ageDays": 3,
     "reason": "not_matched_today"
    },
    {
@@ -2876,7 +1933,7 @@
     "store": "billa",
     "czkPerKg": 175.3,
     "lastSeen": "2026-12-01",
-    "ageDays": 6,
+    "ageDays": 7,
     "reason": "not_matched_today"
    },
    {
@@ -2884,15 +1941,15 @@
     "store": "kaufland",
     "czkPerKg": 221.9,
     "lastSeen": "2026-12-01",
-    "ageDays": 6,
-    "reason": "store_missing"
+    "ageDays": 7,
+    "reason": "not_matched_today"
    },
    {
     "ingredientId": "kureci_prsa",
     "store": "penny",
     "czkPerKg": 89.9,
     "lastSeen": "2026-11-24",
-    "ageDays": 13,
+    "ageDays": 14,
     "reason": "not_matched_today"
    },
    {
@@ -2900,47 +1957,15 @@
     "store": "albert",
     "czkPerKg": 366.3,
     "lastSeen": "2026-11-17",
-    "ageDays": 20,
+    "ageDays": 21,
     "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "kureci_stehenni_rizky",
-    "store": "kaufland",
-    "czkPerKg": 129.9,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
-    "reason": "store_missing"
-   },
-   {
-    "ingredientId": "kureci_stehenni_rizky",
-    "store": "penny",
-    "czkPerKg": 109.9,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
-    "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "kureci_stehna",
-    "store": "albert",
-    "czkPerKg": 99.9,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
-    "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "kureci_stehna",
-    "store": "kaufland",
-    "czkPerKg": 79.9,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
-    "reason": "store_missing"
    },
    {
     "ingredientId": "kureci_stehna",
     "store": "lidl",
     "czkPerKg": 79.9,
     "lastSeen": "2026-12-05",
-    "ageDays": 2,
+    "ageDays": 3,
     "reason": "not_matched_today"
    },
    {
@@ -2948,23 +1973,15 @@
     "store": "penny",
     "czkPerKg": 79.9,
     "lastSeen": "2026-12-05",
-    "ageDays": 2,
+    "ageDays": 3,
     "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "kureci_stehna",
-    "store": "tesco",
-    "czkPerKg": 89.9,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
-    "reason": "store_missing"
    },
    {
     "ingredientId": "kuskus",
     "store": "albert",
     "czkPerKg": 69.8,
     "lastSeen": "2026-12-01",
-    "ageDays": 6,
+    "ageDays": 7,
     "reason": "not_matched_today"
    },
    {
@@ -2972,15 +1989,15 @@
     "store": "kaufland",
     "czkPerKg": 149.6,
     "lastSeen": "2026-12-01",
-    "ageDays": 6,
-    "reason": "store_missing"
+    "ageDays": 7,
+    "reason": "not_matched_today"
    },
    {
     "ingredientId": "kuskus",
     "store": "penny",
     "czkPerKg": 39.8,
     "lastSeen": "2026-12-01",
-    "ageDays": 6,
+    "ageDays": 7,
     "reason": "not_matched_today"
    },
    {
@@ -2988,7 +2005,7 @@
     "store": "albert",
     "czkPerKg": 373.8,
     "lastSeen": "2026-11-24",
-    "ageDays": 13,
+    "ageDays": 14,
     "reason": "not_matched_today"
    },
    {
@@ -2996,15 +2013,7 @@
     "store": "albert",
     "czkPerKg": 27.9,
     "lastSeen": "2026-11-24",
-    "ageDays": 13,
-    "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "kysane_zeli",
-    "store": "billa",
-    "czkPerKg": 33.8,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
+    "ageDays": 14,
     "reason": "not_matched_today"
    },
    {
@@ -3012,23 +2021,15 @@
     "store": "globus",
     "czkPerKg": 37.2,
     "lastSeen": "2026-11-24",
-    "ageDays": 13,
+    "ageDays": 14,
     "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "kysane_zeli",
-    "store": "kaufland",
-    "czkPerKg": 25.8,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
-    "reason": "store_missing"
    },
    {
     "ingredientId": "kysane_zeli",
     "store": "penny",
     "czkPerKg": 42.1,
     "lastSeen": "2026-11-17",
-    "ageDays": 20,
+    "ageDays": 21,
     "reason": "not_matched_today"
    },
    {
@@ -3036,7 +2037,7 @@
     "store": "albert",
     "czkPerKg": 35.8,
     "lastSeen": "2026-11-17",
-    "ageDays": 20,
+    "ageDays": 21,
     "reason": "not_matched_today"
    },
    {
@@ -3044,23 +2045,15 @@
     "store": "globus",
     "czkPerKg": 114.8,
     "lastSeen": "2026-11-17",
-    "ageDays": 20,
+    "ageDays": 21,
     "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "kysane_zeli_cervene",
-    "store": "kaufland",
-    "czkPerKg": 29.8,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
-    "reason": "store_missing"
    },
    {
     "ingredientId": "lasagne_platy",
     "store": "lidl",
     "czkPerKg": 139.6,
     "lastSeen": "2026-11-20",
-    "ageDays": 17,
+    "ageDays": 18,
     "reason": "not_matched_today"
    },
    {
@@ -3068,7 +2061,7 @@
     "store": "albert",
     "czkPerKg": 39.9,
     "lastSeen": "2026-11-24",
-    "ageDays": 13,
+    "ageDays": 14,
     "reason": "not_matched_today"
    },
    {
@@ -3076,15 +2069,7 @@
     "store": "globus",
     "czkPerKg": 39.9,
     "lastSeen": "2026-12-01",
-    "ageDays": 6,
-    "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "listove_teste",
-    "store": "billa",
-    "czkPerKg": 96.0,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
+    "ageDays": 7,
     "reason": "not_matched_today"
    },
    {
@@ -3092,127 +2077,55 @@
     "store": "globus",
     "czkPerKg": 66.3,
     "lastSeen": "2026-12-01",
-    "ageDays": 6,
+    "ageDays": 7,
     "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "listove_teste",
-    "store": "kaufland",
-    "czkPerKg": 72.4,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
-    "reason": "store_missing"
    },
    {
     "ingredientId": "listove_teste",
     "store": "lidl",
     "czkPerKg": 73.8,
     "lastSeen": "2026-11-29",
-    "ageDays": 8,
+    "ageDays": 9,
     "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "listove_teste",
-    "store": "penny",
-    "czkPerKg": 53.7,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
-    "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "listove_teste",
-    "store": "tesco",
-    "czkPerKg": 101.5,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
-    "reason": "store_missing"
    },
    {
     "ingredientId": "losos",
     "store": "kaufland",
     "czkPerKg": 289.0,
     "lastSeen": "2026-12-01",
-    "ageDays": 6,
-    "reason": "store_missing"
+    "ageDays": 7,
+    "reason": "not_matched_today"
    },
    {
     "ingredientId": "losos",
     "store": "lidl",
     "czkPerKg": 299.0,
     "lastSeen": "2026-12-06",
-    "ageDays": 1,
-    "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "losos",
-    "store": "penny",
-    "czkPerKg": 191.7,
-    "lastSeen": "2026-12-05",
     "ageDays": 2,
     "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "losos",
-    "store": "tesco",
-    "czkPerKg": 349.0,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
-    "reason": "store_missing"
    },
    {
     "ingredientId": "maasdam",
     "store": "globus",
     "czkPerKg": 169.0,
     "lastSeen": "2026-12-01",
-    "ageDays": 6,
+    "ageDays": 7,
     "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "majoneza",
-    "store": "albert",
-    "czkPerKg": 129.4,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
-    "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "majoneza",
-    "store": "kaufland",
-    "czkPerKg": 99.8,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
-    "reason": "store_missing"
    },
    {
     "ingredientId": "majoneza",
     "store": "lidl",
     "czkPerKg": 91.8,
     "lastSeen": "2026-12-05",
-    "ageDays": 2,
+    "ageDays": 3,
     "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "majoneza",
-    "store": "penny",
-    "czkPerKg": 96.0,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
-    "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "majoneza",
-    "store": "tesco",
-    "czkPerKg": 109.8,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
-    "reason": "store_missing"
    },
    {
     "ingredientId": "mak",
     "store": "lidl",
     "czkPerKg": 124.5,
     "lastSeen": "2026-11-20",
-    "ageDays": 17,
+    "ageDays": 18,
     "reason": "not_matched_today"
    },
    {
@@ -3220,15 +2133,7 @@
     "store": "albert",
     "czkPerKg": 249.4,
     "lastSeen": "2026-12-01",
-    "ageDays": 6,
-    "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "makrela",
-    "store": "billa",
-    "czkPerKg": 255.0,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
+    "ageDays": 7,
     "reason": "not_matched_today"
    },
    {
@@ -3236,15 +2141,15 @@
     "store": "tesco",
     "czkPerKg": 264.1,
     "lastSeen": "2026-12-01",
-    "ageDays": 6,
-    "reason": "store_missing"
+    "ageDays": 7,
+    "reason": "not_matched_today"
    },
    {
     "ingredientId": "maliny",
     "store": "billa",
     "czkPerKg": 399.2,
     "lastSeen": "2026-12-01",
-    "ageDays": 6,
+    "ageDays": 7,
     "reason": "not_matched_today"
    },
    {
@@ -3252,15 +2157,15 @@
     "store": "kaufland",
     "czkPerKg": 359.2,
     "lastSeen": "2026-12-01",
-    "ageDays": 6,
-    "reason": "store_missing"
+    "ageDays": 7,
+    "reason": "not_matched_today"
    },
    {
     "ingredientId": "maliny",
     "store": "penny",
     "czkPerKg": 155.3,
     "lastSeen": "2026-12-01",
-    "ageDays": 6,
+    "ageDays": 7,
     "reason": "not_matched_today"
    },
    {
@@ -3268,15 +2173,15 @@
     "store": "tesco",
     "czkPerKg": 359.2,
     "lastSeen": "2026-12-05",
-    "ageDays": 2,
-    "reason": "store_missing"
+    "ageDays": 3,
+    "reason": "not_matched_today"
    },
    {
     "ingredientId": "mandarinka",
     "store": "globus",
     "czkPerKg": 24.9,
     "lastSeen": "2026-12-01",
-    "ageDays": 6,
+    "ageDays": 7,
     "reason": "not_matched_today"
    },
    {
@@ -3284,14 +2189,6 @@
     "store": "lidl",
     "czkPerKg": 21.9,
     "lastSeen": "2026-12-06",
-    "ageDays": 1,
-    "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "mandle",
-    "store": "globus",
-    "czkPerKg": 259.8,
-    "lastSeen": "2026-12-05",
     "ageDays": 2,
     "reason": "not_matched_today"
    },
@@ -3300,47 +2197,7 @@
     "store": "kaufland",
     "czkPerKg": 274.2,
     "lastSeen": "2026-11-17",
-    "ageDays": 20,
-    "reason": "store_missing"
-   },
-   {
-    "ingredientId": "mandle",
-    "store": "lidl",
-    "czkPerKg": 299.5,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
-    "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "mandle",
-    "store": "penny",
-    "czkPerKg": 214.7,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
-    "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "mandle",
-    "store": "tesco",
-    "czkPerKg": 259.8,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
-    "reason": "store_missing"
-   },
-   {
-    "ingredientId": "mango",
-    "store": "albert",
-    "czkPerKg": 170.5,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
-    "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "mango",
-    "store": "billa",
-    "czkPerKg": 99.7,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
+    "ageDays": 21,
     "reason": "not_matched_today"
    },
    {
@@ -3348,15 +2205,15 @@
     "store": "kaufland",
     "czkPerKg": 105.4,
     "lastSeen": "2026-11-24",
-    "ageDays": 13,
-    "reason": "store_missing"
+    "ageDays": 14,
+    "reason": "not_matched_today"
    },
    {
     "ingredientId": "mango",
     "store": "penny",
     "czkPerKg": 56.9,
     "lastSeen": "2026-11-29",
-    "ageDays": 8,
+    "ageDays": 9,
     "reason": "not_matched_today"
    },
    {
@@ -3364,55 +2221,23 @@
     "store": "tesco",
     "czkPerKg": 71.1,
     "lastSeen": "2026-12-01",
-    "ageDays": 6,
-    "reason": "store_missing"
+    "ageDays": 7,
+    "reason": "not_matched_today"
    },
    {
     "ingredientId": "marcipan",
     "store": "billa",
     "czkPerKg": 374.5,
     "lastSeen": "2026-12-01",
-    "ageDays": 6,
+    "ageDays": 7,
     "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "margarin",
-    "store": "albert",
-    "czkPerKg": 77.6,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
-    "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "margarin",
-    "store": "billa",
-    "czkPerKg": 158.2,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
-    "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "margarin",
-    "store": "kaufland",
-    "czkPerKg": 89.9,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
-    "reason": "store_missing"
    },
    {
     "ingredientId": "margarin",
     "store": "lidl",
     "czkPerKg": 89.9,
     "lastSeen": "2026-12-01",
-    "ageDays": 6,
-    "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "margarin",
-    "store": "penny",
-    "czkPerKg": 99.8,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
+    "ageDays": 7,
     "reason": "not_matched_today"
    },
    {
@@ -3420,15 +2245,7 @@
     "store": "tesco",
     "czkPerKg": 137.2,
     "lastSeen": "2026-12-01",
-    "ageDays": 6,
-    "reason": "store_missing"
-   },
-   {
-    "ingredientId": "mascarpone",
-    "store": "albert",
-    "czkPerKg": 256.1,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
+    "ageDays": 7,
     "reason": "not_matched_today"
    },
    {
@@ -3436,7 +2253,7 @@
     "store": "billa",
     "czkPerKg": 109.8,
     "lastSeen": "2026-11-24",
-    "ageDays": 13,
+    "ageDays": 14,
     "reason": "not_matched_today"
    },
    {
@@ -3444,39 +2261,15 @@
     "store": "kaufland",
     "czkPerKg": 139.6,
     "lastSeen": "2026-11-24",
-    "ageDays": 13,
-    "reason": "store_missing"
+    "ageDays": 14,
+    "reason": "not_matched_today"
    },
    {
     "ingredientId": "mascarpone",
     "store": "lidl",
     "czkPerKg": 119.6,
     "lastSeen": "2026-12-05",
-    "ageDays": 2,
-    "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "mascarpone",
-    "store": "penny",
-    "czkPerKg": 159.6,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
-    "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "mascarpone",
-    "store": "tesco",
-    "czkPerKg": 139.8,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
-    "reason": "store_missing"
-   },
-   {
-    "ingredientId": "maslo",
-    "store": "billa",
-    "czkPerKg": 107.6,
-    "lastSeen": "2026-12-01",
-    "ageDays": 6,
+    "ageDays": 3,
     "reason": "not_matched_today"
    },
    {
@@ -3484,47 +2277,23 @@
     "store": "kaufland",
     "czkPerKg": 129.6,
     "lastSeen": "2026-12-01",
-    "ageDays": 6,
-    "reason": "store_missing"
+    "ageDays": 7,
+    "reason": "not_matched_today"
    },
    {
     "ingredientId": "maslo",
     "store": "lidl",
     "czkPerKg": 79.6,
     "lastSeen": "2026-12-01",
-    "ageDays": 6,
+    "ageDays": 7,
     "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "maslo",
-    "store": "tesco",
-    "czkPerKg": 139.6,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
-    "reason": "store_missing"
    },
    {
     "ingredientId": "matcha",
     "store": "billa",
     "czkPerKg": 4284.3,
     "lastSeen": "2026-11-17",
-    "ageDays": 20,
-    "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "med",
-    "store": "billa",
-    "czkPerKg": 314.0,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
-    "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "med",
-    "store": "globus",
-    "czkPerKg": 596.1,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
+    "ageDays": 21,
     "reason": "not_matched_today"
    },
    {
@@ -3532,39 +2301,15 @@
     "store": "kaufland",
     "czkPerKg": 153.7,
     "lastSeen": "2026-12-01",
-    "ageDays": 6,
-    "reason": "store_missing"
-   },
-   {
-    "ingredientId": "med",
-    "store": "lidl",
-    "czkPerKg": 116.6,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
+    "ageDays": 7,
     "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "med",
-    "store": "penny",
-    "czkPerKg": 599.0,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
-    "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "med",
-    "store": "tesco",
-    "czkPerKg": 699.0,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
-    "reason": "store_missing"
    },
    {
     "ingredientId": "meloun_vodni",
     "store": "albert",
     "czkPerKg": 41.4,
     "lastSeen": "2026-11-24",
-    "ageDays": 13,
+    "ageDays": 14,
     "reason": "not_matched_today"
    },
    {
@@ -3572,7 +2317,7 @@
     "store": "billa",
     "czkPerKg": 32.4,
     "lastSeen": "2026-12-01",
-    "ageDays": 6,
+    "ageDays": 7,
     "reason": "not_matched_today"
    },
    {
@@ -3580,7 +2325,7 @@
     "store": "globus",
     "czkPerKg": 34.9,
     "lastSeen": "2026-11-24",
-    "ageDays": 13,
+    "ageDays": 14,
     "reason": "not_matched_today"
    },
    {
@@ -3588,15 +2333,15 @@
     "store": "kaufland",
     "czkPerKg": 39.9,
     "lastSeen": "2026-11-17",
-    "ageDays": 20,
-    "reason": "store_missing"
+    "ageDays": 21,
+    "reason": "not_matched_today"
    },
    {
     "ingredientId": "mineralka",
     "store": "billa",
     "czkPerKg": 9.3,
     "lastSeen": "2026-11-24",
-    "ageDays": 13,
+    "ageDays": 14,
     "reason": "not_matched_today"
    },
    {
@@ -3604,15 +2349,7 @@
     "store": "lidl",
     "czkPerKg": 10.6,
     "lastSeen": "2026-11-20",
-    "ageDays": 17,
-    "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "mleko_15",
-    "store": "albert",
-    "czkPerKg": 19.8,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
+    "ageDays": 18,
     "reason": "not_matched_today"
    },
    {
@@ -3620,7 +2357,7 @@
     "store": "billa",
     "czkPerKg": 15.4,
     "lastSeen": "2026-12-01",
-    "ageDays": 6,
+    "ageDays": 7,
     "reason": "not_matched_today"
    },
    {
@@ -3628,23 +2365,15 @@
     "store": "globus",
     "czkPerKg": 8.6,
     "lastSeen": "2026-12-01",
-    "ageDays": 6,
+    "ageDays": 7,
     "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "mleko_15",
-    "store": "kaufland",
-    "czkPerKg": 14.5,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
-    "reason": "store_missing"
    },
    {
     "ingredientId": "mleko_15",
     "store": "lidl",
     "czkPerKg": 16.4,
     "lastSeen": "2026-11-20",
-    "ageDays": 17,
+    "ageDays": 18,
     "reason": "not_matched_today"
    },
    {
@@ -3652,7 +2381,7 @@
     "store": "penny",
     "czkPerKg": 9.6,
     "lastSeen": "2026-11-21",
-    "ageDays": 16,
+    "ageDays": 17,
     "reason": "not_matched_today"
    },
    {
@@ -3660,47 +2389,15 @@
     "store": "tesco",
     "czkPerKg": 9.6,
     "lastSeen": "2026-12-05",
-    "ageDays": 2,
-    "reason": "store_missing"
-   },
-   {
-    "ingredientId": "mleko_35",
-    "store": "albert",
-    "czkPerKg": 16.4,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
+    "ageDays": 3,
     "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "mleko_35",
-    "store": "globus",
-    "czkPerKg": 31.9,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
-    "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "mleko_35",
-    "store": "kaufland",
-    "czkPerKg": 16.4,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
-    "reason": "store_missing"
    },
    {
     "ingredientId": "mleko_35",
     "store": "lidl",
     "czkPerKg": 11.6,
     "lastSeen": "2026-11-25",
-    "ageDays": 12,
-    "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "mleko_35",
-    "store": "penny",
-    "czkPerKg": 19.3,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
+    "ageDays": 13,
     "reason": "not_matched_today"
    },
    {
@@ -3708,15 +2405,15 @@
     "store": "tesco",
     "czkPerKg": 16.4,
     "lastSeen": "2026-12-01",
-    "ageDays": 6,
-    "reason": "store_missing"
+    "ageDays": 7,
+    "reason": "not_matched_today"
    },
    {
     "ingredientId": "mleko_bez_laktozy",
     "store": "lidl",
     "czkPerKg": 19.8,
     "lastSeen": "2026-11-20",
-    "ageDays": 17,
+    "ageDays": 18,
     "reason": "not_matched_today"
    },
    {
@@ -3724,23 +2421,15 @@
     "store": "albert",
     "czkPerKg": 229.0,
     "lastSeen": "2026-12-01",
-    "ageDays": 6,
+    "ageDays": 7,
     "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "mlete_hovezi",
-    "store": "kaufland",
-    "czkPerKg": 237.2,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
-    "reason": "store_missing"
    },
    {
     "ingredientId": "mlete_hovezi",
     "store": "lidl",
     "czkPerKg": 259.8,
     "lastSeen": "2026-11-29",
-    "ageDays": 8,
+    "ageDays": 9,
     "reason": "not_matched_today"
    },
    {
@@ -3748,7 +2437,7 @@
     "store": "albert",
     "czkPerKg": 187.3,
     "lastSeen": "2026-11-17",
-    "ageDays": 20,
+    "ageDays": 21,
     "reason": "not_matched_today"
    },
    {
@@ -3756,15 +2445,15 @@
     "store": "tesco",
     "czkPerKg": 139.8,
     "lastSeen": "2026-12-01",
-    "ageDays": 6,
-    "reason": "store_missing"
+    "ageDays": 7,
+    "reason": "not_matched_today"
    },
    {
     "ingredientId": "mlete_maso_mix",
     "store": "albert",
     "czkPerKg": 183.1,
     "lastSeen": "2026-12-01",
-    "ageDays": 6,
+    "ageDays": 7,
     "reason": "not_matched_today"
    },
    {
@@ -3772,31 +2461,23 @@
     "store": "kaufland",
     "czkPerKg": 165.8,
     "lastSeen": "2026-12-01",
-    "ageDays": 6,
-    "reason": "store_missing"
+    "ageDays": 7,
+    "reason": "not_matched_today"
    },
    {
     "ingredientId": "mlete_maso_mix",
     "store": "lidl",
     "czkPerKg": 128.4,
     "lastSeen": "2026-12-06",
-    "ageDays": 1,
-    "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "mlete_maso_mix",
-    "store": "tesco",
-    "czkPerKg": 149.8,
-    "lastSeen": "2026-12-05",
     "ageDays": 2,
-    "reason": "store_missing"
+    "reason": "not_matched_today"
    },
    {
     "ingredientId": "mlete_veprove",
     "store": "albert",
     "czkPerKg": 124.8,
     "lastSeen": "2026-11-24",
-    "ageDays": 13,
+    "ageDays": 14,
     "reason": "not_matched_today"
    },
    {
@@ -3804,7 +2485,7 @@
     "store": "globus",
     "czkPerKg": 129.0,
     "lastSeen": "2026-12-01",
-    "ageDays": 6,
+    "ageDays": 7,
     "reason": "not_matched_today"
    },
    {
@@ -3812,31 +2493,23 @@
     "store": "kaufland",
     "czkPerKg": 109.8,
     "lastSeen": "2026-11-24",
-    "ageDays": 13,
-    "reason": "store_missing"
+    "ageDays": 14,
+    "reason": "not_matched_today"
    },
    {
     "ingredientId": "mlete_veprove",
     "store": "lidl",
     "czkPerKg": 124.8,
     "lastSeen": "2026-11-29",
-    "ageDays": 8,
+    "ageDays": 9,
     "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "mlete_veprove",
-    "store": "tesco",
-    "czkPerKg": 129.8,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
-    "reason": "store_missing"
    },
    {
     "ingredientId": "mochi_ryzove",
     "store": "globus",
     "czkPerKg": 498.0,
     "lastSeen": "2026-11-17",
-    "ageDays": 20,
+    "ageDays": 21,
     "reason": "not_matched_today"
    },
    {
@@ -3844,7 +2517,7 @@
     "store": "lidl",
     "czkPerKg": 333.3,
     "lastSeen": "2026-11-20",
-    "ageDays": 17,
+    "ageDays": 18,
     "reason": "not_matched_today"
    },
    {
@@ -3852,7 +2525,7 @@
     "store": "lidl",
     "czkPerKg": 10.9,
     "lastSeen": "2026-11-20",
-    "ageDays": 17,
+    "ageDays": 18,
     "reason": "not_matched_today"
    },
    {
@@ -3860,15 +2533,7 @@
     "store": "lidl",
     "czkPerKg": 32.4,
     "lastSeen": "2026-11-20",
-    "ageDays": 17,
-    "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "mozzarella",
-    "store": "billa",
-    "czkPerKg": 303.2,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
+    "ageDays": 18,
     "reason": "not_matched_today"
    },
    {
@@ -3876,47 +2541,7 @@
     "store": "globus",
     "czkPerKg": 279.0,
     "lastSeen": "2026-12-01",
-    "ageDays": 6,
-    "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "mozzarella",
-    "store": "kaufland",
-    "czkPerKg": 159.2,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
-    "reason": "store_missing"
-   },
-   {
-    "ingredientId": "mozzarella",
-    "store": "lidl",
-    "czkPerKg": 89.7,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
-    "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "mozzarella",
-    "store": "penny",
-    "czkPerKg": 179.5,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
-    "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "mozzarella",
-    "store": "tesco",
-    "czkPerKg": 169.0,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
-    "reason": "store_missing"
-   },
-   {
-    "ingredientId": "mrkev",
-    "store": "albert",
-    "czkPerKg": 53.2,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
+    "ageDays": 7,
     "reason": "not_matched_today"
    },
    {
@@ -3924,7 +2549,7 @@
     "store": "billa",
     "czkPerKg": 14.9,
     "lastSeen": "2026-12-01",
-    "ageDays": 6,
+    "ageDays": 7,
     "reason": "not_matched_today"
    },
    {
@@ -3932,7 +2557,7 @@
     "store": "globus",
     "czkPerKg": 12.9,
     "lastSeen": "2026-12-01",
-    "ageDays": 6,
+    "ageDays": 7,
     "reason": "not_matched_today"
    },
    {
@@ -3940,7 +2565,7 @@
     "store": "lidl",
     "czkPerKg": 11.9,
     "lastSeen": "2026-11-25",
-    "ageDays": 12,
+    "ageDays": 13,
     "reason": "not_matched_today"
    },
    {
@@ -3948,7 +2573,7 @@
     "store": "penny",
     "czkPerKg": 11.9,
     "lastSeen": "2026-11-22",
-    "ageDays": 15,
+    "ageDays": 16,
     "reason": "not_matched_today"
    },
    {
@@ -3956,47 +2581,15 @@
     "store": "tesco",
     "czkPerKg": 12.9,
     "lastSeen": "2026-11-24",
-    "ageDays": 13,
-    "reason": "store_missing"
-   },
-   {
-    "ingredientId": "niva",
-    "store": "billa",
-    "czkPerKg": 284.0,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
+    "ageDays": 14,
     "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "niva",
-    "store": "kaufland",
-    "czkPerKg": 259.0,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
-    "reason": "store_missing"
-   },
-   {
-    "ingredientId": "niva",
-    "store": "penny",
-    "czkPerKg": 249.0,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
-    "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "niva",
-    "store": "tesco",
-    "czkPerKg": 249.0,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
-    "reason": "store_missing"
    },
    {
     "ingredientId": "nudle_vajecne",
     "store": "lidl",
     "czkPerKg": 59.8,
     "lastSeen": "2026-11-20",
-    "ageDays": 17,
+    "ageDays": 18,
     "reason": "not_matched_today"
    },
    {
@@ -4004,7 +2597,7 @@
     "store": "billa",
     "czkPerKg": 46.3,
     "lastSeen": "2026-12-05",
-    "ageDays": 2,
+    "ageDays": 3,
     "reason": "not_matched_today"
    },
    {
@@ -4012,23 +2605,15 @@
     "store": "globus",
     "czkPerKg": 49.7,
     "lastSeen": "2026-12-01",
-    "ageDays": 6,
+    "ageDays": 7,
     "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "okurka_salatova",
-    "store": "kaufland",
-    "czkPerKg": 56.3,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
-    "reason": "store_missing"
    },
    {
     "ingredientId": "okurka_salatova",
     "store": "lidl",
     "czkPerKg": 73.0,
     "lastSeen": "2026-12-05",
-    "ageDays": 2,
+    "ageDays": 3,
     "reason": "not_matched_today"
    },
    {
@@ -4036,7 +2621,7 @@
     "store": "penny",
     "czkPerKg": 49.7,
     "lastSeen": "2026-12-05",
-    "ageDays": 2,
+    "ageDays": 3,
     "reason": "not_matched_today"
    },
    {
@@ -4044,47 +2629,15 @@
     "store": "tesco",
     "czkPerKg": 49.7,
     "lastSeen": "2026-11-22",
-    "ageDays": 15,
-    "reason": "store_missing"
-   },
-   {
-    "ingredientId": "olej_avokadovy",
-    "store": "billa",
-    "czkPerKg": 477.8,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
+    "ageDays": 16,
     "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "olej_olivovy",
-    "store": "albert",
-    "czkPerKg": 324.6,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
-    "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "olej_olivovy",
-    "store": "billa",
-    "czkPerKg": 347.6,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
-    "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "olej_olivovy",
-    "store": "kaufland",
-    "czkPerKg": 499.8,
-    "lastSeen": "2026-12-05",
-    "ageDays": 2,
-    "reason": "store_missing"
    },
    {
     "ingredientId": "olej_olivovy",
     "store": "lidl",
     "czkPerKg": 260.6,
     "lastSeen": "2026-12-05",
-    "ageDays": 2,
+    "ageDays": 3,
     "reason": "not_matched_today"
    },
    {
@@ -4092,65 +2645,1510 @@
     "store": "penny",
     "czkPerKg": 188.3,
     "lastSeen": "2026-12-05",
+    "ageDays": 3,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "olej_repkovy",
+    "store": "albert",
+    "czkPerKg": 49.9,
+    "lastSeen": "2026-12-01",
+    "ageDays": 7,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "olej_repkovy",
+    "store": "billa",
+    "czkPerKg": 54.2,
+    "lastSeen": "2026-12-01",
+    "ageDays": 7,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "olej_repkovy",
+    "store": "globus",
+    "czkPerKg": 30.3,
+    "lastSeen": "2026-11-24",
+    "ageDays": 14,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "olej_repkovy",
+    "store": "kaufland",
+    "czkPerKg": 35.8,
+    "lastSeen": "2026-12-01",
+    "ageDays": 7,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "olej_repkovy",
+    "store": "lidl",
+    "czkPerKg": 27.1,
+    "lastSeen": "2026-11-22",
+    "ageDays": 16,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "olej_repkovy",
+    "store": "penny",
+    "czkPerKg": 27.1,
+    "lastSeen": "2026-11-29",
+    "ageDays": 9,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "olej_sezamovy",
+    "store": "billa",
+    "czkPerKg": 303.9,
+    "lastSeen": "2026-11-24",
+    "ageDays": 14,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "olej_slunecnicovy",
+    "store": "globus",
+    "czkPerKg": 54.2,
+    "lastSeen": "2026-11-17",
+    "ageDays": 21,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "olej_slunecnicovy",
+    "store": "kaufland",
+    "czkPerKg": 29.8,
+    "lastSeen": "2026-12-04",
+    "ageDays": 4,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "olej_slunecnicovy",
+    "store": "lidl",
+    "czkPerKg": 40.1,
+    "lastSeen": "2026-11-20",
+    "ageDays": 18,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "orechy_smes",
+    "store": "globus",
+    "czkPerKg": 274.5,
+    "lastSeen": "2026-11-17",
+    "ageDays": 21,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "ovesne_vlocky",
+    "store": "albert",
+    "czkPerKg": 86.4,
+    "lastSeen": "2026-12-01",
+    "ageDays": 7,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "ovesne_vlocky",
+    "store": "kaufland",
+    "czkPerKg": 21.8,
+    "lastSeen": "2026-11-24",
+    "ageDays": 14,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "ovesne_vlocky",
+    "store": "penny",
+    "czkPerKg": 21.8,
+    "lastSeen": "2026-12-01",
+    "ageDays": 7,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "pancetta",
+    "store": "albert",
+    "czkPerKg": 998.6,
+    "lastSeen": "2026-12-01",
+    "ageDays": 7,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "paprika_bila",
+    "store": "globus",
+    "czkPerKg": 54.9,
+    "lastSeen": "2026-11-24",
+    "ageDays": 14,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "paprika_cervena",
+    "store": "penny",
+    "czkPerKg": 89.8,
+    "lastSeen": "2026-12-05",
+    "ageDays": 3,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "paprika_mleta_sladka",
+    "store": "albert",
+    "czkPerKg": 152.7,
+    "lastSeen": "2026-12-01",
+    "ageDays": 7,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "parky",
+    "store": "kaufland",
+    "czkPerKg": 99.0,
+    "lastSeen": "2026-12-05",
+    "ageDays": 3,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "parky",
+    "store": "penny",
+    "czkPerKg": 164.5,
+    "lastSeen": "2026-12-05",
+    "ageDays": 3,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "parmazan",
+    "store": "lidl",
+    "czkPerKg": 499.2,
+    "lastSeen": "2026-11-18",
+    "ageDays": 20,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "passata",
+    "store": "albert",
+    "czkPerKg": 49.1,
+    "lastSeen": "2026-12-01",
+    "ageDays": 7,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "passata",
+    "store": "penny",
+    "czkPerKg": 42.7,
+    "lastSeen": "2026-11-24",
+    "ageDays": 14,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "pastika_jatrova",
+    "store": "albert",
+    "czkPerKg": 161.5,
+    "lastSeen": "2026-11-24",
+    "ageDays": 14,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "penne",
+    "store": "lidl",
+    "czkPerKg": 31.8,
+    "lastSeen": "2026-11-20",
+    "ageDays": 18,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "pernikove_koreni",
+    "store": "billa",
+    "czkPerKg": 865.2,
+    "lastSeen": "2026-12-01",
+    "ageDays": 7,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "petrzel_koren",
+    "store": "albert",
+    "czkPerKg": 71.1,
+    "lastSeen": "2026-12-01",
+    "ageDays": 7,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "petrzel_koren",
+    "store": "billa",
+    "czkPerKg": 56.9,
+    "lastSeen": "2026-11-17",
+    "ageDays": 21,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "petrzel_koren",
+    "store": "kaufland",
+    "czkPerKg": 29.9,
+    "lastSeen": "2026-12-01",
+    "ageDays": 7,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "petrzel_koren",
+    "store": "lidl",
+    "czkPerKg": 29.9,
+    "lastSeen": "2026-11-22",
+    "ageDays": 16,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "petrzel_koren",
+    "store": "penny",
+    "czkPerKg": 51.1,
+    "lastSeen": "2026-11-29",
+    "ageDays": 9,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "piskoty",
+    "store": "globus",
+    "czkPerKg": 91.2,
+    "lastSeen": "2026-11-17",
+    "ageDays": 21,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "pistacie",
+    "store": "globus",
+    "czkPerKg": 299.8,
+    "lastSeen": "2026-11-24",
+    "ageDays": 14,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "pivo_lezak",
+    "store": "billa",
+    "czkPerKg": 25.8,
+    "lastSeen": "2026-11-24",
+    "ageDays": 14,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "pivo_lezak",
+    "store": "lidl",
+    "czkPerKg": 108.0,
+    "lastSeen": "2026-11-20",
+    "ageDays": 18,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "pivo_lezak",
+    "store": "penny",
+    "czkPerKg": 35.5,
+    "lastSeen": "2026-12-01",
+    "ageDays": 7,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "polnicek",
+    "store": "lidl",
+    "czkPerKg": 159.2,
+    "lastSeen": "2026-11-29",
+    "ageDays": 9,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "pomelo",
+    "store": "lidl",
+    "czkPerKg": 29.9,
+    "lastSeen": "2026-12-01",
+    "ageDays": 7,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "pomeranc",
+    "store": "kaufland",
+    "czkPerKg": 33.9,
+    "lastSeen": "2026-11-17",
+    "ageDays": 21,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "pomeranc",
+    "store": "lidl",
+    "czkPerKg": 34.9,
+    "lastSeen": "2026-12-05",
+    "ageDays": 3,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "porek",
+    "store": "billa",
+    "czkPerKg": 74.5,
+    "lastSeen": "2026-12-01",
+    "ageDays": 7,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "porek",
+    "store": "globus",
+    "czkPerKg": 62.0,
+    "lastSeen": "2026-11-17",
+    "ageDays": 21,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "porek",
+    "store": "penny",
+    "czkPerKg": 74.5,
+    "lastSeen": "2026-12-05",
+    "ageDays": 3,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "povidla",
+    "store": "globus",
+    "czkPerKg": 90.7,
+    "lastSeen": "2026-11-24",
+    "ageDays": 14,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "prazma",
+    "store": "lidl",
+    "czkPerKg": 289.0,
+    "lastSeen": "2026-11-20",
+    "ageDays": 18,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "pstruh",
+    "store": "albert",
+    "czkPerKg": 199.0,
+    "lastSeen": "2026-12-01",
+    "ageDays": 7,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "pstruh",
+    "store": "lidl",
+    "czkPerKg": 199.0,
+    "lastSeen": "2026-11-22",
+    "ageDays": 16,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "pstruh_uzeny",
+    "store": "lidl",
+    "czkPerKg": 932.7,
+    "lastSeen": "2026-12-01",
+    "ageDays": 7,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "quinoa",
+    "store": "albert",
+    "czkPerKg": 159.6,
+    "lastSeen": "2026-12-01",
+    "ageDays": 7,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "rajcata",
+    "store": "albert",
+    "czkPerKg": 64.9,
+    "lastSeen": "2026-11-17",
+    "ageDays": 21,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "rajcata",
+    "store": "billa",
+    "czkPerKg": 59.9,
+    "lastSeen": "2026-12-01",
+    "ageDays": 7,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "rajcata",
+    "store": "kaufland",
+    "czkPerKg": 133.0,
+    "lastSeen": "2026-12-05",
+    "ageDays": 3,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "rajcata",
+    "store": "penny",
+    "czkPerKg": 59.9,
+    "lastSeen": "2026-12-01",
+    "ageDays": 7,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "rajcata",
+    "store": "tesco",
+    "czkPerKg": 64.9,
+    "lastSeen": "2026-11-24",
+    "ageDays": 14,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "rajcata_sterilovana",
+    "store": "albert",
+    "czkPerKg": 49.8,
+    "lastSeen": "2026-12-01",
+    "ageDays": 7,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "rajcata_sterilovana",
+    "store": "globus",
+    "czkPerKg": 124.8,
+    "lastSeen": "2026-11-17",
+    "ageDays": 21,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "rajcatovy_protlak",
+    "store": "globus",
+    "czkPerKg": 92.1,
+    "lastSeen": "2026-12-01",
+    "ageDays": 7,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "rajcatovy_protlak",
+    "store": "kaufland",
+    "czkPerKg": 77.9,
+    "lastSeen": "2026-11-24",
+    "ageDays": 14,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "rajcatovy_protlak",
+    "store": "lidl",
+    "czkPerKg": 85.0,
+    "lastSeen": "2026-11-24",
+    "ageDays": 14,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "redkev_cerna",
+    "store": "globus",
+    "czkPerKg": 39.9,
+    "lastSeen": "2026-11-17",
+    "ageDays": 21,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "redkvicky",
+    "store": "billa",
+    "czkPerKg": 59.6,
+    "lastSeen": "2026-11-24",
+    "ageDays": 14,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "ricotta",
+    "store": "penny",
+    "czkPerKg": 99.6,
+    "lastSeen": "2026-12-01",
+    "ageDays": 7,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "rohlik",
+    "store": "billa",
+    "czkPerKg": 106.7,
+    "lastSeen": "2026-12-01",
+    "ageDays": 7,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "rohlik",
+    "store": "lidl",
+    "czkPerKg": 87.8,
+    "lastSeen": "2026-12-06",
     "ageDays": 2,
     "reason": "not_matched_today"
    },
    {
-    "ingredientId": "olej_olivovy",
+    "ingredientId": "romadur",
+    "store": "albert",
+    "czkPerKg": 135.2,
+    "lastSeen": "2026-12-01",
+    "ageDays": 7,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "romadur",
+    "store": "billa",
+    "czkPerKg": 66.0,
+    "lastSeen": "2026-11-24",
+    "ageDays": 14,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "romadur",
+    "store": "globus",
+    "czkPerKg": 249.0,
+    "lastSeen": "2026-12-01",
+    "ageDays": 7,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "rukola",
+    "store": "lidl",
+    "czkPerKg": 159.2,
+    "lastSeen": "2026-12-01",
+    "ageDays": 7,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "rukola",
+    "store": "penny",
+    "czkPerKg": 159.2,
+    "lastSeen": "2026-11-22",
+    "ageDays": 16,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "rukola",
     "store": "tesco",
-    "czkPerKg": 275.2,
+    "czkPerKg": 199.2,
+    "lastSeen": "2026-11-24",
+    "ageDays": 14,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "rum",
+    "store": "globus",
+    "czkPerKg": 255.1,
+    "lastSeen": "2026-11-17",
+    "ageDays": 21,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "rybi_file",
+    "store": "albert",
+    "czkPerKg": 266.3,
+    "lastSeen": "2026-12-01",
+    "ageDays": 7,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "rybi_file",
+    "store": "lidl",
+    "czkPerKg": 159.9,
+    "lastSeen": "2026-11-24",
+    "ageDays": 14,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "ryze_basmati",
+    "store": "albert",
+    "czkPerKg": 73.8,
+    "lastSeen": "2026-12-01",
+    "ageDays": 7,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "ryze_basmati",
+    "store": "kaufland",
+    "czkPerKg": 48.0,
+    "lastSeen": "2026-11-24",
+    "ageDays": 14,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "ryze_basmati",
+    "store": "penny",
+    "czkPerKg": 49.8,
+    "lastSeen": "2026-12-01",
+    "ageDays": 7,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "ryze_dlouhozrnna",
+    "store": "lidl",
+    "czkPerKg": 139.9,
+    "lastSeen": "2026-11-22",
+    "ageDays": 16,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "ryze_dlouhozrnna",
+    "store": "tesco",
+    "czkPerKg": 29.9,
+    "lastSeen": "2026-11-17",
+    "ageDays": 21,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "ryze_jasminova",
+    "store": "kaufland",
+    "czkPerKg": 38.0,
     "lastSeen": "2026-12-05",
+    "ageDays": 3,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "ryze_jasminova",
+    "store": "lidl",
+    "czkPerKg": 34.0,
+    "lastSeen": "2026-12-05",
+    "ageDays": 3,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "ryze_jasminova",
+    "store": "penny",
+    "czkPerKg": 40.8,
+    "lastSeen": "2026-12-01",
+    "ageDays": 7,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "sadlo",
+    "store": "kaufland",
+    "czkPerKg": 63.2,
+    "lastSeen": "2026-12-01",
+    "ageDays": 7,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "sadlo",
+    "store": "lidl",
+    "czkPerKg": 69.8,
+    "lastSeen": "2026-12-05",
+    "ageDays": 3,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "salam_trvanlivy",
+    "store": "albert",
+    "czkPerKg": 149.7,
+    "lastSeen": "2026-12-01",
+    "ageDays": 7,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "salam_trvanlivy",
+    "store": "billa",
+    "czkPerKg": 128.4,
+    "lastSeen": "2026-11-17",
+    "ageDays": 21,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "salam_trvanlivy",
+    "store": "globus",
+    "czkPerKg": 219.0,
+    "lastSeen": "2026-11-24",
+    "ageDays": 14,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "salat_ledovy",
+    "store": "billa",
+    "czkPerKg": 49.8,
+    "lastSeen": "2026-12-01",
+    "ageDays": 7,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "salat_ledovy",
+    "store": "kaufland",
+    "czkPerKg": 39.8,
+    "lastSeen": "2026-11-24",
+    "ageDays": 14,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "salat_ledovy",
+    "store": "penny",
+    "czkPerKg": 49.8,
+    "lastSeen": "2026-12-05",
+    "ageDays": 3,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "salatova_smes",
+    "store": "albert",
+    "czkPerKg": 213.6,
+    "lastSeen": "2026-12-01",
+    "ageDays": 7,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "salatova_smes",
+    "store": "lidl",
+    "czkPerKg": 183.2,
+    "lastSeen": "2026-11-18",
+    "ageDays": 20,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "sardinky_konzerva",
+    "store": "kaufland",
+    "czkPerKg": 117.2,
+    "lastSeen": "2026-11-17",
+    "ageDays": 21,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "sardinky_konzerva",
+    "store": "tesco",
+    "czkPerKg": 207.2,
+    "lastSeen": "2026-11-22",
+    "ageDays": 16,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "sekana_hotova",
+    "store": "globus",
+    "czkPerKg": 69.8,
+    "lastSeen": "2026-11-24",
+    "ageDays": 14,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "sirup_javorovy",
+    "store": "albert",
+    "czkPerKg": 333.0,
+    "lastSeen": "2026-11-24",
+    "ageDays": 14,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "skyr",
+    "store": "albert",
+    "czkPerKg": 130.0,
+    "lastSeen": "2026-11-17",
+    "ageDays": 21,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "slunecnicova_seminka",
+    "store": "globus",
+    "czkPerKg": 69.8,
+    "lastSeen": "2026-12-01",
+    "ageDays": 7,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "smetana_12",
+    "store": "albert",
+    "czkPerKg": 99.5,
+    "lastSeen": "2026-12-01",
+    "ageDays": 7,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "smetana_12",
+    "store": "globus",
+    "czkPerKg": 59.5,
+    "lastSeen": "2026-11-17",
+    "ageDays": 21,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "smetana_12",
+    "store": "kaufland",
+    "czkPerKg": 67.5,
+    "lastSeen": "2026-12-01",
+    "ageDays": 7,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "smetana_12",
+    "store": "tesco",
+    "czkPerKg": 71.7,
+    "lastSeen": "2026-12-01",
+    "ageDays": 7,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "smetana_33",
+    "store": "lidl",
+    "czkPerKg": 99.5,
+    "lastSeen": "2026-12-06",
     "ageDays": 2,
-    "reason": "store_missing"
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "smetana_zakysana",
+    "store": "globus",
+    "czkPerKg": 94.2,
+    "lastSeen": "2026-11-24",
+    "ageDays": 14,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "smetana_zakysana",
+    "store": "tesco",
+    "czkPerKg": 120.5,
+    "lastSeen": "2026-12-01",
+    "ageDays": 7,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "smetanovy_liker",
+    "store": "lidl",
+    "czkPerKg": 666.5,
+    "lastSeen": "2026-11-20",
+    "ageDays": 18,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "smetanovy_syr",
+    "store": "lidl",
+    "czkPerKg": 569.0,
+    "lastSeen": "2026-11-20",
+    "ageDays": 18,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "smetanovy_syr",
+    "store": "penny",
+    "czkPerKg": 123.8,
+    "lastSeen": "2026-11-24",
+    "ageDays": 14,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "sojova_omacka",
+    "store": "albert",
+    "czkPerKg": 121.6,
+    "lastSeen": "2026-11-24",
+    "ageDays": 14,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "spagety",
+    "store": "lidl",
+    "czkPerKg": 31.8,
+    "lastSeen": "2026-11-20",
+    "ageDays": 18,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "spekacek",
+    "store": "albert",
+    "czkPerKg": 189.0,
+    "lastSeen": "2026-11-24",
+    "ageDays": 14,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "spekacek",
+    "store": "globus",
+    "czkPerKg": 139.0,
+    "lastSeen": "2026-11-24",
+    "ageDays": 14,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "spekacek",
+    "store": "kaufland",
+    "czkPerKg": 89.0,
+    "lastSeen": "2026-11-24",
+    "ageDays": 14,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "spekacek",
+    "store": "tesco",
+    "czkPerKg": 166.5,
+    "lastSeen": "2026-12-01",
+    "ageDays": 7,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "spenat_cerstvy",
+    "store": "tesco",
+    "czkPerKg": 199.2,
+    "lastSeen": "2026-11-24",
+    "ageDays": 14,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "spenat_mrazeny",
+    "store": "billa",
+    "czkPerKg": 74.8,
+    "lastSeen": "2026-11-24",
+    "ageDays": 14,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "strouhanka",
+    "store": "albert",
+    "czkPerKg": 84.5,
+    "lastSeen": "2026-12-01",
+    "ageDays": 7,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "strouhanka",
+    "store": "kaufland",
+    "czkPerKg": 43.8,
+    "lastSeen": "2026-12-01",
+    "ageDays": 7,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "susene_fiky",
+    "store": "albert",
+    "czkPerKg": 149.5,
+    "lastSeen": "2026-12-01",
+    "ageDays": 7,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "susene_fiky",
+    "store": "globus",
+    "czkPerKg": 194.5,
+    "lastSeen": "2026-11-17",
+    "ageDays": 21,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "susene_merunky",
+    "store": "billa",
+    "czkPerKg": 87.3,
+    "lastSeen": "2026-11-17",
+    "ageDays": 21,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "susenky_karamelizovane",
+    "store": "globus",
+    "czkPerKg": 149.5,
+    "lastSeen": "2026-12-05",
+    "ageDays": 3,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "svestky",
+    "store": "penny",
+    "czkPerKg": 51.3,
+    "lastSeen": "2026-12-01",
+    "ageDays": 7,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "syr_raclette",
+    "store": "billa",
+    "czkPerKg": 719.2,
+    "lastSeen": "2026-11-17",
+    "ageDays": 21,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "tarhonya",
+    "store": "lidl",
+    "czkPerKg": 23.8,
+    "lastSeen": "2026-11-20",
+    "ageDays": 18,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "tatarska_omacka",
+    "store": "albert",
+    "czkPerKg": 152.2,
+    "lastSeen": "2026-11-24",
+    "ageDays": 14,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "taveny_syr",
+    "store": "billa",
+    "czkPerKg": 319.2,
+    "lastSeen": "2026-11-24",
+    "ageDays": 14,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "taveny_syr",
+    "store": "kaufland",
+    "czkPerKg": 287.2,
+    "lastSeen": "2026-11-24",
+    "ageDays": 14,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "taveny_syr",
+    "store": "penny",
+    "czkPerKg": 166.0,
+    "lastSeen": "2026-12-01",
+    "ageDays": 7,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "teleci_maso",
+    "store": "lidl",
+    "czkPerKg": 599.0,
+    "lastSeen": "2026-11-20",
+    "ageDays": 18,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "tofu",
+    "store": "albert",
+    "czkPerKg": 176.1,
+    "lastSeen": "2026-11-24",
+    "ageDays": 14,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "tofu",
+    "store": "tesco",
+    "czkPerKg": 155.9,
+    "lastSeen": "2026-12-01",
+    "ageDays": 7,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "tortilla",
+    "store": "albert",
+    "czkPerKg": 161.0,
+    "lastSeen": "2026-11-17",
+    "ageDays": 21,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "treska",
+    "store": "lidl",
+    "czkPerKg": 177.7,
+    "lastSeen": "2026-12-05",
+    "ageDays": 3,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "tunak_cerstvy",
+    "store": "kaufland",
+    "czkPerKg": 359.0,
+    "lastSeen": "2026-12-01",
+    "ageDays": 7,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "tunak_cerstvy",
+    "store": "penny",
+    "czkPerKg": 399.0,
+    "lastSeen": "2026-11-22",
+    "ageDays": 16,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "tunak_konzerva",
+    "store": "lidl",
+    "czkPerKg": 166.5,
+    "lastSeen": "2026-11-24",
+    "ageDays": 14,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "tvaruzky",
+    "store": "globus",
+    "czkPerKg": 199.5,
+    "lastSeen": "2026-12-01",
+    "ageDays": 7,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "uzene_maso",
+    "store": "albert",
+    "czkPerKg": 229.0,
+    "lastSeen": "2026-12-01",
+    "ageDays": 7,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "uzene_maso",
+    "store": "penny",
+    "czkPerKg": 219.0,
+    "lastSeen": "2026-12-01",
+    "ageDays": 7,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "vajecny_liker",
+    "store": "albert",
+    "czkPerKg": 163.4,
+    "lastSeen": "2026-12-01",
+    "ageDays": 7,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "vajecny_liker",
+    "store": "billa",
+    "czkPerKg": 133.2,
+    "lastSeen": "2026-12-01",
+    "ageDays": 7,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "vanilka_lusk",
+    "store": "penny",
+    "czkPerKg": 14966.7,
+    "lastSeen": "2026-11-17",
+    "ageDays": 21,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "vanilkovy_cukr",
+    "store": "albert",
+    "czkPerKg": 436.9,
+    "lastSeen": "2026-12-01",
+    "ageDays": 7,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "vanilkovy_cukr",
+    "store": "billa",
+    "czkPerKg": 172.2,
+    "lastSeen": "2026-11-24",
+    "ageDays": 14,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "vanilkovy_cukr",
+    "store": "globus",
+    "czkPerKg": 620.8,
+    "lastSeen": "2026-11-24",
+    "ageDays": 14,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "vejce",
+    "store": "kaufland",
+    "czkPerKg": 59.0,
+    "lastSeen": "2026-12-05",
+    "ageDays": 3,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "vejce",
+    "store": "lidl",
+    "czkPerKg": 45.5,
+    "lastSeen": "2026-12-06",
+    "ageDays": 2,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "vejce",
+    "store": "tesco",
+    "czkPerKg": 42.4,
+    "lastSeen": "2026-12-05",
+    "ageDays": 3,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "veprova_krkovice",
+    "store": "globus",
+    "czkPerKg": 109.0,
+    "lastSeen": "2026-11-24",
+    "ageDays": 14,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "veprova_krkovice",
+    "store": "kaufland",
+    "czkPerKg": 79.9,
+    "lastSeen": "2026-12-05",
+    "ageDays": 3,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "veprova_krkovice",
+    "store": "penny",
+    "czkPerKg": 89.9,
+    "lastSeen": "2026-11-22",
+    "ageDays": 16,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "veprova_kyta",
+    "store": "lidl",
+    "czkPerKg": 59.9,
+    "lastSeen": "2026-11-22",
+    "ageDays": 16,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "veprova_kyta",
+    "store": "penny",
+    "czkPerKg": 59.9,
+    "lastSeen": "2026-11-24",
+    "ageDays": 14,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "veprova_panenka",
+    "store": "lidl",
+    "czkPerKg": 129.9,
+    "lastSeen": "2026-11-29",
+    "ageDays": 9,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "veprova_panenka",
+    "store": "penny",
+    "czkPerKg": 149.9,
+    "lastSeen": "2026-11-22",
+    "ageDays": 16,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "veprova_pecene",
+    "store": "billa",
+    "czkPerKg": 84.8,
+    "lastSeen": "2026-12-01",
+    "ageDays": 7,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "veprova_pecene",
+    "store": "lidl",
+    "czkPerKg": 69.9,
+    "lastSeen": "2026-11-25",
+    "ageDays": 13,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "veprova_pecene",
+    "store": "penny",
+    "czkPerKg": 79.9,
+    "lastSeen": "2026-12-01",
+    "ageDays": 7,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "veprova_plec",
+    "store": "globus",
+    "czkPerKg": 99.0,
+    "lastSeen": "2026-11-17",
+    "ageDays": 21,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "veprova_plec",
+    "store": "lidl",
+    "czkPerKg": 59.9,
+    "lastSeen": "2026-12-01",
+    "ageDays": 7,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "veprova_plec",
+    "store": "tesco",
+    "czkPerKg": 79.9,
+    "lastSeen": "2026-12-01",
+    "ageDays": 7,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "veprova_zebra",
+    "store": "kaufland",
+    "czkPerKg": 79.9,
+    "lastSeen": "2026-11-24",
+    "ageDays": 14,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "veprove_koleno",
+    "store": "globus",
+    "czkPerKg": 99.0,
+    "lastSeen": "2026-11-17",
+    "ageDays": 21,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "veprove_koleno",
+    "store": "tesco",
+    "czkPerKg": 79.9,
+    "lastSeen": "2026-11-17",
+    "ageDays": 21,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "veprove_platky_minutky",
+    "store": "lidl",
+    "czkPerKg": 164.9,
+    "lastSeen": "2026-11-20",
+    "ageDays": 18,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "veprovy_bucek",
+    "store": "globus",
+    "czkPerKg": 99.0,
+    "lastSeen": "2026-12-01",
+    "ageDays": 7,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "veprovy_bucek",
+    "store": "lidl",
+    "czkPerKg": 99.9,
+    "lastSeen": "2026-11-20",
+    "ageDays": 18,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "vino_dezertni",
+    "store": "albert",
+    "czkPerKg": 116.4,
+    "lastSeen": "2026-11-17",
+    "ageDays": 21,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "vlasske_orechy",
+    "store": "albert",
+    "czkPerKg": 133.1,
+    "lastSeen": "2026-12-01",
+    "ageDays": 7,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "vlasske_orechy",
+    "store": "billa",
+    "czkPerKg": 299.2,
+    "lastSeen": "2026-12-01",
+    "ageDays": 7,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "vlasske_orechy",
+    "store": "globus",
+    "czkPerKg": 279.5,
+    "lastSeen": "2026-11-17",
+    "ageDays": 21,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "vlasske_orechy",
+    "store": "kaufland",
+    "czkPerKg": 139.0,
+    "lastSeen": "2026-11-17",
+    "ageDays": 21,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "vlasske_orechy",
+    "store": "penny",
+    "czkPerKg": 199.8,
+    "lastSeen": "2026-11-24",
+    "ageDays": 14,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "vodka",
+    "store": "lidl",
+    "czkPerKg": 676.1,
+    "lastSeen": "2026-11-20",
+    "ageDays": 18,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "vodka",
+    "store": "penny",
+    "czkPerKg": 233.8,
+    "lastSeen": "2026-11-24",
+    "ageDays": 14,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "worcester",
+    "store": "albert",
+    "czkPerKg": 198.3,
+    "lastSeen": "2026-11-24",
+    "ageDays": 14,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "zampiony",
+    "store": "globus",
+    "czkPerKg": 69.9,
+    "lastSeen": "2026-11-24",
+    "ageDays": 14,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "zampiony",
+    "store": "kaufland",
+    "czkPerKg": 87.2,
+    "lastSeen": "2026-12-01",
+    "ageDays": 7,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "zampiony",
+    "store": "penny",
+    "czkPerKg": 87.2,
+    "lastSeen": "2026-12-05",
+    "ageDays": 3,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "zampiony",
+    "store": "tesco",
+    "czkPerKg": 89.8,
+    "lastSeen": "2026-12-01",
+    "ageDays": 7,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "zampiony_hnede",
+    "store": "globus",
+    "czkPerKg": 295.3,
+    "lastSeen": "2026-11-24",
+    "ageDays": 14,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "zazvor",
+    "store": "albert",
+    "czkPerKg": 99.0,
+    "lastSeen": "2026-11-24",
+    "ageDays": 14,
+    "reason": "not_matched_today"
    }
   ],
-  "staleCount": 808,
+  "staleCount": 511,
   "dropped": [],
   "droppedCount": 0,
-  "storesMissing": [
-   "kaufland",
-   "tesco"
-  ],
+  "storesMissing": [],
   "pricesPath": "docs/prices.json",
   "pricesV2Path": "docs/prices/cz.json",
-  "staleTruncated": 308
+  "staleTruncated": 11
  },
  "prices": {
   "path": "docs/prices.json",
   "v": 1,
   "market": null,
   "currency": null,
-  "updated": "2026-12-07",
-  "ingredients": 303,
-  "pairs": 1017,
+  "updated": "2026-12-08",
+  "ingredients": 304,
+  "pairs": 1023,
   "perStore": {
    "albert": 202,
-   "lidl": 133,
-   "kaufland": 117,
+   "lidl": 138,
+   "kaufland": 118,
    "tesco": 98,
    "billa": 167,
    "penny": 128,
    "globus": 172
   },
-  "deals": 524,
+  "deals": 1269,
   "dealsPerStore": {
-   "albert": 168,
-   "lidl": 27,
-   "kaufland": 64,
-   "tesco": 80,
-   "billa": 107,
-   "penny": 11,
-   "globus": 67
+   "albert": 309,
+   "lidl": 108,
+   "kaufland": 139,
+   "tesco": 128,
+   "billa": 255,
+   "penny": 172,
+   "globus": 158
   },
-  "sizeBytes": 122017
+  "sizeBytes": 258727
  },
  "pricesV2Path": "docs/prices/cz.json",
  "fetch": {
   "v": 1,
   "market": "cz",
   "currency": "CZK",
-  "run": "2026-12-07T10:50:02+00:00",
-  "today": "2026-12-07",
+  "run": "2026-12-08T12:40:21+00:00",
+  "today": "2026-12-08",
   "sources": {
    "globus": {
     "source": "globus",
@@ -4161,7 +4159,7 @@
      "globus": 1295
     },
     "requests": 14,
-    "elapsed_s": 35.9,
+    "elapsed_s": 31.1,
     "notes": [
      "house 4005: totalCount=1289, offers=1295"
     ],
@@ -4171,15 +4169,15 @@
    "lidl": {
     "source": "lidl",
     "ok": true,
-    "count": 70,
+    "count": 106,
     "error": null,
     "stores": {
-     "lidl": 70
+     "lidl": 106
     },
-    "requests": 13,
-    "elapsed_s": 12.5,
+    "requests": 15,
+    "elapsed_s": 16.4,
     "notes": [
-     "14 categories, 70 products"
+     "16 categories, 106 products"
     ],
     "tier": "primary",
     "market": "cz"
@@ -4187,15 +4185,15 @@
    "penny": {
     "source": "penny",
     "ok": true,
-    "count": 41,
+    "count": 73,
     "error": null,
     "stores": {
-     "penny": 41
+     "penny": 73
     },
     "requests": 2,
-    "elapsed_s": 1.3,
+    "elapsed_s": 1.5,
     "notes": [
-     "total=31, offers=41"
+     "total=56, offers=73"
     ],
     "tier": "primary",
     "market": "cz"
@@ -4203,17 +4201,16 @@
    "albert": {
     "source": "albert",
     "ok": true,
-    "count": 1820,
+    "count": 1762,
     "error": null,
     "stores": {
-     "albert": 1820
+     "albert": 1762
     },
-    "requests": 8,
-    "elapsed_s": 7.6,
+    "requests": 7,
+    "elapsed_s": 6.5,
     "notes": [
      "Albert - 49HM_akcni_letak (2026-12-02..2026-12-08): 31 spreads, 520 offers",
-     "Albert - 49HM_akcni_katalog_xmass (2026-12-02..2026-12-24): 17 spreads, 60 offers",
-     "Albert - 49SM_akcni_letak (2026-12-02..2026-12-08): 27 spreads, 406 offers",
+     "Albert - 49SM_akcni_letak (2026-12-02..2026-12-08): 27 spreads, 408 offers",
      "Albert - 50HM_akcni_letak (2026-12-09..2026-12-15): 32 spreads, 465 offers",
      "Albert - 50SM_akcni_letak (2026-12-09..2026-12-15): 26 spreads, 369 offers"
     ],
@@ -4246,7 +4243,7 @@
     "error": null,
     "stores": {},
     "requests": 2,
-    "elapsed_s": 2.4,
+    "elapsed_s": 1.8,
     "notes": [
      "02.12.2026 - 08.12.2026: 2026-12-02..2026-12-08",
      "09.12.2026 - 15.12.2026: 2026-12-09..2026-12-15",
@@ -4317,14 +4314,22 @@
    },
    "kupi": {
     "source": "kupi",
-    "ok": false,
-    "count": 0,
-    "error": "blocked: HTTP 403 bot protection (cloudflare) for https://www.kupi.cz/hledej?f=m%C3%A1slo",
-    "stores": {},
-    "requests": 2,
-    "elapsed_s": 1.0,
+    "ok": true,
+    "count": 1287,
+    "error": null,
+    "stores": {
+     "albert": 315,
+     "billa": 238,
+     "globus": 144,
+     "tesco": 160,
+     "penny": 191,
+     "kaufland": 168,
+     "lidl": 71
+    },
+    "requests": 171,
+    "elapsed_s": 181.3,
     "notes": [
-     "stopped at term maslo: blocked/robots"
+     "170 terms, 0 failed, 1287 offers"
     ],
     "tier": "fallback",
     "market": "cz"
@@ -4340,9 +4345,9 @@
     "cf_mitigated": null
    },
    "www.lidl.cz": {
-    "requests": 13,
+    "requests": 15,
     "statuses": {
-     "200": 13
+     "200": 15
     },
     "server": "myracloud",
     "cf_mitigated": null
@@ -4364,10 +4369,10 @@
     "cf_mitigated": null
    },
    "letaky.albert.cz": {
-    "requests": 6,
+    "requests": 5,
     "statuses": {
      "404": 1,
-     "200": 5
+     "200": 4
     },
     "server": "Apache",
     "cf_mitigated": null
@@ -4399,12 +4404,12 @@
     "cf_mitigated": null
    },
    "www.kupi.cz": {
-    "requests": 2,
+    "requests": 171,
     "statuses": {
-     "403": 2
+     "200": 171
     },
     "server": "cloudflare",
-    "cf_mitigated": "challenge"
+    "cf_mitigated": null
    }
   },
   "robots": [
@@ -4549,15 +4554,56 @@
    },
    {
     "host": "www.kupi.cz",
-    "status": 403,
-    "error": "blocked: HTTP 403 bot protection (cloudflare) for https://www.kupi.cz/robots.txt",
-    "rules": 0,
-    "disallow": [],
+    "status": 200,
+    "error": null,
+    "rules": 148,
+    "disallow": [
+     "Disallow: /",
+     "Disallow: /",
+     "Disallow: /",
+     "Disallow: /welcome",
+     "Disallow: /404",
+     "Disallow: /login",
+     "Disallow: /popup/*",
+     "Disallow: /logging",
+     "Disallow: /get-locality-by-gps",
+     "Disallow: /nakupni-listek",
+     "Disallow: /get-mesto",
+     "Disallow: /get-slevy",
+     "Disallow: /get-letaky",
+     "Disallow: /get-akce",
+     "Disallow: /get-znacky",
+     "Disallow: /hlidani",
+     "Disallow: /uzivatel",
+     "Disallow: /oblibene",
+     "Disallow: /oblibene-kategorie",
+     "Disallow: /set-oblibene-letaky",
+     "Disallow: /send",
+     "Disallow: /kupici",
+     "Disallow: /objednavka",
+     "Disallow: /redir/*",
+     "Disallow: /nakup/*",
+     "Disallow: /mailing",
+     "Disallow: /redir.php",
+     "Disallow: /tipy",
+     "Disallow: /letak2/*",
+     "Disallow: /letak-dots/*",
+     "Disallow: /mailing/unsubscribe/*",
+     "Disallow: /magazin/pr-clanky",
+     "Disallow: /magazin/clanek-nahled/*",
+     "Disallow: /uzivatel/autorizace",
+     "Disallow: /prihlasit/facebook",
+     "Disallow: /oauth/*",
+     "Disallow: /odhlasit-se",
+     "Disallow: /prihlasit/facebook/overeni",
+     "Disallow: /prihlasit/facebook/potvrzeni-uctu",
+     "Disallow: /letak/nahled/*"
+    ],
     "crawl_delay": null
    }
   ],
   "notFetched": [],
-  "requests_made": 48,
+  "requests_made": 218,
   "cache_hits": 0
  },
  "fetchPath": "out/health.json",
