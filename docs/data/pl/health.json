@@ -1,38 +1,38 @@
 {
  "market": "pl",
  "currency": "PLN",
- "date": "2026-12-08",
- "generatedAt": "2026-12-08T12:45:12Z",
+ "date": "2026-12-09",
+ "generatedAt": "2026-12-09T14:02:42Z",
  "status": "ok",
  "ok": true,
  "run": {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "startedAt": null,
-  "finishedAt": "2026-12-08T12:45:12Z",
+  "finishedAt": "2026-12-09T14:02:42Z",
   "durationSec": null,
-  "offers": 91,
-  "deals": 2,
+  "offers": 103,
+  "deals": 5,
   "priced": 12,
-  "matched": 2,
-  "review": 22,
-  "unmatched": 18,
+  "matched": 5,
+  "review": 27,
+  "unmatched": 22,
   "ok": true
  },
- "lastSuccessfulRun": "2026-12-08",
- "pricesUpdated": "2026-12-08",
+ "lastSuccessfulRun": "2026-12-09",
+ "pricesUpdated": "2026-12-09",
  "sources": {
   "lidl_pl": {
    "label": "lidl_pl",
    "ok": true,
    "skipped": false,
-   "items": 91,
-   "matched": 2,
-   "requests": 12,
-   "durationSec": 11.9,
+   "items": 103,
+   "matched": 5,
+   "requests": 13,
+   "durationSec": 16.9,
    "error": null,
    "robots": null,
    "notes": [
-    "11 categories, 91 products"
+    "11 categories, 103 products"
    ],
    "tier": "primary",
    "fetchedAt": null
@@ -48,8 +48,8 @@
   },
   "lidl": {
    "priced": 12,
-   "deals": 2,
-   "rowsToday": 2,
+   "deals": 5,
+   "rowsToday": 5,
    "missingToday": false,
    "notFetched": false
   },
@@ -121,38 +121,6 @@
   "errors": []
  },
  "recentRuns": [
-  {
-   "date": "2026-11-24",
-   "market": "pl",
-   "generatedAt": "2026-11-24T11:57:41Z",
-   "durationSec": null,
-   "status": "ok",
-   "ok": true,
-   "offers": 73,
-   "perSource": {
-    "lidl_pl": 73
-   },
-   "matched": 2,
-   "review": 14,
-   "unmatched": 8,
-   "deals": 1,
-   "priced": 7,
-   "pairsPriced": 7,
-   "perStore": {
-    "biedronka": 0,
-    "lidl": 7,
-    "kaufland": 0,
-    "auchan": 0,
-    "carrefour": 0,
-    "netto": 0,
-    "dino": 0,
-    "aldi": 0,
-    "zabka": 0
-   },
-   "stale": 5,
-   "dropped": 0,
-   "warnings": 0
-  },
   {
    "date": "2026-11-25",
    "market": "pl",
@@ -552,6 +520,38 @@
    "review": 22,
    "unmatched": 18,
    "deals": 2,
+   "priced": 12,
+   "pairsPriced": 12,
+   "perStore": {
+    "biedronka": 0,
+    "lidl": 12,
+    "kaufland": 0,
+    "auchan": 0,
+    "carrefour": 0,
+    "netto": 0,
+    "dino": 0,
+    "aldi": 0,
+    "zabka": 0
+   },
+   "stale": 10,
+   "dropped": 0,
+   "warnings": 0
+  },
+  {
+   "date": "2026-12-09",
+   "market": "pl",
+   "generatedAt": "2026-12-09T14:02:42Z",
+   "durationSec": null,
+   "status": "ok",
+   "ok": true,
+   "offers": 103,
+   "perSource": {
+    "lidl_pl": 103
+   },
+   "matched": 5,
+   "review": 27,
+   "unmatched": 22,
+   "deals": 5,
    "priced": 12,
    "pairsPriced": 12,
    "perStore": {
