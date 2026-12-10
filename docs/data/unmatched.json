@@ -1,6 +1,107 @@
 {
- "date": "2026-12-09",
+ "date": "2026-12-10",
  "review": [
+  {
+   "ingredientId": "kefir",
+   "store": "billa",
+   "source": "billa-text",
+   "title": "Acidofilní mléko",
+   "czkPerKg": 140.8,
+   "price": 140.8,
+   "validFrom": "2026-12-09",
+   "validTo": "2026-12-15",
+   "confidence": 0.84,
+   "status": "review",
+   "club": false,
+   "suggestions": [
+    {
+     "ingredientId": "kefir",
+     "score": 1.0,
+     "via": "acidofilní mléko",
+     "nameCs": "kefír"
+    },
+    {
+     "ingredientId": "mleko_15",
+     "score": 0.78,
+     "via": "mléko",
+     "nameCs": "polotučné mléko",
+     "reasons": [
+      "negative:acidof",
+      "sibling:chosen"
+     ]
+    },
+    {
+     "ingredientId": "mleko_odtucnene",
+     "score": 0.468,
+     "via": "mléko 0,5 %",
+     "nameCs": "odtučněné mléko",
+     "reasons": [
+      "sibling:other"
+     ]
+    }
+   ],
+   "pack": "1 kg",
+   "url": "https://view.publitas.com/billa-cz/maly-letak-9-12-15-12-2026",
+   "promo": true
+  },
+  {
+   "ingredientId": "strouhanka",
+   "store": "billa",
+   "source": "kupi",
+   "title": "Air Fryer strouhanka Mamma Crumbs",
+   "czkPerKg": 199.5,
+   "price": 39.9,
+   "validFrom": "2026-12-10",
+   "validTo": "2026-12-31",
+   "confidence": 0.84,
+   "status": "review",
+   "club": true,
+   "suggestions": [
+    {
+     "ingredientId": "strouhanka",
+     "score": 0.9,
+     "via": "strouhanka",
+     "nameCs": "strouhanka"
+    }
+   ],
+   "pack": "200 g",
+   "url": "https://www.kupi.cz/hledej?f=strouhanka",
+   "promo": true
+  },
+  {
+   "ingredientId": "kompot_ananasovy",
+   "store": "tesco",
+   "source": "kupi",
+   "title": "Ananas",
+   "czkPerKg": 997.5,
+   "price": 39.9,
+   "originalPrice": 64.76,
+   "validFrom": "2026-12-10",
+   "validTo": "2026-12-15",
+   "confidence": 0.84,
+   "status": "review",
+   "club": true,
+   "suggestions": [
+    {
+     "ingredientId": "kompot_ananasovy",
+     "score": 1.0,
+     "via": "ananas v plechovce",
+     "nameCs": "ananasový kompot"
+    },
+    {
+     "ingredientId": "ananas",
+     "score": 0.85,
+     "via": "ananas",
+     "nameCs": "ananas",
+     "reasons": [
+      "ambiguous:kompot_ananasovy"
+     ]
+    }
+   ],
+   "pack": "1 ks",
+   "url": "https://www.kupi.cz/hledej?f=ananas",
+   "promo": true
+  },
   {
    "ingredientId": "pivo_lezak",
    "store": "globus",
@@ -98,6 +199,64 @@
     }
    ],
    "url": "https://view.publitas.com/billa-cz/velky-letak-9-12-15-12-2026",
+   "promo": true
+  },
+  {
+   "ingredientId": "brokolice_mrazena",
+   "store": "albert",
+   "source": "kupi",
+   "title": "Brokolice Albert",
+   "price": 27.9,
+   "originalPrice": 43.11,
+   "validFrom": "2026-12-10",
+   "validTo": "2026-12-15",
+   "confidence": 0.84,
+   "status": "review",
+   "club": false,
+   "suggestions": [
+    {
+     "ingredientId": "brokolice_mrazena",
+     "score": 1.0,
+     "via": "mražená brokolice",
+     "nameCs": "mražená brokolice"
+    },
+    {
+     "ingredientId": "brokolice",
+     "score": 0.85,
+     "via": "brokolice",
+     "nameCs": "brokolice",
+     "reasons": [
+      "ambiguous:brokolice_mrazena"
+     ]
+    }
+   ],
+   "pack": "1 ks",
+   "url": "https://www.kupi.cz/hledej?f=brokolice",
+   "promo": true
+  },
+  {
+   "ingredientId": "chleb",
+   "store": "kaufland",
+   "source": "kupi",
+   "title": "Chléb Slim & Crispy Brick",
+   "czkPerKg": 191.54,
+   "price": 24.9,
+   "originalPrice": 38.9,
+   "validFrom": "2026-12-10",
+   "validTo": "2026-12-15",
+   "confidence": 0.84,
+   "status": "review",
+   "club": false,
+   "suggestions": [
+    {
+     "ingredientId": "chleb",
+     "score": 1.0,
+     "via": "rule:chleb",
+     "nameCs": "chléb"
+    }
+   ],
+   "pack": "130 g",
+   "url": "https://www.kupi.cz/hledej?f=chl%C3%A9b",
    "promo": true
   },
   {
@@ -499,6 +658,43 @@
    "promo": true
   },
   {
+   "ingredientId": "hrasek_mrazeny",
+   "store": "billa",
+   "source": "kupi",
+   "title": "Hrachové nudličky Pan Hrášek Emco",
+   "czkPerKg": 416.11,
+   "price": 74.9,
+   "originalPrice": 89.78,
+   "validFrom": "2026-12-10",
+   "validTo": "2026-12-15",
+   "confidence": 0.84,
+   "status": "review",
+   "club": false,
+   "suggestions": [
+    {
+     "ingredientId": "hrasek_mrazeny",
+     "score": 0.9,
+     "via": "mražený hrášek",
+     "nameCs": "mražený hrášek"
+    },
+    {
+     "ingredientId": "hrasek_cerstvy",
+     "score": 0.674,
+     "via": "čerstvý hrášek",
+     "nameCs": "čerstvý hrášek"
+    },
+    {
+     "ingredientId": "hrach",
+     "score": 0.58,
+     "via": "hrách",
+     "nameCs": "hrách"
+    }
+   ],
+   "pack": "180 g",
+   "url": "https://www.kupi.cz/hledej?f=hr%C3%A1%C5%A1ek",
+   "promo": true
+  },
+  {
    "ingredientId": "kroupy",
    "store": "billa",
    "source": "billa-text",
@@ -547,6 +743,30 @@
    "promo": true
   },
   {
+   "ingredientId": "vejce",
+   "store": "globus",
+   "source": "kupi",
+   "title": "Kalíšek na vejce Banquet",
+   "czkPerKg": 816.36,
+   "price": 44.9,
+   "validFrom": "2026-12-10",
+   "validTo": "2026-12-31",
+   "confidence": 0.84,
+   "status": "review",
+   "club": false,
+   "suggestions": [
+    {
+     "ingredientId": "vejce",
+     "score": 0.9,
+     "via": "vejce",
+     "nameCs": "vejce"
+    }
+   ],
+   "pack": "1 ks",
+   "url": "https://www.kupi.cz/hledej?f=vejce",
+   "promo": true
+  },
+  {
    "ingredientId": "kiwi",
    "store": "albert",
    "source": "albert-text",
@@ -568,6 +788,31 @@
    ],
    "pack": "1 ks",
    "url": "https://letaky.albert.cz/50sm_akcni_letak/",
+   "promo": true
+  },
+  {
+   "ingredientId": "kiwi",
+   "store": "albert",
+   "source": "kupi",
+   "title": "Kiwi",
+   "czkPerKg": 4.9,
+   "price": 4.9,
+   "originalPrice": 10.9,
+   "validFrom": "2026-12-11",
+   "validTo": "2026-12-13",
+   "confidence": 0.84,
+   "status": "review",
+   "club": true,
+   "suggestions": [
+    {
+     "ingredientId": "kiwi",
+     "score": 1.0,
+     "via": "kiwi",
+     "nameCs": "kiwi"
+    }
+   ],
+   "pack": "1 kg",
+   "url": "https://www.kupi.cz/hledej?f=kiwi",
    "promo": true
   },
   {
@@ -632,6 +877,72 @@
    ],
    "pack": "1 l",
    "url": "https://letaky.albert.cz/50hm_akcni_letak/",
+   "promo": true
+  },
+  {
+   "ingredientId": "kvetak_mrazeny",
+   "store": "tesco",
+   "source": "kupi",
+   "title": "Květák",
+   "price": 44.9,
+   "originalPrice": 61.37,
+   "validFrom": "2026-12-10",
+   "validTo": "2026-12-15",
+   "confidence": 0.84,
+   "status": "review",
+   "club": false,
+   "suggestions": [
+    {
+     "ingredientId": "kvetak_mrazeny",
+     "score": 1.0,
+     "via": "mražený květák",
+     "nameCs": "mražený květák"
+    },
+    {
+     "ingredientId": "kvetak",
+     "score": 0.85,
+     "via": "květák",
+     "nameCs": "květák",
+     "reasons": [
+      "ambiguous:kvetak_mrazeny"
+     ]
+    }
+   ],
+   "pack": "1 ks",
+   "url": "https://www.kupi.cz/hledej?f=kv%C4%9Bt%C3%A1k",
+   "promo": true
+  },
+  {
+   "ingredientId": "kvetak_mrazeny",
+   "store": "penny",
+   "source": "kupi",
+   "title": "Květák",
+   "price": 39.9,
+   "originalPrice": 61.37,
+   "validFrom": "2026-12-10",
+   "validTo": "2026-12-13",
+   "confidence": 0.84,
+   "status": "review",
+   "club": false,
+   "suggestions": [
+    {
+     "ingredientId": "kvetak_mrazeny",
+     "score": 1.0,
+     "via": "mražený květák",
+     "nameCs": "mražený květák"
+    },
+    {
+     "ingredientId": "kvetak",
+     "score": 0.85,
+     "via": "květák",
+     "nameCs": "květák",
+     "reasons": [
+      "ambiguous:kvetak_mrazeny"
+     ]
+    }
+   ],
+   "pack": "1 ks",
+   "url": "https://www.kupi.cz/hledej?f=kv%C4%9Bt%C3%A1k",
    "promo": true
   },
   {
@@ -851,6 +1162,42 @@
    "promo": true
   },
   {
+   "ingredientId": "meloun_cukrovy",
+   "store": "albert",
+   "source": "kupi",
+   "title": "Meloun Galia Albert Excellent",
+   "czkPerKg": 269.73,
+   "price": 49.9,
+   "validFrom": "2026-12-10",
+   "validTo": "2027-01-03",
+   "confidence": 0.84,
+   "status": "review",
+   "club": false,
+   "suggestions": [
+    {
+     "ingredientId": "meloun_cukrovy",
+     "score": 1.0,
+     "via": "meloun galia",
+     "nameCs": "cukrový meloun"
+    },
+    {
+     "ingredientId": "meloun_vodni",
+     "score": 0.839,
+     "via": "meloun",
+     "nameCs": "vodní meloun"
+    },
+    {
+     "ingredientId": "guascas",
+     "score": 0.624,
+     "via": "galinsoga",
+     "nameCs": "guascas"
+    }
+   ],
+   "pack": "185 g",
+   "url": "https://www.kupi.cz/hledej?f=meloun",
+   "promo": true
+  },
+  {
    "ingredientId": "mouka_hladka",
    "store": "albert",
    "source": "albert-text",
@@ -910,6 +1257,36 @@
     }
    ],
    "url": "https://letaky.albert.cz/50sm_akcni_letak/",
+   "promo": true
+  },
+  {
+   "ingredientId": "olej_repkovy",
+   "store": "globus",
+   "source": "kupi",
+   "title": "Olej řepkový ve spreji Avena",
+   "czkPerKg": 369.13,
+   "price": 84.9,
+   "validFrom": "2026-12-10",
+   "validTo": "2026-12-15",
+   "confidence": 0.84,
+   "status": "review",
+   "club": false,
+   "suggestions": [
+    {
+     "ingredientId": "olej_repkovy",
+     "score": 0.9,
+     "via": "řepkový olej",
+     "nameCs": "řepkový olej"
+    },
+    {
+     "ingredientId": "olej_slunecnicovy",
+     "score": 0.725,
+     "via": "olej",
+     "nameCs": "slunečnicový olej"
+    }
+   ],
+   "pack": "0.25 l",
+   "url": "https://www.kupi.cz/hledej?f=%C5%99epkov%C3%BD%20olej",
    "promo": true
   },
   {
@@ -1044,6 +1421,39 @@
    ],
    "pack": "1 kg",
    "url": "https://view.publitas.com/billa-cz/velky-letak-9-12-15-12-2026",
+   "promo": true
+  },
+  {
+   "ingredientId": "vejce",
+   "store": "tesco",
+   "source": "kupi",
+   "title": "Vejce s plyšovým překvapením Rainbocorns Zuru",
+   "czkPerKg": 4527.27,
+   "price": 249.0,
+   "validFrom": "2026-12-10",
+   "validTo": "2027-01-03",
+   "confidence": 0.84,
+   "status": "review",
+   "club": true,
+   "suggestions": [
+    {
+     "ingredientId": "vejce",
+     "score": 0.9,
+     "via": "vejce",
+     "nameCs": "vejce"
+    },
+    {
+     "ingredientId": "horcicne_seminko_cerne",
+     "score": 0.259,
+     "via": "rai",
+     "nameCs": "černé hořčičné semínko",
+     "reasons": [
+      "title-category:spice"
+     ]
+    }
+   ],
+   "pack": "1 ks",
+   "url": "https://www.kupi.cz/hledej?f=vejce",
    "promo": true
   },
   {
@@ -1290,7 +1700,7 @@
     }
    ],
    "pack": "125 g",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=5&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=4&pageSize=100",
    "promo": false
   },
   {
@@ -1738,6 +2148,99 @@
    "promo": true
   },
   {
+   "ingredientId": "kapr",
+   "store": "tesco",
+   "source": "kupi",
+   "title": "Čokoládový kapr zlatý Orion",
+   "czkPerKg": 830.95,
+   "price": 34.9,
+   "originalPrice": 52.9,
+   "validFrom": "2026-12-10",
+   "validTo": "2026-12-31",
+   "confidence": 0.84,
+   "status": "review",
+   "club": true,
+   "suggestions": [
+    {
+     "ingredientId": "kapr",
+     "score": 0.9,
+     "via": "kapr",
+     "nameCs": "kapr"
+    },
+    {
+     "ingredientId": "cokolada_horka",
+     "score": 0.307,
+     "via": "čokoláda",
+     "nameCs": "hořká čokoláda",
+     "reasons": [
+      "title-category:other"
+     ]
+    }
+   ],
+   "pack": "42 g",
+   "url": "https://www.kupi.cz/hledej?f=kapr",
+   "promo": true
+  },
+  {
+   "ingredientId": "kapr",
+   "store": "tesco",
+   "source": "kupi",
+   "title": "Čokoládový kapr zlatý Orion",
+   "czkPerKg": 830.95,
+   "price": 34.9,
+   "originalPrice": 52.9,
+   "validFrom": "2026-12-10",
+   "validTo": "2026-12-31",
+   "confidence": 0.84,
+   "status": "review",
+   "club": true,
+   "suggestions": [
+    {
+     "ingredientId": "kapr",
+     "score": 0.9,
+     "via": "kapr",
+     "nameCs": "kapr"
+    },
+    {
+     "ingredientId": "cokolada_horka",
+     "score": 0.307,
+     "via": "čokoláda",
+     "nameCs": "hořká čokoláda",
+     "reasons": [
+      "title-category:other"
+     ]
+    }
+   ],
+   "pack": "42 g",
+   "url": "https://www.kupi.cz/hledej?f=kapr",
+   "promo": true
+  },
+  {
+   "ingredientId": "redkvicky",
+   "store": "penny",
+   "source": "kupi",
+   "title": "Ředkvičky svazek",
+   "czkPerKg": 987.5,
+   "price": 7.9,
+   "originalPrice": 14.92,
+   "validFrom": "2026-12-11",
+   "validTo": "2026-12-13",
+   "confidence": 0.84,
+   "status": "review",
+   "club": false,
+   "suggestions": [
+    {
+     "ingredientId": "redkvicky",
+     "score": 1.0,
+     "via": "rule:redkvicky",
+     "nameCs": "ředkvičky"
+    }
+   ],
+   "pack": "1 ks",
+   "url": "https://www.kupi.cz/hledej?f=%C5%99edkvi%C4%8Dky",
+   "promo": true
+  },
+  {
    "ingredientId": "salam_sunkovy",
    "store": "billa",
    "source": "billa-text",
@@ -1821,6 +2324,46 @@
    ],
    "pack": "100 g",
    "url": "https://letaky.albert.cz/50sm_akcni_letak/",
+   "promo": true
+  },
+  {
+   "ingredientId": "kruti_stehna",
+   "store": "lidl",
+   "source": "lidl",
+   "title": "- Krůtí spodní stehna paličky",
+   "czkPerKg": 99.9,
+   "price": 99.9,
+   "validFrom": "2026-12-10",
+   "validTo": "2026-12-13",
+   "confidence": 0.839,
+   "status": "review",
+   "club": false,
+   "suggestions": [
+    {
+     "ingredientId": "kruti_stehna",
+     "score": 0.839,
+     "via": "krůtí stehna",
+     "nameCs": "krůtí stehna"
+    },
+    {
+     "ingredientId": "kruti_prsa",
+     "score": 0.725,
+     "via": "krůtí",
+     "nameCs": "krůtí prsa"
+    },
+    {
+     "ingredientId": "krutony",
+     "score": 0.145,
+     "via": "krutony",
+     "nameCs": "krutony",
+     "reasons": [
+      "hint-category:bakery",
+      "title-category:bakery"
+     ]
+    }
+   ],
+   "pack": "1 kg",
+   "url": "https://www.lidl.cz/q/api/category/h/maso-a-drubez/h10095752?assortment=CZ&locale=cs_CZ&version=v2.0.0&fetchsize=200",
    "promo": true
   },
   {
@@ -1917,6 +2460,39 @@
    ],
    "pack": "1200 g",
    "url": "https://view.publitas.com/billa-cz/maly-letak-9-12-15-12-2026",
+   "promo": true
+  },
+  {
+   "ingredientId": "kompot_ananasovy",
+   "store": "kaufland",
+   "source": "kupi",
+   "title": "Ananas baby",
+   "czkPerKg": 1497.5,
+   "price": 59.9,
+   "validFrom": "2026-12-10",
+   "validTo": "2026-12-15",
+   "confidence": 0.839,
+   "status": "review",
+   "club": false,
+   "suggestions": [
+    {
+     "ingredientId": "kompot_ananasovy",
+     "score": 0.839,
+     "via": "ananas v plechovce",
+     "nameCs": "ananasový kompot"
+    },
+    {
+     "ingredientId": "ananas",
+     "score": 0.713,
+     "via": "ananas",
+     "nameCs": "ananas",
+     "reasons": [
+      "ambiguous:kompot_ananasovy"
+     ]
+    }
+   ],
+   "pack": "1 ks",
+   "url": "https://www.kupi.cz/hledej?f=ananas",
    "promo": true
   },
   {
@@ -2215,40 +2791,6 @@
    "promo": true
   },
   {
-   "ingredientId": "hruska",
-   "store": "globus",
-   "source": "globus",
-   "title": "Hrušky Konference",
-   "czkPerKg": 34.9,
-   "price": 34.9,
-   "originalPrice": 44.9,
-   "validFrom": "2026-12-09",
-   "validTo": "2026-12-15",
-   "confidence": 0.839,
-   "status": "review",
-   "club": false,
-   "suggestions": [
-    {
-     "ingredientId": "hruska",
-     "score": 0.839,
-     "via": "hruška",
-     "nameCs": "hruška"
-    },
-    {
-     "ingredientId": "hruskovice",
-     "score": 0.336,
-     "via": "hruškovice",
-     "nameCs": "hruškovice",
-     "reasons": [
-      "hint-category:alcohol"
-     ]
-    }
-   ],
-   "pack": "1 kg",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=4&pageSize=100",
-   "promo": true
-  },
-  {
    "ingredientId": "hummus",
    "store": "albert",
    "source": "albert-text",
@@ -2294,31 +2836,6 @@
    ],
    "pack": "120 g",
    "url": "https://view.publitas.com/billa-cz/velky-letak-9-12-15-12-2026",
-   "promo": true
-  },
-  {
-   "ingredientId": "kachna_cela",
-   "store": "globus",
-   "source": "globus",
-   "title": "Kachna A bez drobů mražená 2,4kg",
-   "czkPerKg": 89.92,
-   "price": 215.8,
-   "originalPrice": 335.9,
-   "validFrom": "2026-12-08",
-   "validTo": "2026-12-26",
-   "confidence": 0.839,
-   "status": "review",
-   "club": false,
-   "suggestions": [
-    {
-     "ingredientId": "kachna_cela",
-     "score": 0.839,
-     "via": "kachna",
-     "nameCs": "celá kachna"
-    }
-   ],
-   "pack": "2.4 kg",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=4&pageSize=100",
    "promo": true
   },
   {
@@ -2554,46 +3071,28 @@
    "promo": true
   },
   {
-   "ingredientId": "kruti_prsa",
-   "store": "lidl",
-   "source": "lidl",
-   "title": "Krůtí křídla",
-   "czkPerKg": 99.9,
-   "price": 99.9,
-   "validFrom": "2026-12-07",
-   "validTo": "2026-12-09",
+   "ingredientId": "smetana_zakysana",
+   "store": "globus",
+   "source": "globus",
+   "title": "Kunín Zakysaná svěží 8% 190 g",
+   "czkPerKg": 83.68,
+   "price": 15.9,
+   "originalPrice": 20.9,
+   "validFrom": "2026-12-08",
+   "validTo": "2026-12-26",
    "confidence": 0.839,
    "status": "review",
    "club": false,
    "suggestions": [
     {
-     "ingredientId": "kruti_prsa",
+     "ingredientId": "smetana_zakysana",
      "score": 0.839,
-     "via": "krůtí",
-     "nameCs": "krůtí prsa"
-    },
-    {
-     "ingredientId": "kureci_kridla",
-     "score": 0.195,
-     "via": "křídla",
-     "nameCs": "kuřecí křídla",
-     "reasons": [
-      "negative:krut"
-     ]
-    },
-    {
-     "ingredientId": "krutony",
-     "score": 0.168,
-     "via": "krutony",
-     "nameCs": "krutony",
-     "reasons": [
-      "hint-category:bakery",
-      "title-category:bakery"
-     ]
+     "via": "zakysaná",
+     "nameCs": "zakysaná smetana"
     }
    ],
-   "pack": "1 kg",
-   "url": "https://www.lidl.cz/q/api/category/h/maso-a-drubez/h10095752?assortment=CZ&locale=cs_CZ&version=v2.0.0&fetchsize=200",
+   "pack": "190 g",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=2&pageSize=100",
    "promo": true
   },
   {
@@ -2618,7 +3117,7 @@
     }
    ],
    "pack": "190 g",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=2&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=5&pageSize=100",
    "promo": true
   },
   {
@@ -2757,37 +3256,34 @@
    "promo": true
   },
   {
-   "ingredientId": "paprika_cervena",
-   "store": "globus",
-   "source": "globus",
-   "title": "Paprika trikolora 500 g",
-   "czkPerKg": 99.8,
-   "price": 49.9,
+   "ingredientId": "panko",
+   "store": "billa",
+   "source": "kupi",
+   "title": "Panko strouhanka Mamma Crumbs",
+   "czkPerKg": 199.5,
+   "price": 39.9,
    "originalPrice": 59.9,
-   "validFrom": "2026-12-09",
-   "validTo": "2026-12-15",
+   "validFrom": "2026-12-10",
+   "validTo": "2026-12-31",
    "confidence": 0.839,
    "status": "review",
-   "club": false,
+   "club": true,
    "suggestions": [
     {
-     "ingredientId": "paprika_cervena",
+     "ingredientId": "panko",
      "score": 0.839,
-     "via": "paprika",
-     "nameCs": "červená paprika"
+     "via": "strouhanka panko",
+     "nameCs": "strouhanka panko"
     },
     {
-     "ingredientId": "paprika_bila",
-     "score": 0.713,
-     "via": "světlá paprika",
-     "nameCs": "bílá paprika",
-     "reasons": [
-      "ambiguous:paprika_cervena"
-     ]
+     "ingredientId": "strouhanka",
+     "score": 0.674,
+     "via": "strouhanka",
+     "nameCs": "strouhanka"
     }
    ],
-   "pack": "500 g",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=4&pageSize=100",
+   "pack": "200 g",
+   "url": "https://www.kupi.cz/hledej?f=strouhanka",
    "promo": true
   },
   {
@@ -3050,42 +3546,43 @@
    "promo": true
   },
   {
-   "ingredientId": "sekana_hotova",
-   "store": "globus",
-   "source": "globus",
-   "title": "Sekaná pečeně syrová Globus ve formičkách",
-   "czkPerKg": 69.0,
-   "price": 69.0,
-   "validFrom": "2026-12-09",
+   "ingredientId": "zazvor_mlety",
+   "store": "billa",
+   "source": "kupi",
+   "title": "Sušený zázvor Nice Bites",
+   "czkPerKg": 266.0,
+   "price": 39.9,
+   "validFrom": "2026-12-10",
+   "validTo": "2026-12-31",
    "confidence": 0.839,
    "status": "review",
    "club": false,
    "suggestions": [
     {
-     "ingredientId": "sekana_hotova",
+     "ingredientId": "zazvor_mlety",
      "score": 0.839,
-     "via": "sekaná pečeně",
-     "nameCs": "sekaná"
+     "via": "sušený zázvor",
+     "nameCs": "mletý zázvor"
     },
     {
-     "ingredientId": "veprova_pecene",
-     "score": 0.674,
-     "via": "pečeně",
-     "nameCs": "vepřová pečeně"
+     "ingredientId": "susenky_maslove",
+     "score": 0.58,
+     "via": "sušenky",
+     "nameCs": "máslové sušenky"
     },
     {
-     "ingredientId": "eidam",
-     "score": 0.27,
-     "via": "sýr",
-     "nameCs": "eidam",
+     "ingredientId": "zazvor",
+     "score": 0.169,
+     "via": "zázvor",
+     "nameCs": "zázvor",
      "reasons": [
-      "hint-category:dairy"
+      "negative:susen"
      ]
     }
    ],
-   "pack": "1 kg",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=4&pageSize=100",
-   "promo": false
+   "pack": "150 g",
+   "url": "https://www.kupi.cz/hledej?f=z%C3%A1zvor",
+   "promo": true
   },
   {
    "ingredientId": "eidam",
@@ -3195,7 +3692,7 @@
     }
    ],
    "pack": "1000 g",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=5&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=4&pageSize=100",
    "promo": true
   },
   {
@@ -3232,7 +3729,7 @@
     }
    ],
    "pack": "1 kg",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=5&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=4&pageSize=100",
    "promo": true
   },
   {
@@ -3269,7 +3766,7 @@
     }
    ],
    "pack": "1 kg",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=5&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=4&pageSize=100",
    "promo": true
   },
   {
@@ -3306,7 +3803,7 @@
     }
    ],
    "pack": "1000 g",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=5&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=4&pageSize=100",
    "promo": true
   },
   {
@@ -3343,7 +3840,7 @@
     }
    ],
    "pack": "1 kg",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=5&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=4&pageSize=100",
    "promo": true
   },
   {
@@ -3382,35 +3879,6 @@
    "pack": "1 kg",
    "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=1&pageSize=100",
    "promo": true
-  },
-  {
-   "ingredientId": "teleci_maso",
-   "store": "globus",
-   "source": "globus",
-   "title": "Telecí párek  Globus",
-   "czkPerKg": 259.0,
-   "price": 259.0,
-   "validFrom": "2026-11-25",
-   "confidence": 0.839,
-   "status": "review",
-   "club": false,
-   "suggestions": [
-    {
-     "ingredientId": "teleci_maso",
-     "score": 0.839,
-     "via": "telecí",
-     "nameCs": "telecí maso"
-    },
-    {
-     "ingredientId": "parky",
-     "score": 0.78,
-     "via": "párek",
-     "nameCs": "párky"
-    }
-   ],
-   "pack": "1 kg",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=4&pageSize=100",
-   "promo": false
   },
   {
    "ingredientId": "eidam",
@@ -3498,6 +3966,80 @@
    "promo": true
   },
   {
+   "ingredientId": "vanocka",
+   "store": "kaufland",
+   "source": "kupi",
+   "title": "Vánočka máslová",
+   "czkPerKg": 99.75,
+   "price": 39.9,
+   "originalPrice": 59.9,
+   "validFrom": "2026-12-10",
+   "validTo": "2026-12-15",
+   "confidence": 0.839,
+   "status": "review",
+   "club": false,
+   "suggestions": [
+    {
+     "ingredientId": "vanocka",
+     "score": 0.839,
+     "via": "vánočka",
+     "nameCs": "vánočka"
+    },
+    {
+     "ingredientId": "ghi",
+     "score": 0.624,
+     "via": "čištěné máslo",
+     "nameCs": "ghí"
+    },
+    {
+     "ingredientId": "maslo",
+     "score": 0.624,
+     "via": "máslo",
+     "nameCs": "máslo"
+    }
+   ],
+   "pack": "400 g",
+   "url": "https://www.kupi.cz/hledej?f=m%C3%A1slo",
+   "promo": true
+  },
+  {
+   "ingredientId": "vanocka",
+   "store": "kaufland",
+   "source": "kupi",
+   "title": "Vánočka máslová",
+   "czkPerKg": 112.25,
+   "price": 44.9,
+   "originalPrice": 59.9,
+   "validFrom": "2026-12-10",
+   "validTo": "2026-12-15",
+   "confidence": 0.839,
+   "status": "review",
+   "club": false,
+   "suggestions": [
+    {
+     "ingredientId": "vanocka",
+     "score": 0.839,
+     "via": "vánočka",
+     "nameCs": "vánočka"
+    },
+    {
+     "ingredientId": "ghi",
+     "score": 0.624,
+     "via": "čištěné máslo",
+     "nameCs": "ghí"
+    },
+    {
+     "ingredientId": "maslo",
+     "score": 0.624,
+     "via": "máslo",
+     "nameCs": "máslo"
+    }
+   ],
+   "pack": "400 g",
+   "url": "https://www.kupi.cz/hledej?f=m%C3%A1slo",
+   "promo": true
+  },
+  {
    "ingredientId": "jahody",
    "store": "globus",
    "source": "globus",
@@ -3519,40 +4061,6 @@
    "pack": "20 g",
    "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=1&pageSize=100",
    "promo": false
-  },
-  {
-   "ingredientId": "salatova_smes",
-   "store": "globus",
-   "source": "globus",
-   "title": "Váš Výběr Salát Párty mix 180g",
-   "czkPerKg": 138.33,
-   "price": 24.9,
-   "originalPrice": 37.9,
-   "validFrom": "2026-12-09",
-   "validTo": "2026-12-15",
-   "confidence": 0.839,
-   "status": "review",
-   "club": false,
-   "suggestions": [
-    {
-     "ingredientId": "salatova_smes",
-     "score": 0.839,
-     "via": "mix salátů",
-     "nameCs": "salátová směs"
-    },
-    {
-     "ingredientId": "salat_hlavkovy",
-     "score": 0.21,
-     "via": "salát",
-     "nameCs": "hlávkový salát",
-     "reasons": [
-      "negative:salatov"
-     ]
-    }
-   ],
-   "pack": "180 g",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=4&pageSize=100",
-   "promo": true
   },
   {
    "ingredientId": "knackebrot",
@@ -3925,32 +4433,7 @@
     }
    ],
    "pack": "100 g",
-   "url": "https://www.lidl.cz/q/api/category/h/ryby-a-morske-plody/h10071050?assortment=CZ&locale=cs_CZ&version=v2.0.0&fetchsize=200",
-   "promo": true
-  },
-  {
-   "ingredientId": "cesnek",
-   "store": "globus",
-   "source": "globus",
-   "title": "Česnek český v síťce 250 g",
-   "czkPerKg": 139.6,
-   "price": 34.9,
-   "originalPrice": 49.9,
-   "validFrom": "2026-12-09",
-   "validTo": "2026-12-15",
-   "confidence": 0.839,
-   "status": "review",
-   "club": false,
-   "suggestions": [
-    {
-     "ingredientId": "cesnek",
-     "score": 0.839,
-     "via": "česnek",
-     "nameCs": "česnek"
-    }
-   ],
-   "pack": "250 g",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=4&pageSize=100",
+   "url": "https://www.lidl.cz/q/api/category/c/potraviny-a-napoje/s10068374?assortment=CZ&locale=cs_CZ&version=v2.0.0&fetchsize=200",
    "promo": true
   },
   {
@@ -4106,7 +4589,7 @@
     }
    ],
    "pack": "0.7 l",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=6&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=7&pageSize=100",
    "promo": true
   },
   {
@@ -4303,75 +4786,6 @@
    "promo": true
   },
   {
-   "ingredientId": "salam_sunkovy",
-   "store": "globus",
-   "source": "globus",
-   "title": "Lyonský šunkový salám Globus",
-   "czkPerKg": 139.0,
-   "price": 139.0,
-   "validFrom": "2026-12-09",
-   "confidence": 0.836,
-   "status": "review",
-   "club": false,
-   "suggestions": [
-    {
-     "ingredientId": "salam_sunkovy",
-     "score": 0.836,
-     "via": "šunkový salám",
-     "nameCs": "šunkový salám"
-    },
-    {
-     "ingredientId": "salam_pikantni",
-     "score": 0.714,
-     "via": "salám",
-     "nameCs": "pikantní salám"
-    },
-    {
-     "ingredientId": "salam_trvanlivy",
-     "score": 0.714,
-     "via": "trvanlivý salám",
-     "nameCs": "trvanlivý salám"
-    }
-   ],
-   "pack": "1 kg",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=4&pageSize=100",
-   "promo": false
-  },
-  {
-   "ingredientId": "cibule_cervena",
-   "store": "lidl",
-   "source": "lidl",
-   "title": "MATRIKET Cibule červená",
-   "czkPerKg": 19.9,
-   "price": 19.9,
-   "originalPrice": 34.9,
-   "validFrom": "2026-12-11",
-   "validTo": "2026-12-13",
-   "confidence": 0.836,
-   "status": "review",
-   "club": false,
-   "suggestions": [
-    {
-     "ingredientId": "cibule_cervena",
-     "score": 0.836,
-     "via": "červená cibule",
-     "nameCs": "červená cibule"
-    },
-    {
-     "ingredientId": "cibule",
-     "score": 0.178,
-     "via": "cibule",
-     "nameCs": "cibule",
-     "reasons": [
-      "negative:cerven"
-     ]
-    }
-   ],
-   "pack": "1 kg",
-   "url": "https://www.lidl.cz/q/api/category/h/ovoce-a-zelenina/h10071012?assortment=CZ&locale=cs_CZ&version=v2.0.0&fetchsize=200",
-   "promo": true
-  },
-  {
    "ingredientId": "vajecny_liker",
    "store": "lidl",
    "source": "lidl",
@@ -4484,6 +4898,85 @@
    "promo": true
   },
   {
+   "ingredientId": "zeli_bile",
+   "store": "globus",
+   "source": "globus",
+   "title": "Machland Bílé zelí 670 g",
+   "czkPerKg": 44.63,
+   "price": 29.9,
+   "validFrom": "2026-12-09",
+   "validTo": "2026-12-26",
+   "confidence": 0.836,
+   "status": "review",
+   "club": false,
+   "suggestions": [
+    {
+     "ingredientId": "zeli_bile",
+     "score": 0.836,
+     "via": "bílé zelí",
+     "nameCs": "bílé zelí"
+    },
+    {
+     "ingredientId": "polnicek",
+     "score": 0.614,
+     "via": "mâche",
+     "nameCs": "polníček"
+    },
+    {
+     "ingredientId": "vejce_bilek",
+     "score": 0.285,
+     "via": "bílek",
+     "nameCs": "vaječný bílek",
+     "reasons": [
+      "hint-category:egg"
+     ]
+    }
+   ],
+   "pack": "670 g",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=5&pageSize=100",
+   "promo": false
+  },
+  {
+   "ingredientId": "zeli_bile",
+   "store": "globus",
+   "source": "globus",
+   "title": "Machland Bílé zelí 670 g",
+   "czkPerKg": 38.66,
+   "price": 25.9,
+   "originalPrice": 29.9,
+   "validFrom": "2026-12-09",
+   "validTo": "2026-12-26",
+   "confidence": 0.836,
+   "status": "review",
+   "club": true,
+   "suggestions": [
+    {
+     "ingredientId": "zeli_bile",
+     "score": 0.836,
+     "via": "bílé zelí",
+     "nameCs": "bílé zelí"
+    },
+    {
+     "ingredientId": "polnicek",
+     "score": 0.614,
+     "via": "mâche",
+     "nameCs": "polníček"
+    },
+    {
+     "ingredientId": "vejce_bilek",
+     "score": 0.285,
+     "via": "bílek",
+     "nameCs": "vaječný bílek",
+     "reasons": [
+      "hint-category:egg"
+     ]
+    }
+   ],
+   "pack": "670 g",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=5&pageSize=100",
+   "promo": true
+  },
+  {
    "ingredientId": "zeli_cervene",
    "store": "globus",
    "source": "globus",
@@ -4571,11 +5064,11 @@
    "store": "globus",
    "source": "globus",
    "title": "Pomazánka z uzeného lososa",
-   "czkPerKg": 259.0,
-   "price": 259.0,
+   "czkPerKg": 199.0,
+   "price": 199.0,
    "originalPrice": 299.0,
-   "validFrom": "2026-11-24",
-   "validTo": "2027-01-04",
+   "validFrom": "2026-12-10",
+   "validTo": "2026-12-10",
    "confidence": 0.836,
    "status": "review",
    "club": false,
@@ -5347,6 +5840,74 @@
    "promo": true
   },
   {
+   "ingredientId": "kachni_stehna",
+   "store": "penny",
+   "source": "kupi",
+   "title": "Kachní čtvrtky Sous vide Vodňanská kachna",
+   "czkPerKg": 212.38,
+   "price": 169.9,
+   "originalPrice": 1.0,
+   "validFrom": "2026-12-10",
+   "validTo": "2026-12-13",
+   "confidence": 0.798,
+   "status": "review",
+   "club": false,
+   "suggestions": [
+    {
+     "ingredientId": "kachni_stehna",
+     "score": 0.798,
+     "via": "kachní čtvrtky",
+     "nameCs": "kachní stehna"
+    },
+    {
+     "ingredientId": "kachna_cela",
+     "score": 0.696,
+     "via": "kachna",
+     "nameCs": "celá kachna"
+    }
+   ],
+   "pack": "0.8 kg",
+   "url": "https://www.kupi.cz/hledej?f=kachna",
+   "promo": true
+  },
+  {
+   "ingredientId": "kozi_syr",
+   "store": "globus",
+   "source": "kupi",
+   "title": "Sýr Gouda kozí ochucená Landana",
+   "czkPerKg": 549.0,
+   "price": 54.9,
+   "originalPrice": 69.9,
+   "validFrom": "2026-12-10",
+   "validTo": "2026-12-31",
+   "confidence": 0.798,
+   "status": "review",
+   "club": false,
+   "suggestions": [
+    {
+     "ingredientId": "kozi_syr",
+     "score": 0.798,
+     "via": "kozí sýr",
+     "nameCs": "kozí sýr"
+    },
+    {
+     "ingredientId": "kozi_syr_zrajici",
+     "score": 0.742,
+     "via": "kozí gouda",
+     "nameCs": "zrající kozí sýr"
+    },
+    {
+     "ingredientId": "eidam",
+     "score": 0.696,
+     "via": "sýr",
+     "nameCs": "eidam"
+    }
+   ],
+   "pack": "100 g",
+   "url": "https://www.kupi.cz/hledej?f=gouda",
+   "promo": true
+  },
+  {
    "ingredientId": "gouda",
    "store": "globus",
    "source": "globus",
@@ -5380,47 +5941,6 @@
    ],
    "pack": "1000 g",
    "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=1&pageSize=100",
-   "promo": false
-  },
-  {
-   "ingredientId": "teleci_maso",
-   "store": "globus",
-   "source": "globus",
-   "title": "Telecí maso na pečení Globus kližka bez kosti nebo plec",
-   "czkPerKg": 399.0,
-   "price": 399.0,
-   "validFrom": "2026-10-04",
-   "confidence": 0.798,
-   "status": "review",
-   "club": false,
-   "suggestions": [
-    {
-     "ingredientId": "teleci_maso",
-     "score": 0.798,
-     "via": "telecí maso",
-     "nameCs": "telecí maso"
-    },
-    {
-     "ingredientId": "teleci_kolinko",
-     "score": 0.678,
-     "via": "telecí kližky",
-     "nameCs": "telecí kolínko",
-     "reasons": [
-      "ambiguous:teleci_maso"
-     ]
-    },
-    {
-     "ingredientId": "bujon_kostka",
-     "score": 0.259,
-     "via": "masox",
-     "nameCs": "bujón v kostce",
-     "reasons": [
-      "title-category:condiment"
-     ]
-    }
-   ],
-   "pack": "1 kg",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=4&pageSize=100",
    "promo": false
   },
   {
@@ -5479,31 +5999,6 @@
    ],
    "pack": "100 g",
    "url": "https://www.lidl.cz/q/api/category/c/potraviny-a-napoje/s10068374?assortment=CZ&locale=cs_CZ&version=v2.0.0&fetchsize=200",
-   "promo": true
-  },
-  {
-   "ingredientId": "gouda",
-   "store": "globus",
-   "source": "globus",
-   "title": "Agricol Gouda 48% plátky 100g",
-   "czkPerKg": 179.0,
-   "price": 17.9,
-   "originalPrice": 27.9,
-   "validFrom": "2026-12-08",
-   "validTo": "2026-12-26",
-   "confidence": 0.78,
-   "status": "review",
-   "club": false,
-   "suggestions": [
-    {
-     "ingredientId": "gouda",
-     "score": 0.78,
-     "via": "gouda",
-     "nameCs": "gouda"
-    }
-   ],
-   "pack": "100 g",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=4&pageSize=100",
    "promo": true
   },
   {
@@ -5615,7 +6110,7 @@
     }
    ],
    "pack": "0.7 l",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=6&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=7&pageSize=100",
    "promo": true
   },
   {
@@ -5659,7 +6154,7 @@
     }
    ],
    "pack": "0.7 l",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=6&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=7&pageSize=100",
    "promo": true
   },
   {
@@ -5683,7 +6178,7 @@
     }
    ],
    "pack": "0.7 l",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=7&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=6&pageSize=100",
    "promo": false
   },
   {
@@ -6789,37 +7284,6 @@
    "promo": true
   },
   {
-   "ingredientId": "pomeranc",
-   "store": "globus",
-   "source": "globus",
-   "title": "Globus Gold Pomeranče 1,5 kg",
-   "czkPerKg": 53.27,
-   "price": 79.9,
-   "originalPrice": 99.9,
-   "validFrom": "2026-12-09",
-   "validTo": "2026-12-15",
-   "confidence": 0.78,
-   "status": "review",
-   "club": false,
-   "suggestions": [
-    {
-     "ingredientId": "pomeranc",
-     "score": 0.78,
-     "via": "pomeranč",
-     "nameCs": "pomeranč"
-    },
-    {
-     "ingredientId": "fyzalis",
-     "score": 0.671,
-     "via": "goldenberry",
-     "nameCs": "fyzalis"
-    }
-   ],
-   "pack": "1.5 kg",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=4&pageSize=100",
-   "promo": true
-  },
-  {
    "ingredientId": "jahody",
    "store": "globus",
    "source": "globus",
@@ -6941,57 +7405,7 @@
     }
    ],
    "pack": "100 g",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=5&pageSize=100",
-   "promo": true
-  },
-  {
-   "ingredientId": "boruvky",
-   "store": "lidl",
-   "source": "lidl",
-   "title": "Kanadské borůvky",
-   "czkPerKg": 319.2,
-   "price": 39.9,
-   "originalPrice": 59.9,
-   "validFrom": "2026-12-07",
-   "validTo": "2026-12-09",
-   "confidence": 0.78,
-   "status": "review",
-   "club": false,
-   "suggestions": [
-    {
-     "ingredientId": "boruvky",
-     "score": 0.78,
-     "via": "borůvky",
-     "nameCs": "borůvky"
-    }
-   ],
-   "pack": "100 g",
-   "url": "https://www.lidl.cz/q/api/category/h/ovoce-a-zelenina/h10071012?assortment=CZ&locale=cs_CZ&version=v2.0.0&fetchsize=200",
-   "promo": true
-  },
-  {
-   "ingredientId": "boruvky",
-   "store": "lidl",
-   "source": "lidl",
-   "title": "Kanadské borůvky",
-   "czkPerKg": 319.2,
-   "price": 39.9,
-   "originalPrice": 59.9,
-   "validFrom": "2026-12-07",
-   "validTo": "2026-12-09",
-   "confidence": 0.78,
-   "status": "review",
-   "club": false,
-   "suggestions": [
-    {
-     "ingredientId": "boruvky",
-     "score": 0.78,
-     "via": "borůvky",
-     "nameCs": "borůvky"
-    }
-   ],
-   "pack": "100 g",
-   "url": "https://www.lidl.cz/q/api/category/h/ovoce-a-zelenina/h10071012?assortment=CZ&locale=cs_CZ&version=v2.0.0&fetchsize=200",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=4&pageSize=100",
    "promo": true
   },
   {
@@ -7692,6 +8106,30 @@
    "promo": false
   },
   {
+   "ingredientId": "jahody",
+   "store": "globus",
+   "source": "globus",
+   "title": "Pfanner Jahoda 30% 1L",
+   "czkPerKg": 39.9,
+   "price": 39.9,
+   "validFrom": "2026-12-08",
+   "validTo": "2026-12-26",
+   "confidence": 0.78,
+   "status": "review",
+   "club": false,
+   "suggestions": [
+    {
+     "ingredientId": "jahody",
+     "score": 0.78,
+     "via": "jahody",
+     "nameCs": "jahody"
+    }
+   ],
+   "pack": "1 l",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=5&pageSize=100",
+   "promo": false
+  },
+  {
    "ingredientId": "zeleninova_smes_mrazena",
    "store": "globus",
    "source": "globus",
@@ -7713,7 +8151,7 @@
     }
    ],
    "pack": "750 g",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=4&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=5&pageSize=100",
    "promo": true
   },
   {
@@ -7896,7 +8334,7 @@
     }
    ],
    "pack": "0.75 l",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=6&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=5&pageSize=100",
    "promo": true
   },
   {
@@ -8100,29 +8538,6 @@
    "promo": true
   },
   {
-   "ingredientId": "mlete_maso_mix",
-   "store": "globus",
-   "source": "globus",
-   "title": "Tatarské mleté Globus",
-   "czkPerKg": 299.0,
-   "price": 299.0,
-   "validFrom": "2026-09-21",
-   "confidence": 0.78,
-   "status": "review",
-   "club": false,
-   "suggestions": [
-    {
-     "ingredientId": "mlete_maso_mix",
-     "score": 0.78,
-     "via": "mleté",
-     "nameCs": "mleté maso mix"
-    }
-   ],
-   "pack": "1 kg",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=4&pageSize=100",
-   "promo": false
-  },
-  {
    "ingredientId": "rum",
    "store": "globus",
    "source": "globus",
@@ -8143,8 +8558,82 @@
     }
    ],
    "pack": "0.7 l",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=7&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=6&pageSize=100",
    "promo": false
+  },
+  {
+   "ingredientId": "eidam",
+   "store": "albert",
+   "source": "kupi",
+   "title": "Tvarohový sýr Almette Hochland",
+   "czkPerKg": 266.0,
+   "price": 39.9,
+   "originalPrice": 47.43,
+   "validFrom": "2026-12-10",
+   "validTo": "2026-12-15",
+   "confidence": 0.78,
+   "status": "review",
+   "club": false,
+   "suggestions": [
+    {
+     "ingredientId": "eidam",
+     "score": 0.78,
+     "via": "sýr",
+     "nameCs": "eidam"
+    },
+    {
+     "ingredientId": "tvaroh",
+     "score": 0.671,
+     "via": "tvaroh",
+     "nameCs": "tvaroh"
+    },
+    {
+     "ingredientId": "syridlo",
+     "score": 0.624,
+     "via": "syřidlo",
+     "nameCs": "syřidlo"
+    }
+   ],
+   "pack": "150 g",
+   "url": "https://www.kupi.cz/hledej?f=tvaroh",
+   "promo": true
+  },
+  {
+   "ingredientId": "eidam",
+   "store": "kaufland",
+   "source": "kupi",
+   "title": "Tvarohový sýr Almette Hochland",
+   "czkPerKg": 199.33,
+   "price": 29.9,
+   "originalPrice": 47.43,
+   "validFrom": "2026-12-10",
+   "validTo": "2026-12-15",
+   "confidence": 0.78,
+   "status": "review",
+   "club": false,
+   "suggestions": [
+    {
+     "ingredientId": "eidam",
+     "score": 0.78,
+     "via": "sýr",
+     "nameCs": "eidam"
+    },
+    {
+     "ingredientId": "tvaroh",
+     "score": 0.671,
+     "via": "tvaroh",
+     "nameCs": "tvaroh"
+    },
+    {
+     "ingredientId": "syridlo",
+     "score": 0.624,
+     "via": "syřidlo",
+     "nameCs": "syřidlo"
+    }
+   ],
+   "pack": "150 g",
+   "url": "https://www.kupi.cz/hledej?f=tvaroh",
+   "promo": true
   },
   {
    "ingredientId": "salam_trvanlivy",
@@ -8216,7 +8705,7 @@
     }
    ],
    "pack": "0.2 l",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=7&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=5&pageSize=100",
    "promo": true
   },
   {
@@ -8299,7 +8788,7 @@
     }
    ],
    "pack": "1 kg",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=5&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=4&pageSize=100",
    "promo": true
   },
   {
@@ -8435,6 +8924,36 @@
    "promo": true
   },
   {
+   "ingredientId": "veprova_kyta",
+   "store": "albert",
+   "source": "kupi",
+   "title": "Česneková kýta",
+   "czkPerKg": 219.0,
+   "price": 21.9,
+   "validFrom": "2026-12-10",
+   "validTo": "2027-01-03",
+   "confidence": 0.78,
+   "status": "review",
+   "club": false,
+   "suggestions": [
+    {
+     "ingredientId": "veprova_kyta",
+     "score": 0.78,
+     "via": "kýta",
+     "nameCs": "vepřová kýta"
+    },
+    {
+     "ingredientId": "cesnek",
+     "score": 0.671,
+     "via": "česnek",
+     "nameCs": "česnek"
+    }
+   ],
+   "pack": "100 g",
+   "url": "https://www.kupi.cz/hledej?f=%C4%8Desnek",
+   "promo": true
+  },
+  {
    "ingredientId": "salatova_smes",
    "store": "globus",
    "source": "globus",
@@ -8465,7 +8984,7 @@
     }
    ],
    "pack": "1 kg",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=5&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=4&pageSize=100",
    "promo": true
   },
   {
@@ -8538,31 +9057,6 @@
     }
    ],
    "pack": "125 g",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=5&pageSize=100",
-   "promo": true
-  },
-  {
-   "ingredientId": "avokado",
-   "store": "globus",
-   "source": "globus",
-   "title": "Avokádo zralé RTE 1 ks",
-   "czkPerKg": 193.53,
-   "price": 32.9,
-   "originalPrice": 49.9,
-   "validFrom": "2026-12-09",
-   "validTo": "2026-12-15",
-   "confidence": 0.767,
-   "status": "review",
-   "club": false,
-   "suggestions": [
-    {
-     "ingredientId": "avokado",
-     "score": 0.767,
-     "via": "avokádo",
-     "nameCs": "avokádo"
-    }
-   ],
-   "pack": "1 ks",
    "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=4&pageSize=100",
    "promo": true
   },
@@ -8596,8 +9090,42 @@
     }
    ],
    "pack": "0.7 l",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=6&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=7&pageSize=100",
    "promo": false
+  },
+  {
+   "ingredientId": "brokolice_mrazena",
+   "store": "albert",
+   "source": "kupi",
+   "title": "Brokolice Menu inspirace Albert",
+   "czkPerKg": 166.33,
+   "price": 49.9,
+   "originalPrice": 59.9,
+   "validFrom": "2026-12-10",
+   "validTo": "2026-12-15",
+   "confidence": 0.767,
+   "status": "review",
+   "club": false,
+   "suggestions": [
+    {
+     "ingredientId": "brokolice_mrazena",
+     "score": 0.767,
+     "via": "mražená brokolice",
+     "nameCs": "mražená brokolice"
+    },
+    {
+     "ingredientId": "brokolice",
+     "score": 0.652,
+     "via": "brokolice",
+     "nameCs": "brokolice",
+     "reasons": [
+      "ambiguous:brokolice_mrazena"
+     ]
+    }
+   ],
+   "pack": "300 g",
+   "url": "https://www.kupi.cz/hledej?f=brokolice",
+   "promo": true
   },
   {
    "ingredientId": "brokolice_mrazena",
@@ -8667,6 +9195,39 @@
    "promo": true
   },
   {
+   "ingredientId": "brokolice_mrazena",
+   "store": "penny",
+   "source": "kupi",
+   "title": "Brokolice mražená Mrazivá čerstvost",
+   "czkPerKg": 44.22,
+   "price": 19.9,
+   "validFrom": "2026-12-10",
+   "validTo": "2026-12-15",
+   "confidence": 0.767,
+   "status": "review",
+   "club": true,
+   "suggestions": [
+    {
+     "ingredientId": "brokolice_mrazena",
+     "score": 0.767,
+     "via": "mražená brokolice",
+     "nameCs": "mražená brokolice"
+    },
+    {
+     "ingredientId": "brokolice",
+     "score": 0.652,
+     "via": "brokolice",
+     "nameCs": "brokolice",
+     "reasons": [
+      "ambiguous:brokolice_mrazena"
+     ]
+    }
+   ],
+   "pack": "450 g",
+   "url": "https://www.kupi.cz/hledej?f=brokolice",
+   "promo": true
+  },
+  {
    "ingredientId": "prosecco",
    "store": "globus",
    "source": "globus",
@@ -8688,7 +9249,7 @@
     }
    ],
    "pack": "0.75 l",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=6&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=5&pageSize=100",
    "promo": true
   },
   {
@@ -8762,37 +9323,6 @@
    ],
    "pack": "1000 g",
    "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=1&pageSize=100",
-   "promo": true
-  },
-  {
-   "ingredientId": "grapefruit",
-   "store": "globus",
-   "source": "globus",
-   "title": "Grapefruity Grepy červené volné",
-   "czkPerKg": 29.9,
-   "price": 29.9,
-   "originalPrice": 49.9,
-   "validFrom": "2026-12-09",
-   "validTo": "2026-12-15",
-   "confidence": 0.767,
-   "status": "review",
-   "club": false,
-   "suggestions": [
-    {
-     "ingredientId": "grapefruit",
-     "score": 0.767,
-     "via": "grapefruit",
-     "nameCs": "grapefruit"
-    },
-    {
-     "ingredientId": "hrozny",
-     "score": 0.614,
-     "via": "grape",
-     "nameCs": "hroznové víno"
-    }
-   ],
-   "pack": "1 kg",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=4&pageSize=100",
    "promo": true
   },
   {
@@ -8893,40 +9423,6 @@
   },
   {
    "ingredientId": "jablko",
-   "store": "globus",
-   "source": "globus",
-   "title": "Jablka Crimson Snow",
-   "czkPerKg": 44.9,
-   "price": 44.9,
-   "originalPrice": 59.9,
-   "validFrom": "2026-12-09",
-   "validTo": "2026-12-15",
-   "confidence": 0.767,
-   "status": "review",
-   "club": false,
-   "suggestions": [
-    {
-     "ingredientId": "jablko",
-     "score": 0.767,
-     "via": "jablko",
-     "nameCs": "jablko"
-    },
-    {
-     "ingredientId": "calvados",
-     "score": 0.307,
-     "via": "jablkovice",
-     "nameCs": "calvados",
-     "reasons": [
-      "hint-category:alcohol"
-     ]
-    }
-   ],
-   "pack": "1 kg",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=4&pageSize=100",
-   "promo": true
-  },
-  {
-   "ingredientId": "jablko",
    "store": "lidl",
    "source": "lidl",
    "title": "Jablka Crimson Snow",
@@ -8957,46 +9453,6 @@
    ],
    "pack": "1 kg",
    "url": "https://www.lidl.cz/q/api/category/h/ovoce-a-zelenina/h10071012?assortment=CZ&locale=cs_CZ&version=v2.0.0&fetchsize=200",
-   "promo": true
-  },
-  {
-   "ingredientId": "jablko",
-   "store": "globus",
-   "source": "globus",
-   "title": "Jablka Golden Delicious",
-   "czkPerKg": 26.9,
-   "price": 26.9,
-   "originalPrice": 39.9,
-   "validFrom": "2026-12-09",
-   "validTo": "2026-12-15",
-   "confidence": 0.767,
-   "status": "review",
-   "club": false,
-   "suggestions": [
-    {
-     "ingredientId": "jablko",
-     "score": 0.767,
-     "via": "jablko",
-     "nameCs": "jablko"
-    },
-    {
-     "ingredientId": "fyzalis",
-     "score": 0.571,
-     "via": "goldenberry",
-     "nameCs": "fyzalis"
-    },
-    {
-     "ingredientId": "calvados",
-     "score": 0.307,
-     "via": "jablkovice",
-     "nameCs": "calvados",
-     "reasons": [
-      "hint-category:alcohol"
-     ]
-    }
-   ],
-   "pack": "1 kg",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=4&pageSize=100",
    "promo": true
   },
   {
@@ -9093,6 +9549,46 @@
    "promo": true
   },
   {
+   "ingredientId": "salam_trvanlivy",
+   "store": "albert",
+   "source": "kupi",
+   "title": "Salám Paprikáš Česká chuť",
+   "czkPerKg": 219.0,
+   "price": 21.9,
+   "originalPrice": 30.73,
+   "validFrom": "2026-12-10",
+   "validTo": "2027-01-03",
+   "confidence": 0.767,
+   "status": "review",
+   "club": false,
+   "suggestions": [
+    {
+     "ingredientId": "salam_trvanlivy",
+     "score": 0.767,
+     "via": "trvanlivý salám",
+     "nameCs": "trvanlivý salám"
+    },
+    {
+     "ingredientId": "salam_pikantni",
+     "score": 0.652,
+     "via": "salám",
+     "nameCs": "pikantní salám",
+     "reasons": [
+      "ambiguous:salam_trvanlivy"
+     ]
+    },
+    {
+     "ingredientId": "paprika_bila",
+     "score": 0.571,
+     "via": "světlá paprika",
+     "nameCs": "bílá paprika"
+    }
+   ],
+   "pack": "100 g",
+   "url": "https://www.kupi.cz/hledej?f=paprika",
+   "promo": true
+  },
+  {
    "ingredientId": "eidam",
    "store": "globus",
    "source": "globus",
@@ -9151,7 +9647,7 @@
     }
    ],
    "pack": "0.2 l",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=6&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=7&pageSize=100",
    "promo": true
   },
   {
@@ -9177,37 +9673,6 @@
    ],
    "pack": "53 g",
    "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=5&pageSize=100",
-   "promo": true
-  },
-  {
-   "ingredientId": "kure_cele",
-   "store": "globus",
-   "source": "globus",
-   "title": "Vodňanské kuře Kuřecí Junior 400 g",
-   "czkPerKg": 69.75,
-   "price": 27.9,
-   "originalPrice": 34.9,
-   "validFrom": "2026-12-08",
-   "validTo": "2026-12-26",
-   "confidence": 0.767,
-   "status": "review",
-   "club": false,
-   "suggestions": [
-    {
-     "ingredientId": "kure_cele",
-     "score": 0.767,
-     "via": "kuře",
-     "nameCs": "celé kuře"
-    },
-    {
-     "ingredientId": "kureci_prsa",
-     "score": 0.714,
-     "via": "kuřecí",
-     "nameCs": "kuřecí prsa"
-    }
-   ],
-   "pack": "400 g",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=4&pageSize=100",
    "promo": true
   },
   {
@@ -9372,6 +9837,46 @@
    ],
    "pack": "1 kg",
    "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=2&pageSize=100",
+   "promo": true
+  },
+  {
+   "ingredientId": "losos",
+   "store": "globus",
+   "source": "kupi",
+   "title": "Pstruh lososovitý filety",
+   "czkPerKg": 349.0,
+   "price": 34.9,
+   "originalPrice": 46.9,
+   "validFrom": "2026-12-10",
+   "validTo": "2026-12-31",
+   "confidence": 0.752,
+   "status": "review",
+   "club": false,
+   "suggestions": [
+    {
+     "ingredientId": "losos",
+     "score": 0.752,
+     "via": "lososí filet",
+     "nameCs": "losos"
+    },
+    {
+     "ingredientId": "rybi_file",
+     "score": 0.714,
+     "via": "filety",
+     "nameCs": "rybí filé"
+    },
+    {
+     "ingredientId": "pstruh",
+     "score": 0.652,
+     "via": "pstruh",
+     "nameCs": "pstruh",
+     "reasons": [
+      "ambiguous:losos"
+     ]
+    }
+   ],
+   "pack": "100 g",
+   "url": "https://www.kupi.cz/hledej?f=pstruh",
    "promo": true
   },
   {
@@ -9736,6 +10241,45 @@
    ],
    "pack": "1 kg",
    "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=3&pageSize=100",
+   "promo": false
+  },
+  {
+   "ingredientId": "kava_mleta",
+   "store": "globus",
+   "source": "globus",
+   "title": "Segafredo Passione Espresso Zrnková káva 1 kg",
+   "czkPerKg": 449.9,
+   "price": 449.9,
+   "validFrom": "2026-12-08",
+   "validTo": "2026-12-26",
+   "confidence": 0.742,
+   "status": "review",
+   "club": false,
+   "suggestions": [
+    {
+     "ingredientId": "kava_mleta",
+     "score": 0.742,
+     "via": "zrnková káva",
+     "nameCs": "mletá káva"
+    },
+    {
+     "ingredientId": "kava_uvarena",
+     "score": 0.647,
+     "via": "espresso",
+     "nameCs": "uvařená káva"
+    },
+    {
+     "ingredientId": "marakuja",
+     "score": 0.259,
+     "via": "passionfruit",
+     "nameCs": "marakuja",
+     "reasons": [
+      "hint-category:fruit"
+     ]
+    }
+   ],
+   "pack": "1 kg",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=5&pageSize=100",
    "promo": false
   },
   {
@@ -10124,28 +10668,43 @@
    "promo": false
   },
   {
-   "ingredientId": "rum",
+   "ingredientId": "salatova_smes",
    "store": "globus",
    "source": "globus",
-   "title": "Bumbu Craft Original rum 40% 0,7l",
-   "czkPerKg": 1215.65,
-   "price": 799.9,
-   "originalPrice": 899.9,
-   "validFrom": "2026-11-10",
+   "title": "Chlebíčkový vlašský salát",
+   "czkPerKg": 119.0,
+   "price": 119.0,
+   "originalPrice": 159.0,
+   "validFrom": "2026-11-24",
    "validTo": "2027-01-04",
    "confidence": 0.714,
    "status": "review",
    "club": false,
    "suggestions": [
     {
-     "ingredientId": "rum",
+     "ingredientId": "salatova_smes",
      "score": 0.714,
-     "via": "rum",
-     "nameCs": "rum"
+     "via": "mix salátů",
+     "nameCs": "salátová směs"
+    },
+    {
+     "ingredientId": "chleb",
+     "score": 0.614,
+     "via": "chléb",
+     "nameCs": "chléb"
+    },
+    {
+     "ingredientId": "salat_hlavkovy",
+     "score": 0.178,
+     "via": "salát",
+     "nameCs": "hlávkový salát",
+     "reasons": [
+      "negative:salatov"
+     ]
     }
    ],
-   "pack": "0.7 l",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=4&pageSize=100",
+   "pack": "1 kg",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=1&pageSize=100",
    "promo": true
   },
   {
@@ -10185,7 +10744,7 @@
     }
    ],
    "pack": "1 kg",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=1&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=10&pageSize=100",
    "promo": true
   },
   {
@@ -10258,6 +10817,39 @@
    "promo": false
   },
   {
+   "ingredientId": "voda",
+   "store": "globus",
+   "source": "globus",
+   "title": "Dobrá Voda Neperlivá 1,5 l",
+   "czkPerKg": 7.93,
+   "price": 11.9,
+   "validFrom": "2026-12-08",
+   "validTo": "2026-12-26",
+   "confidence": 0.714,
+   "status": "review",
+   "club": false,
+   "suggestions": [
+    {
+     "ingredientId": "voda",
+     "score": 0.714,
+     "via": "voda",
+     "nameCs": "voda"
+    },
+    {
+     "ingredientId": "oregano",
+     "score": 0.307,
+     "via": "dobromysl",
+     "nameCs": "oregano",
+     "reasons": [
+      "hint-category:spice"
+     ]
+    }
+   ],
+   "pack": "1.5 l",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=4&pageSize=100",
+   "promo": false
+  },
+  {
    "ingredientId": "vlasske_orechy",
    "store": "globus",
    "source": "globus",
@@ -10288,31 +10880,6 @@
    "pack": "1.3 kg",
    "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=2&pageSize=100",
    "promo": false
-  },
-  {
-   "ingredientId": "sunka",
-   "store": "globus",
-   "source": "globus",
-   "title": "Dr.Oetker Guseppe Ham pizza mražená 410 g",
-   "czkPerKg": 146.1,
-   "price": 59.9,
-   "originalPrice": 89.9,
-   "validFrom": "2026-12-08",
-   "validTo": "2026-12-26",
-   "confidence": 0.714,
-   "status": "review",
-   "club": false,
-   "suggestions": [
-    {
-     "ingredientId": "sunka",
-     "score": 0.714,
-     "via": "ham",
-     "nameCs": "šunka"
-    }
-   ],
-   "pack": "410 g",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=4&pageSize=100",
-   "promo": true
   },
   {
    "ingredientId": "okurka_salatova",
@@ -10569,37 +11136,41 @@
    "promo": true
   },
   {
-   "ingredientId": "whisky",
+   "ingredientId": "pazitka",
    "store": "globus",
    "source": "globus",
-   "title": "Grant's Family Reserve whisky 700 ml",
-   "czkPerKg": 440.58,
-   "price": 289.9,
-   "validFrom": "2026-11-10",
+   "title": "Goudová pomazánka s pažitkou",
+   "czkPerKg": 169.0,
+   "price": 169.0,
+   "originalPrice": 199.0,
+   "validFrom": "2026-11-24",
    "validTo": "2027-01-04",
    "confidence": 0.714,
    "status": "review",
    "club": false,
    "suggestions": [
     {
-     "ingredientId": "whisky",
+     "ingredientId": "pazitka",
      "score": 0.714,
-     "via": "whisky",
-     "nameCs": "whisky"
+     "via": "pažitka",
+     "nameCs": "pažitka"
     },
     {
-     "ingredientId": "parmazan",
-     "score": 0.307,
-     "via": "grana",
-     "nameCs": "parmazán",
-     "reasons": [
-      "hint-category:dairy"
-     ]
+     "ingredientId": "gouda",
+     "score": 0.614,
+     "via": "gouda",
+     "nameCs": "gouda"
+    },
+    {
+     "ingredientId": "pomazankove_maslo",
+     "score": 0.571,
+     "via": "pomazánkové",
+     "nameCs": "pomazánkové máslo"
     }
    ],
-   "pack": "700 ml",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=4&pageSize=100",
-   "promo": false
+   "pack": "1000 g",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=10&pageSize=100",
+   "promo": true
   },
   {
    "ingredientId": "mango",
@@ -10849,74 +11420,6 @@
    "promo": false
   },
   {
-   "ingredientId": "merunky",
-   "store": "globus",
-   "source": "globus",
-   "title": "Listový šáteček meruňka Globus 85g",
-   "czkPerKg": 175.29,
-   "price": 14.9,
-   "originalPrice": 18.9,
-   "validFrom": "2026-12-09",
-   "validTo": "2026-12-15",
-   "confidence": 0.714,
-   "status": "review",
-   "club": false,
-   "suggestions": [
-    {
-     "ingredientId": "merunky",
-     "score": 0.714,
-     "via": "meruňky",
-     "nameCs": "meruňky"
-    },
-    {
-     "ingredientId": "merunkovice",
-     "score": 0.285,
-     "via": "meruňkovice",
-     "nameCs": "meruňkovice",
-     "reasons": [
-      "hint-category:alcohol"
-     ]
-    }
-   ],
-   "pack": "85 g",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=4&pageSize=100",
-   "promo": true
-  },
-  {
-   "ingredientId": "med",
-   "store": "lidl",
-   "source": "lidl",
-   "title": "Maribel Dárkové balení medů",
-   "czkPerKg": 832.9,
-   "price": 199.9,
-   "originalPrice": 249.9,
-   "validFrom": "2026-12-07",
-   "validTo": "2026-12-09",
-   "confidence": 0.714,
-   "status": "review",
-   "club": false,
-   "suggestions": [
-    {
-     "ingredientId": "med",
-     "score": 0.714,
-     "via": "medu",
-     "nameCs": "med"
-    },
-    {
-     "ingredientId": "medunka",
-     "score": 0.285,
-     "via": "meduňka",
-     "nameCs": "meduňka",
-     "reasons": [
-      "hint-category:herb"
-     ]
-    }
-   ],
-   "pack": "100 g",
-   "url": "https://www.lidl.cz/q/api/category/c/potraviny-a-napoje/s10068374?assortment=CZ&locale=cs_CZ&version=v2.0.0&fetchsize=200",
-   "promo": true
-  },
-  {
    "ingredientId": "med",
    "store": "globus",
    "source": "globus",
@@ -11121,6 +11624,31 @@
    "promo": true
   },
   {
+   "ingredientId": "rybi_file",
+   "store": "globus",
+   "source": "globus",
+   "title": "Okoun nilský filet",
+   "czkPerKg": 399.0,
+   "price": 399.0,
+   "originalPrice": 549.0,
+   "validFrom": "2026-12-09",
+   "validTo": "2026-12-26",
+   "confidence": 0.714,
+   "status": "review",
+   "club": false,
+   "suggestions": [
+    {
+     "ingredientId": "rybi_file",
+     "score": 0.714,
+     "via": "filety",
+     "nameCs": "rybí filé"
+    }
+   ],
+   "pack": "1 kg",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=5&pageSize=100",
+   "promo": true
+  },
+  {
    "ingredientId": "gouda",
    "store": "billa",
    "source": "billa-text",
@@ -11143,39 +11671,6 @@
    "pack": "125 g",
    "url": "https://view.publitas.com/billa-cz/velky-letak-9-12-15-12-2026",
    "promo": true
-  },
-  {
-   "ingredientId": "olivy_cerne",
-   "store": "globus",
-   "source": "globus",
-   "title": "Palmolive Oliva mýdlo 500 ml",
-   "czkPerKg": 159.8,
-   "price": 79.9,
-   "validFrom": "2026-12-09",
-   "validTo": "2026-12-26",
-   "confidence": 0.714,
-   "status": "review",
-   "club": false,
-   "suggestions": [
-    {
-     "ingredientId": "olivy_cerne",
-     "score": 0.714,
-     "via": "olivy",
-     "nameCs": "černé olivy"
-    },
-    {
-     "ingredientId": "olej_olivovy",
-     "score": 0.143,
-     "via": "olivový",
-     "nameCs": "olivový olej",
-     "reasons": [
-      "negative:oliv v"
-     ]
-    }
-   ],
-   "pack": "500 ml",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=4&pageSize=100",
-   "promo": false
   },
   {
    "ingredientId": "salatova_smes",
@@ -11209,6 +11704,40 @@
    ],
    "pack": "1 kg",
    "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=1&pageSize=100",
+   "promo": true
+  },
+  {
+   "ingredientId": "salatova_smes",
+   "store": "globus",
+   "source": "globus",
+   "title": "Pochoutkový salát 40% junior",
+   "czkPerKg": 139.0,
+   "price": 139.0,
+   "originalPrice": 169.0,
+   "validFrom": "2026-12-03",
+   "validTo": "2027-01-04",
+   "confidence": 0.714,
+   "status": "review",
+   "club": false,
+   "suggestions": [
+    {
+     "ingredientId": "salatova_smes",
+     "score": 0.714,
+     "via": "mix salátů",
+     "nameCs": "salátová směs"
+    },
+    {
+     "ingredientId": "salat_hlavkovy",
+     "score": 0.178,
+     "via": "salát",
+     "nameCs": "hlávkový salát",
+     "reasons": [
+      "negative:salatov"
+     ]
+    }
+   ],
+   "pack": "1 kg",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=10&pageSize=100",
    "promo": true
   },
   {
@@ -11356,27 +11885,36 @@
    "promo": true
   },
   {
-   "ingredientId": "jahody",
+   "ingredientId": "tunak_konzerva",
    "store": "globus",
    "source": "globus",
-   "title": "Robby Bubble jahoda 1,5 l",
-   "czkPerKg": 66.6,
-   "price": 99.9,
-   "originalPrice": 139.9,
-   "validFrom": "2026-11-10",
-   "validTo": "2027-01-04",
+   "title": "Rio Mare Insalatissime tuňák Mexico 160 g",
+   "czkPerKg": 343.12,
+   "price": 54.9,
+   "originalPrice": 64.9,
+   "validFrom": "2026-12-08",
+   "validTo": "2026-12-26",
    "confidence": 0.714,
    "status": "review",
    "club": false,
    "suggestions": [
     {
-     "ingredientId": "jahody",
+     "ingredientId": "tunak_konzerva",
      "score": 0.714,
-     "via": "jahody",
-     "nameCs": "jahody"
+     "via": "tuňák",
+     "nameCs": "tuňák v konzervě"
+    },
+    {
+     "ingredientId": "tunak_cerstvy",
+     "score": 0.607,
+     "via": "čerstvý tuňák",
+     "nameCs": "čerstvý tuňák",
+     "reasons": [
+      "ambiguous:tunak_konzerva"
+     ]
     }
    ],
-   "pack": "1.5 l",
+   "pack": "160 g",
    "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=5&pageSize=100",
    "promo": true
   },
@@ -11460,7 +11998,7 @@
     }
    ],
    "pack": "1 ks",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=10&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=6&pageSize=100",
    "promo": true
   },
   {
@@ -11525,6 +12063,36 @@
    ],
    "pack": "1.33 l",
    "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=2&pageSize=100",
+   "promo": false
+  },
+  {
+   "ingredientId": "marakuja",
+   "store": "globus",
+   "source": "globus",
+   "title": "Targa Maracuja e Mandarino 1,33l",
+   "czkPerKg": 20.23,
+   "price": 26.9,
+   "validFrom": "2026-12-08",
+   "validTo": "2026-12-26",
+   "confidence": 0.714,
+   "status": "review",
+   "club": false,
+   "suggestions": [
+    {
+     "ingredientId": "marakuja",
+     "score": 0.714,
+     "via": "maracuja",
+     "nameCs": "marakuja"
+    },
+    {
+     "ingredientId": "mandarinka",
+     "score": 0.571,
+     "via": "mandarinka",
+     "nameCs": "mandarinka"
+    }
+   ],
+   "pack": "1.33 l",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=4&pageSize=100",
    "promo": false
   },
   {
@@ -11620,7 +12188,7 @@
     }
    ],
    "pack": "0.7 l",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=5&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=4&pageSize=100",
    "promo": false
   },
   {
@@ -11645,7 +12213,7 @@
     }
    ],
    "pack": "0.7 l",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=5&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=4&pageSize=100",
    "promo": true
   },
   {
@@ -12016,6 +12584,43 @@
    "promo": true
   },
   {
+   "ingredientId": "olivy_zelene",
+   "store": "globus",
+   "source": "globus",
+   "title": "El Faro Královské zelené olivy plněné okurkou 850ml",
+   "czkPerKg": 188.12,
+   "price": 159.9,
+   "originalPrice": 239.9,
+   "validFrom": "2026-12-08",
+   "validTo": "2026-12-26",
+   "confidence": 0.692,
+   "status": "review",
+   "club": false,
+   "suggestions": [
+    {
+     "ingredientId": "olivy_zelene",
+     "score": 0.692,
+     "via": "zelené olivy",
+     "nameCs": "zelené olivy"
+    },
+    {
+     "ingredientId": "okurka_salatova",
+     "score": 0.612,
+     "via": "okurka",
+     "nameCs": "salátová okurka"
+    },
+    {
+     "ingredientId": "olivy_cerne",
+     "score": 0.612,
+     "via": "olivy",
+     "nameCs": "černé olivy"
+    }
+   ],
+   "pack": "850 ml",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=5&pageSize=100",
+   "promo": true
+  },
+  {
    "ingredientId": "caj_zeleny",
    "store": "globus",
    "source": "globus",
@@ -12058,6 +12663,48 @@
    "promo": false
   },
   {
+   "ingredientId": "caj_zeleny",
+   "store": "globus",
+   "source": "globus",
+   "title": "Fuzetea Strawberry Aloe Stevia Green Ice Tea 1,5 l",
+   "czkPerKg": 23.27,
+   "price": 34.9,
+   "validFrom": "2026-12-08",
+   "validTo": "2026-12-26",
+   "confidence": 0.692,
+   "status": "review",
+   "club": false,
+   "suggestions": [
+    {
+     "ingredientId": "caj_zeleny",
+     "score": 0.692,
+     "via": "green tea",
+     "nameCs": "zelený čaj"
+    },
+    {
+     "ingredientId": "caj_ledovy",
+     "score": 0.588,
+     "via": "ice tea",
+     "nameCs": "ledový čaj",
+     "reasons": [
+      "ambiguous:caj_zeleny"
+     ]
+    },
+    {
+     "ingredientId": "jahody",
+     "score": 0.306,
+     "via": "strawberry",
+     "nameCs": "jahody",
+     "reasons": [
+      "hint-category:fruit"
+     ]
+    }
+   ],
+   "pack": "1.5 l",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=4&pageSize=100",
+   "promo": false
+  },
+  {
    "ingredientId": "kava_mleta",
    "store": "globus",
    "source": "globus",
@@ -12095,7 +12742,7 @@
    "czkPerKg": 102.31,
    "price": 39.9,
    "validFrom": "2026-12-14",
-   "validTo": "2026-12-20",
+   "validTo": "2026-12-16",
    "confidence": 0.674,
    "status": "review",
    "club": false,
@@ -12116,11 +12763,10 @@
    "store": "lidl",
    "source": "lidl",
    "title": "- Máslová vánočka s mandlemi a rozinkami",
-   "czkPerKg": 114.0,
-   "price": 39.9,
-   "originalPrice": 49.9,
+   "czkPerKg": 142.57,
+   "price": 49.9,
    "validFrom": "2026-12-14",
-   "validTo": "2026-12-20",
+   "validTo": "2026-12-16",
    "confidence": 0.674,
    "status": "review",
    "club": false,
@@ -12393,6 +13039,49 @@
    "promo": true
   },
   {
+   "ingredientId": "salam_trvanlivy",
+   "store": "globus",
+   "source": "globus",
+   "title": "Delpra Pick Uherský salám 400 g",
+   "czkPerKg": 599.75,
+   "price": 239.9,
+   "originalPrice": 318.9,
+   "validFrom": "2026-11-24",
+   "validTo": "2027-01-04",
+   "confidence": 0.674,
+   "status": "review",
+   "club": false,
+   "suggestions": [
+    {
+     "ingredientId": "salam_trvanlivy",
+     "score": 0.674,
+     "via": "trvanlivý salám",
+     "nameCs": "trvanlivý salám"
+    },
+    {
+     "ingredientId": "salam_pikantni",
+     "score": 0.573,
+     "via": "salám",
+     "nameCs": "pikantní salám",
+     "reasons": [
+      "ambiguous:salam_trvanlivy"
+     ]
+    },
+    {
+     "ingredientId": "okurky_kysele",
+     "score": 0.27,
+     "via": "pickles",
+     "nameCs": "kyselé okurky",
+     "reasons": [
+      "hint-category:vegetable"
+     ]
+    }
+   ],
+   "pack": "400 g",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=10&pageSize=100",
+   "promo": true
+  },
+  {
    "ingredientId": "rohlik",
    "store": "globus",
    "source": "globus",
@@ -12421,6 +13110,37 @@
    ],
    "pack": "360 g",
    "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=3&pageSize=100",
+   "promo": true
+  },
+  {
+   "ingredientId": "rohlik",
+   "store": "globus",
+   "source": "globus",
+   "title": "Delta Veka chlebíčková krájená 360 g",
+   "czkPerKg": 55.28,
+   "price": 19.9,
+   "originalPrice": 27.9,
+   "validFrom": "2026-12-09",
+   "validTo": "2026-12-26",
+   "confidence": 0.674,
+   "status": "review",
+   "club": false,
+   "suggestions": [
+    {
+     "ingredientId": "rohlik",
+     "score": 0.674,
+     "via": "veka",
+     "nameCs": "rohlík"
+    },
+    {
+     "ingredientId": "chleb",
+     "score": 0.539,
+     "via": "chléb",
+     "nameCs": "chléb"
+    }
+   ],
+   "pack": "360 g",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=5&pageSize=100",
    "promo": true
   },
   {
@@ -12584,7 +13304,7 @@
     }
    ],
    "pack": "112 g",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=11&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=10&pageSize=100",
    "promo": false
   },
   {
@@ -12608,7 +13328,7 @@
     }
    ],
    "pack": "700 ml",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=10&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=6&pageSize=100",
    "promo": false
   },
   {
@@ -12742,6 +13462,39 @@
    ],
    "pack": "0.7 l",
    "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=3&pageSize=100",
+   "promo": false
+  },
+  {
+   "ingredientId": "whisky",
+   "store": "globus",
+   "source": "globus",
+   "title": "Jack Daniels Tennessee Whiskey 0,7 l",
+   "czkPerKg": 729.33,
+   "price": 479.9,
+   "validFrom": "2026-12-09",
+   "validTo": "2026-12-26",
+   "confidence": 0.674,
+   "status": "review",
+   "club": false,
+   "suggestions": [
+    {
+     "ingredientId": "whisky",
+     "score": 0.674,
+     "via": "whiskey",
+     "nameCs": "whisky"
+    },
+    {
+     "ingredientId": "jackfruit",
+     "score": 0.276,
+     "via": "jackfruit v nálevu",
+     "nameCs": "jackfruit v nálevu",
+     "reasons": [
+      "hint-category:fruit"
+     ]
+    }
+   ],
+   "pack": "0.7 l",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=5&pageSize=100",
    "promo": false
   },
   {
@@ -13053,7 +13806,7 @@
     }
    ],
    "pack": "1 ks",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=5&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=4&pageSize=100",
    "promo": false
   },
   {
@@ -13084,7 +13837,7 @@
     }
    ],
    "pack": "1 ks",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=10&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=9&pageSize=100",
    "promo": true
   },
   {
@@ -13171,6 +13924,78 @@
    "pack": "1 ks",
    "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=11&pageSize=100",
    "promo": false
+  },
+  {
+   "ingredientId": "cesnek",
+   "store": "albert",
+   "source": "kupi",
+   "title": "Sýrová pomazánka s česnekem a paprikášem",
+   "czkPerKg": 169.0,
+   "price": 16.9,
+   "validFrom": "2026-12-10",
+   "validTo": "2026-12-15",
+   "confidence": 0.674,
+   "status": "review",
+   "club": false,
+   "suggestions": [
+    {
+     "ingredientId": "cesnek",
+     "score": 0.674,
+     "via": "česnek",
+     "nameCs": "česnek"
+    },
+    {
+     "ingredientId": "eidam",
+     "score": 0.58,
+     "via": "sýr",
+     "nameCs": "eidam"
+    },
+    {
+     "ingredientId": "syrovatka",
+     "score": 0.58,
+     "via": "syrovátka",
+     "nameCs": "syrovátka"
+    }
+   ],
+   "pack": "100 g",
+   "url": "https://www.kupi.cz/hledej?f=paprika",
+   "promo": true
+  },
+  {
+   "ingredientId": "cesnek",
+   "store": "albert",
+   "source": "kupi",
+   "title": "Sýrová pomazánka s česnekem a paprikášem",
+   "czkPerKg": 209.0,
+   "price": 20.9,
+   "validFrom": "2026-12-10",
+   "validTo": "2027-01-03",
+   "confidence": 0.674,
+   "status": "review",
+   "club": false,
+   "suggestions": [
+    {
+     "ingredientId": "cesnek",
+     "score": 0.674,
+     "via": "česnek",
+     "nameCs": "česnek"
+    },
+    {
+     "ingredientId": "eidam",
+     "score": 0.58,
+     "via": "sýr",
+     "nameCs": "eidam"
+    },
+    {
+     "ingredientId": "syrovatka",
+     "score": 0.58,
+     "via": "syrovátka",
+     "nameCs": "syrovátka"
+    }
+   ],
+   "pack": "100 g",
+   "url": "https://www.kupi.cz/hledej?f=paprika",
+   "promo": true
   },
   {
    "ingredientId": "bezovy_kvet",
@@ -13322,6 +14147,91 @@
    "promo": true
   },
   {
+   "ingredientId": "spagety",
+   "store": "globus",
+   "source": "globus",
+   "title": "Zátka Vaječné těstoviny špagety 500 g",
+   "czkPerKg": 55.8,
+   "price": 27.9,
+   "validFrom": "2026-12-09",
+   "validTo": "2026-12-26",
+   "confidence": 0.674,
+   "status": "review",
+   "club": false,
+   "suggestions": [
+    {
+     "ingredientId": "spagety",
+     "score": 0.674,
+     "via": "špagety",
+     "nameCs": "špagety"
+    },
+    {
+     "ingredientId": "penne",
+     "score": 0.573,
+     "via": "těstoviny",
+     "nameCs": "penne",
+     "reasons": [
+      "ambiguous:spagety"
+     ]
+    },
+    {
+     "ingredientId": "vajecny_liker",
+     "score": 0.27,
+     "via": "vaječňák",
+     "nameCs": "vaječný likér",
+     "reasons": [
+      "hint-category:alcohol"
+     ]
+    }
+   ],
+   "pack": "500 g",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=5&pageSize=100",
+   "promo": false
+  },
+  {
+   "ingredientId": "spagety",
+   "store": "globus",
+   "source": "globus",
+   "title": "Zátka Vaječné těstoviny špagety 500 g",
+   "czkPerKg": 49.8,
+   "price": 24.9,
+   "originalPrice": 27.9,
+   "validFrom": "2026-12-09",
+   "validTo": "2026-12-26",
+   "confidence": 0.674,
+   "status": "review",
+   "club": true,
+   "suggestions": [
+    {
+     "ingredientId": "spagety",
+     "score": 0.674,
+     "via": "špagety",
+     "nameCs": "špagety"
+    },
+    {
+     "ingredientId": "penne",
+     "score": 0.573,
+     "via": "těstoviny",
+     "nameCs": "penne",
+     "reasons": [
+      "ambiguous:spagety"
+     ]
+    },
+    {
+     "ingredientId": "vajecny_liker",
+     "score": 0.27,
+     "via": "vaječňák",
+     "nameCs": "vaječný likér",
+     "reasons": [
+      "hint-category:alcohol"
+     ]
+    }
+   ],
+   "pack": "500 g",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=5&pageSize=100",
+   "promo": true
+  },
+  {
    "ingredientId": "asiago",
    "store": "albert",
    "source": "albert-text",
@@ -13429,6 +14339,37 @@
    ],
    "pack": "1 kg",
    "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=1&pageSize=100",
+   "promo": true
+  },
+  {
+   "ingredientId": "hermelin",
+   "store": "globus",
+   "source": "globus",
+   "title": "Camembertová pomazánka",
+   "czkPerKg": 179.0,
+   "price": 179.0,
+   "originalPrice": 229.0,
+   "validFrom": "2026-11-24",
+   "validTo": "2027-01-04",
+   "confidence": 0.671,
+   "status": "review",
+   "club": false,
+   "suggestions": [
+    {
+     "ingredientId": "hermelin",
+     "score": 0.671,
+     "via": "camembert",
+     "nameCs": "hermelín"
+    },
+    {
+     "ingredientId": "pomazankove_maslo",
+     "score": 0.624,
+     "via": "pomazánkové",
+     "nameCs": "pomazánkové máslo"
+    }
+   ],
+   "pack": "1 kg",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=10&pageSize=100",
    "promo": true
   },
   {
@@ -13613,36 +14554,35 @@
    "promo": true
   },
   {
-   "ingredientId": "pastika_jatrova",
+   "ingredientId": "tvaruzky",
    "store": "globus",
    "source": "globus",
-   "title": "Játrová zavářka Globus",
-   "czkPerKg": 99.0,
-   "price": 99.0,
-   "validFrom": "2025-10-25",
+   "title": "Jemná tvarůžková pomazánka",
+   "czkPerKg": 169.0,
+   "price": 169.0,
+   "originalPrice": 229.0,
+   "validFrom": "2026-11-24",
+   "validTo": "2027-01-04",
    "confidence": 0.671,
    "status": "review",
    "club": false,
    "suggestions": [
     {
-     "ingredientId": "pastika_jatrova",
+     "ingredientId": "tvaruzky",
      "score": 0.671,
-     "via": "játrovka",
-     "nameCs": "játrová paštika"
+     "via": "tvarůžky",
+     "nameCs": "olomoucké tvarůžky"
     },
     {
-     "ingredientId": "kureci_jatra",
-     "score": 0.571,
-     "via": "játra",
-     "nameCs": "kuřecí játra",
-     "reasons": [
-      "ambiguous:pastika_jatrova"
-     ]
+     "ingredientId": "pomazankove_maslo",
+     "score": 0.624,
+     "via": "pomazánkové",
+     "nameCs": "pomazánkové máslo"
     }
    ],
    "pack": "1 kg",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=4&pageSize=100",
-   "promo": false
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=10&pageSize=100",
+   "promo": true
   },
   {
    "ingredientId": "drozdi_cerstve",
@@ -13984,7 +14924,7 @@
     }
    ],
    "pack": "220 g",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=11&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=10&pageSize=100",
    "promo": true
   },
   {
@@ -14026,7 +14966,7 @@
     }
    ],
    "pack": "0.75 l",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=7&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=5&pageSize=100",
    "promo": false
   },
   {
@@ -14087,7 +15027,7 @@
     }
    ],
    "pack": "1 ks",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=9&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=10&pageSize=100",
    "promo": false
   },
   {
@@ -14118,7 +15058,7 @@
     }
    ],
    "pack": "1 ks",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=9&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=10&pageSize=100",
    "promo": true
   },
   {
@@ -14378,7 +15318,7 @@
     }
    ],
    "pack": "0.7 l",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=7&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=6&pageSize=100",
    "promo": true
   },
   {
@@ -14482,7 +15422,7 @@
     }
    ],
    "pack": "1 kg",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=5&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=4&pageSize=100",
    "promo": true
   },
   {
@@ -14598,6 +15538,31 @@
    ],
    "pack": "4 kg",
    "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=1&pageSize=100",
+   "promo": true
+  },
+  {
+   "ingredientId": "prosciutto",
+   "store": "globus",
+   "source": "globus",
+   "title": "Paleta Serrano Costa Brava  4 kg - dárkové balení",
+   "czkPerKg": 312.25,
+   "price": 1249.0,
+   "originalPrice": 1399.0,
+   "validFrom": "2026-11-24",
+   "validTo": "2027-01-04",
+   "confidence": 0.647,
+   "status": "review",
+   "club": false,
+   "suggestions": [
+    {
+     "ingredientId": "prosciutto",
+     "score": 0.647,
+     "via": "serrano",
+     "nameCs": "prosciutto"
+    }
+   ],
+   "pack": "4 kg",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=10&pageSize=100",
    "promo": true
   },
   {
@@ -14944,7 +15909,7 @@
     }
    ],
    "pack": "0.7 l",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=7&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=6&pageSize=100",
    "promo": true
   },
   {
@@ -15035,7 +16000,7 @@
     }
    ],
    "pack": "1 ks",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=9&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=8&pageSize=100",
    "promo": true
   },
   {
@@ -15164,7 +16129,7 @@
     }
    ],
    "pack": "105 g",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=11&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=10&pageSize=100",
    "promo": true
   },
   {
@@ -15201,7 +16166,7 @@
     }
    ],
    "pack": "10 ml",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=11&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=10&pageSize=100",
    "promo": true
   },
   {
@@ -15320,7 +16285,7 @@
     }
    ],
    "pack": "0.7 l",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=7&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=6&pageSize=100",
    "promo": true
   },
   {
@@ -15433,6 +16398,30 @@
    ],
    "pack": "600 g",
    "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=3&pageSize=100",
+   "promo": false
+  },
+  {
+   "ingredientId": "cukr",
+   "store": "globus",
+   "source": "globus",
+   "title": "Babiččino cukroví 600g",
+   "czkPerKg": 616.5,
+   "price": 369.9,
+   "validFrom": "2026-12-08",
+   "validTo": "2026-12-26",
+   "confidence": 0.624,
+   "status": "review",
+   "club": false,
+   "suggestions": [
+    {
+     "ingredientId": "cukr",
+     "score": 0.624,
+     "via": "cukr",
+     "nameCs": "cukr krystal"
+    }
+   ],
+   "pack": "600 g",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=5&pageSize=100",
    "promo": false
   },
   {
@@ -15626,30 +16615,6 @@
    "promo": true
   },
   {
-   "ingredientId": "mandle",
-   "store": "globus",
-   "source": "globus",
-   "title": "Globus Sváteční mandlovka 180 g",
-   "czkPerKg": 166.11,
-   "price": 29.9,
-   "validFrom": "2026-12-09",
-   "validTo": "2026-12-15",
-   "confidence": 0.624,
-   "status": "review",
-   "club": false,
-   "suggestions": [
-    {
-     "ingredientId": "mandle",
-     "score": 0.624,
-     "via": "mandle",
-     "nameCs": "mandle"
-    }
-   ],
-   "pack": "180 g",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=4&pageSize=100",
-   "promo": false
-  },
-  {
    "ingredientId": "brambory",
    "store": "billa",
    "source": "billa-text",
@@ -15833,34 +16798,6 @@
    "promo": true
   },
   {
-   "ingredientId": "pivo_lezak",
-   "store": "globus",
-   "source": "globus",
-   "title": "Pilsner Urquell Metr piv 6 x  0,5l plech",
-   "czkPerKg": 75.87,
-   "price": 229.9,
-   "originalPrice": 299.9,
-   "validFrom": "2026-11-10",
-   "validTo": "2027-01-04",
-   "confidence": 0.624,
-   "status": "review",
-   "club": false,
-   "suggestions": [
-    {
-     "ingredientId": "pivo_lezak",
-     "score": 0.624,
-     "via": "pivo",
-     "nameCs": "pivo ležák",
-     "reasons": [
-      "sibling:chosen"
-     ]
-    }
-   ],
-   "pack": "3 l",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=4&pageSize=100",
-   "promo": true
-  },
-  {
    "ingredientId": "mangold",
    "store": "albert",
    "source": "albert-text",
@@ -15954,7 +16891,7 @@
     }
    ],
    "pack": "1 kg",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=5&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=4&pageSize=100",
    "promo": true
   },
   {
@@ -15980,6 +16917,31 @@
    ],
    "pack": "1 kg",
    "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=1&pageSize=100",
+   "promo": true
+  },
+  {
+   "ingredientId": "pomazankove_maslo",
+   "store": "globus",
+   "source": "globus",
+   "title": "Turistická pomazánka",
+   "czkPerKg": 169.0,
+   "price": 169.0,
+   "originalPrice": 199.0,
+   "validFrom": "2026-11-24",
+   "validTo": "2027-01-04",
+   "confidence": 0.624,
+   "status": "review",
+   "club": false,
+   "suggestions": [
+    {
+     "ingredientId": "pomazankove_maslo",
+     "score": 0.624,
+     "via": "pomazánkové",
+     "nameCs": "pomazánkové máslo"
+    }
+   ],
+   "pack": "1 kg",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=10&pageSize=100",
    "promo": true
   },
   {
@@ -16394,7 +17356,7 @@
     }
    ],
    "pack": "1 ks",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=7&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=8&pageSize=100",
    "promo": true
   },
   {
@@ -16563,7 +17525,7 @@
     }
    ],
    "pack": "2400 g",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=5&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=4&pageSize=100",
    "promo": false
   },
   {
@@ -16633,7 +17595,7 @@
     }
    ],
    "pack": "1 balení",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=11&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=10&pageSize=100",
    "promo": true
   },
   {
@@ -16831,7 +17793,7 @@
     }
    ],
    "pack": "1 balení",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=11&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=10&pageSize=100",
    "promo": false
   },
   {
@@ -16917,7 +17879,7 @@
     }
    ],
    "pack": "400 ml",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=11&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=10&pageSize=100",
    "promo": false
   },
   {
@@ -16975,7 +17937,7 @@
     }
    ],
    "pack": "1 ks",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=5&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=6&pageSize=100",
    "promo": true
   },
   {
@@ -17033,7 +17995,7 @@
     }
    ],
    "pack": "1 ks",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=5&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=4&pageSize=100",
    "promo": true
   },
   {
@@ -17126,7 +18088,7 @@
     }
    ],
    "pack": "1 ks",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=10&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=9&pageSize=100",
    "promo": true
   },
   {
@@ -17561,7 +18523,7 @@
     }
    ],
    "pack": "1 ks",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=5&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=6&pageSize=100",
    "promo": true
   },
   {
@@ -17636,6 +18598,42 @@
    ],
    "pack": "1000 g",
    "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=1&pageSize=100",
+   "promo": true
+  },
+  {
+   "store": "globus",
+   "source": "globus",
+   "title": "Pikantní sýrová pomazánka",
+   "czkPerKg": 159.0,
+   "price": 159.0,
+   "originalPrice": 189.0,
+   "validFrom": "2026-11-24",
+   "validTo": "2027-01-04",
+   "confidence": 0.571,
+   "status": "unmatched",
+   "club": false,
+   "suggestions": [
+    {
+     "ingredientId": "eidam",
+     "score": 0.571,
+     "via": "sýr",
+     "nameCs": "eidam"
+    },
+    {
+     "ingredientId": "pomazankove_maslo",
+     "score": 0.571,
+     "via": "pomazánkové",
+     "nameCs": "pomazánkové máslo"
+    },
+    {
+     "ingredientId": "syrovatka",
+     "score": 0.571,
+     "via": "syrovátka",
+     "nameCs": "syrovátka"
+    }
+   ],
+   "pack": "1000 g",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=10&pageSize=100",
    "promo": true
   },
   {
@@ -17841,6 +18839,30 @@
    ],
    "pack": "0.5 l",
    "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=2&pageSize=100",
+   "promo": true
+  },
+  {
+   "store": "globus",
+   "source": "globus",
+   "title": "Semtex Explosive Energy Original 0,5 l",
+   "czkPerKg": 28.65,
+   "price": 14.9,
+   "originalPrice": 16.9,
+   "validFrom": "2026-12-08",
+   "validTo": "2026-12-26",
+   "confidence": 0.571,
+   "status": "unmatched",
+   "club": false,
+   "suggestions": [
+    {
+     "ingredientId": "energeticky_napoj",
+     "score": 0.571,
+     "via": "energeťák",
+     "nameCs": "energetický nápoj"
+    }
+   ],
+   "pack": "0.5 l",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=4&pageSize=100",
    "promo": true
   },
   {
@@ -18196,7 +19218,7 @@
     }
    ],
    "pack": "0.75 l",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=5&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=4&pageSize=100",
    "promo": false
   },
   {
@@ -18220,7 +19242,7 @@
     }
    ],
    "pack": "0.75 l",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=5&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=4&pageSize=100",
    "promo": true
   },
   {
@@ -18242,7 +19264,7 @@
     }
    ],
    "pack": "1 ks",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=10&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=9&pageSize=100",
    "promo": false
   },
   {
@@ -18340,7 +19362,7 @@
     }
    ],
    "pack": "0.75 l",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=7&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=5&pageSize=100",
    "promo": false
   },
   {
@@ -18364,7 +19386,7 @@
     }
    ],
    "pack": "1 ks",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=10&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=9&pageSize=100",
    "promo": true
   },
   {
@@ -18387,7 +19409,7 @@
     }
    ],
    "pack": "1 ks",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=10&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=9&pageSize=100",
    "promo": true
   },
   {
@@ -18416,7 +19438,7 @@
     }
    ],
    "pack": "1 ks",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=9&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=11&pageSize=100",
    "promo": false
   },
   {
@@ -18446,7 +19468,7 @@
     }
    ],
    "pack": "1 ks",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=9&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=11&pageSize=100",
    "promo": true
   },
   {
@@ -18469,7 +19491,7 @@
     }
    ],
    "pack": "1 balení",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=11&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=9&pageSize=100",
    "promo": true
   },
   {
@@ -18493,6 +19515,29 @@
    ],
    "pack": "1 ks",
    "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=2&pageSize=100",
+   "promo": false
+  },
+  {
+   "store": "globus",
+   "source": "globus",
+   "title": "HRNEK MOZART 250ML CIBULOVÝ VZOR",
+   "czkPerKg": 1076.67,
+   "price": 96.9,
+   "validFrom": "2026-11-24",
+   "validTo": "2027-01-04",
+   "confidence": 0.539,
+   "status": "unmatched",
+   "club": false,
+   "suggestions": [
+    {
+     "ingredientId": "cibule",
+     "score": 0.539,
+     "via": "cibule",
+     "nameCs": "cibule"
+    }
+   ],
+   "pack": "1 ks",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=4&pageSize=100",
    "promo": false
   },
   {
@@ -18541,6 +19586,30 @@
    ],
    "pack": "690 g",
    "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=3&pageSize=100",
+   "promo": true
+  },
+  {
+   "store": "globus",
+   "source": "globus",
+   "title": "Jizerské pekárny Vánoční cukroví 690 g",
+   "czkPerKg": 347.68,
+   "price": 239.9,
+   "originalPrice": 279.9,
+   "validFrom": "2026-12-08",
+   "validTo": "2026-12-26",
+   "confidence": 0.539,
+   "status": "unmatched",
+   "club": false,
+   "suggestions": [
+    {
+     "ingredientId": "cukr",
+     "score": 0.539,
+     "via": "cukr",
+     "nameCs": "cukr krystal"
+    }
+   ],
+   "pack": "690 g",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=5&pageSize=100",
    "promo": true
   },
   {
@@ -18602,6 +19671,29 @@
   {
    "store": "globus",
    "source": "globus",
+   "title": "Nescafé Dolce Gusto Latte Macchiato kávové kapsle 16ks",
+   "czkPerKg": 654.15,
+   "price": 119.9,
+   "validFrom": "2026-12-08",
+   "validTo": "2026-12-26",
+   "confidence": 0.539,
+   "status": "unmatched",
+   "club": false,
+   "suggestions": [
+    {
+     "ingredientId": "kava_mleta",
+     "score": 0.539,
+     "via": "kávou",
+     "nameCs": "mletá káva"
+    }
+   ],
+   "pack": "16 ks",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=5&pageSize=100",
+   "promo": false
+  },
+  {
+   "store": "globus",
+   "source": "globus",
    "title": "OHO PROSTĚRADLO FROTÉ 100X200CM",
    "price": 199.9,
    "validFrom": "2026-11-24",
@@ -18642,7 +19734,7 @@
     }
    ],
    "pack": "1 ks",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=10&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=9&pageSize=100",
    "promo": true
   },
   {
@@ -18793,7 +19885,7 @@
     }
    ],
    "pack": "1 ks",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=11&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=10&pageSize=100",
    "promo": true
   },
   {
@@ -18857,7 +19949,7 @@
     }
    ],
    "pack": "1 ks",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=10&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=9&pageSize=100",
    "promo": true
   },
   {
@@ -19026,7 +20118,7 @@
     }
    ],
    "pack": "1 ks",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=9&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=11&pageSize=100",
    "promo": true
   },
   {
@@ -19233,7 +20325,7 @@
     }
    ],
    "pack": "1 ks",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=10&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=9&pageSize=100",
    "promo": true
   },
   {
@@ -19257,7 +20349,7 @@
     }
    ],
    "pack": "1 ks",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=9&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=11&pageSize=100",
    "promo": true
   },
   {
@@ -19281,7 +20373,7 @@
     }
    ],
    "pack": "1 ks",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=6&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=7&pageSize=100",
    "promo": true
   },
   {
@@ -19334,35 +20426,6 @@
   {
    "store": "globus",
    "source": "globus",
-   "title": "Gliss regenerační maska Ultimate Repair 400 ml",
-   "czkPerKg": 374.75,
-   "price": 149.9,
-   "validFrom": "2026-12-09",
-   "validTo": "2026-12-26",
-   "confidence": 0.518,
-   "status": "unmatched",
-   "club": false,
-   "suggestions": [
-    {
-     "ingredientId": "cervena_repa",
-     "score": 0.518,
-     "via": "řepa",
-     "nameCs": "červená řepa"
-    },
-    {
-     "ingredientId": "mascarpone",
-     "score": 0.518,
-     "via": "maskarpone",
-     "nameCs": "mascarpone"
-    }
-   ],
-   "pack": "400 ml",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=4&pageSize=100",
-   "promo": false
-  },
-  {
-   "store": "globus",
-   "source": "globus",
    "title": "Habánské Sklepy Sauvignon + Modrý Portugal 2 x 0,75 l",
    "czkPerKg": 146.6,
    "price": 219.9,
@@ -19390,7 +20453,7 @@
     }
    ],
    "pack": "1.5 l",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=7&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=5&pageSize=100",
    "promo": true
   },
   {
@@ -19436,7 +20499,7 @@
     }
    ],
    "pack": "1 ks",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=11&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=10&pageSize=100",
    "promo": true
   },
   {
@@ -19459,7 +20522,7 @@
     }
    ],
    "pack": "1 ks",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=11&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=10&pageSize=100",
    "promo": true
   },
   {
@@ -19507,7 +20570,7 @@
     }
    ],
    "pack": "1 ks",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=10&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=9&pageSize=100",
    "promo": true
   },
   {
@@ -19530,7 +20593,7 @@
     }
    ],
    "pack": "1 ks",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=9&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=11&pageSize=100",
    "promo": true
   },
   {
@@ -19553,7 +20616,7 @@
     }
    ],
    "pack": "1 ks",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=9&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=11&pageSize=100",
    "promo": true
   },
   {
@@ -19640,7 +20703,7 @@
     }
    ],
    "pack": "1 ks",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=10&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=6&pageSize=100",
    "promo": true
   },
   {
@@ -19703,7 +20766,7 @@
     }
    ],
    "pack": "1 ks",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=9&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=11&pageSize=100",
    "promo": true
   },
   {
@@ -19726,7 +20789,7 @@
     }
    ],
    "pack": "1 ks",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=10&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=6&pageSize=100",
    "promo": true
   },
   {
@@ -19762,7 +20825,7 @@
     }
    ],
    "pack": "100 ml",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=11&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=10&pageSize=100",
    "promo": true
   },
   {
@@ -19857,7 +20920,7 @@
     }
    ],
    "pack": "1 ks",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=10&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=6&pageSize=100",
    "promo": true
   },
   {
@@ -20080,7 +21143,7 @@
     }
    ],
    "pack": "1 ks",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=5&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=6&pageSize=100",
    "promo": true
   },
   {
@@ -20104,7 +21167,7 @@
     }
    ],
    "pack": "1 ks",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=11&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=10&pageSize=100",
    "promo": true
   },
   {
@@ -20170,7 +21233,7 @@
     }
    ],
    "pack": "100 ml",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=11&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=10&pageSize=100",
    "promo": true
   },
   {
@@ -20220,7 +21283,7 @@
     }
    ],
    "pack": "1 balení",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=11&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=10&pageSize=100",
    "promo": false
   },
   {
@@ -20268,7 +21331,7 @@
     }
    ],
    "pack": "1 ks",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=10&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=9&pageSize=100",
    "promo": true
   },
   {
@@ -20320,7 +21383,7 @@
     }
    ],
    "pack": "1 ks",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=5&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=6&pageSize=100",
    "promo": true
   },
   {
@@ -20444,7 +21507,7 @@
     }
    ],
    "pack": "1 balení",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=11&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=10&pageSize=100",
    "promo": true
   },
   {
@@ -20499,7 +21562,7 @@
     }
    ],
    "pack": "1 ks",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=9&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=10&pageSize=100",
    "promo": false
   },
   {
@@ -20528,7 +21591,7 @@
     }
    ],
    "pack": "1 ks",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=9&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=10&pageSize=100",
    "promo": true
   },
   {
@@ -20551,7 +21614,7 @@
     }
    ],
    "pack": "50 ml",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=11&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=10&pageSize=100",
    "promo": false
   },
   {
@@ -20628,7 +21691,7 @@
     }
    ],
    "pack": "1 ks",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=10&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=6&pageSize=100",
    "promo": true
   },
   {
@@ -20667,7 +21730,7 @@
     }
    ],
    "pack": "1 ks",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=5&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=4&pageSize=100",
    "promo": true
   },
   {
@@ -20757,70 +21820,6 @@
    "pack": "1 balení",
    "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=10&pageSize=100",
    "promo": true
-  },
-  {
-   "store": "globus",
-   "source": "globus",
-   "title": "Gliss Kur Ultimate Repair regenerační express balzám 200 ml",
-   "czkPerKg": 699.5,
-   "price": 139.9,
-   "validFrom": "2026-12-09",
-   "validTo": "2026-12-26",
-   "confidence": 0.489,
-   "status": "unmatched",
-   "club": false,
-   "suggestions": [
-    {
-     "ingredientId": "cervena_repa",
-     "score": 0.489,
-     "via": "řepa",
-     "nameCs": "červená řepa"
-    },
-    {
-     "ingredientId": "kure_cele",
-     "score": 0.489,
-     "via": "kuře",
-     "nameCs": "celé kuře"
-    },
-    {
-     "ingredientId": "kureci_prsa",
-     "score": 0.489,
-     "via": "kuřecí",
-     "nameCs": "kuřecí prsa"
-    }
-   ],
-   "pack": "200 ml",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=4&pageSize=100",
-   "promo": false
-  },
-  {
-   "store": "globus",
-   "source": "globus",
-   "title": "Gliss bonding sprej Ultimate Repair Micro-Repair 150 ml",
-   "czkPerKg": 1132.67,
-   "price": 169.9,
-   "validFrom": "2026-12-09",
-   "validTo": "2026-12-26",
-   "confidence": 0.489,
-   "status": "unmatched",
-   "club": false,
-   "suggestions": [
-    {
-     "ingredientId": "cervena_repa",
-     "score": 0.489,
-     "via": "řepa",
-     "nameCs": "červená řepa"
-    },
-    {
-     "ingredientId": "mikrobylinky",
-     "score": 0.489,
-     "via": "microgreens",
-     "nameCs": "mikrobylinky"
-    }
-   ],
-   "pack": "150 ml",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=4&pageSize=100",
-   "promo": false
   },
   {
    "store": "globus",
@@ -20973,30 +21972,6 @@
   {
    "store": "globus",
    "source": "globus",
-   "title": "Baloušek - Nástěnný kalendář 2027 - Voňavý kalendář Kouzlo domova - A3",
-   "czkPerKg": 1399.5,
-   "price": 279.9,
-   "originalPrice": 349.9,
-   "validFrom": "2026-11-23",
-   "validTo": "2027-01-04",
-   "confidence": 0.479,
-   "status": "unmatched",
-   "club": false,
-   "suggestions": [
-    {
-     "ingredientId": "kaderavek",
-     "score": 0.479,
-     "via": "kale",
-     "nameCs": "kadeřávek"
-    }
-   ],
-   "pack": "1 ks",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=4&pageSize=100",
-   "promo": true
-  },
-  {
-   "store": "globus",
-   "source": "globus",
    "title": "Dove Replenishing dárková kazeta s maskou na oči a scrunchie gumičkou",
    "price": 194.9,
    "originalPrice": 389.9,
@@ -21014,7 +21989,7 @@
     }
    ],
    "pack": "1 balení",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=11&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=10&pageSize=100",
    "promo": true
   },
   {
@@ -21164,7 +22139,7 @@
     }
    ],
    "pack": "1 ks",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=10&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=11&pageSize=100",
    "promo": true
   },
   {
@@ -21218,7 +22193,7 @@
     }
    ],
    "pack": "1 ks",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=11&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=10&pageSize=100",
    "promo": false
   },
   {
@@ -21290,7 +22265,7 @@
     }
    ],
    "pack": "1 balení",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=11&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=10&pageSize=100",
    "promo": true
   },
   {
@@ -21399,48 +22374,46 @@
   {
    "store": "globus",
    "source": "globus",
-   "title": "Kořen s olivami 240g",
-   "czkPerKg": 103.75,
-   "price": 24.9,
-   "originalPrice": 29.9,
-   "validFrom": "2026-12-09",
-   "validTo": "2026-12-15",
+   "title": "Mattoni mango alphonso 1,5l PET",
+   "czkPerKg": 9.93,
+   "price": 14.9,
+   "validFrom": "2026-12-08",
+   "validTo": "2026-12-26",
    "confidence": 0.419,
    "status": "unmatched",
    "club": false,
    "suggestions": [
     {
-     "ingredientId": "pet_koreni",
+     "ingredientId": "mango",
      "score": 0.419,
-     "via": "pět koření",
-     "nameCs": "čínské pět koření",
+     "via": "mango",
+     "nameCs": "mango",
      "reasons": [
-      "hint-category:spice"
+      "hint-category:fruit"
      ]
     },
     {
-     "ingredientId": "olivy_cerne",
-     "score": 0.39,
-     "via": "olivy",
-     "nameCs": "černé olivy",
+     "ingredientId": "hrasek_cukrovy",
+     "score": 0.336,
+     "via": "mangetout",
+     "nameCs": "cukrový hrášek",
      "reasons": [
       "hint-category:vegetable"
      ]
     },
     {
-     "ingredientId": "olej_olivovy",
-     "score": 0.078,
-     "via": "olivový",
-     "nameCs": "olivový olej",
+     "ingredientId": "mangold",
+     "score": 0.336,
+     "via": "mangold",
+     "nameCs": "mangold",
      "reasons": [
-      "negative:oliv v",
-      "hint-category:oil"
+      "hint-category:vegetable"
      ]
     }
    ],
-   "pack": "240 g",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=4&pageSize=100",
-   "promo": true
+   "pack": "1.5 l",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=3&pageSize=100",
+   "promo": false
   },
   {
    "store": "globus",
@@ -21483,7 +22456,7 @@
     }
    ],
    "pack": "1.5 l",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=3&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=5&pageSize=100",
    "promo": false
   },
   {
@@ -21530,6 +22503,52 @@
    ],
    "pack": "0.7 l",
    "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=3&pageSize=100",
+   "promo": false
+  },
+  {
+   "store": "globus",
+   "source": "globus",
+   "title": "Baileys Smetanový likér 0,7 l",
+   "czkPerKg": 476.05,
+   "price": 349.9,
+   "validFrom": "2026-12-08",
+   "validTo": "2026-12-26",
+   "confidence": 0.418,
+   "status": "unmatched",
+   "club": false,
+   "suggestions": [
+    {
+     "ingredientId": "smetanovy_liker",
+     "score": 0.418,
+     "via": "smetanový likér",
+     "nameCs": "smetanový likér",
+     "reasons": [
+      "title-category:alcohol"
+     ]
+    },
+    {
+     "ingredientId": "smetana_33",
+     "score": 0.285,
+     "via": "smetana",
+     "nameCs": "smetana ke šlehání 33 %",
+     "reasons": [
+      "hint-category:dairy",
+      "sibling:chosen"
+     ]
+    },
+    {
+     "ingredientId": "smetana_12",
+     "score": 0.171,
+     "via": "smetana 12 %",
+     "nameCs": "smetana na vaření 12 %",
+     "reasons": [
+      "hint-category:dairy",
+      "sibling:other"
+     ]
+    }
+   ],
+   "pack": "0.7 l",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=5&pageSize=100",
    "promo": false
   },
   {
@@ -21633,6 +22652,42 @@
   {
    "store": "globus",
    "source": "globus",
+   "title": "Radegast Ryze hořká 12 0,5l plech",
+   "czkPerKg": 43.8,
+   "price": 21.9,
+   "validFrom": "2026-12-08",
+   "validTo": "2026-12-26",
+   "confidence": 0.399,
+   "status": "unmatched",
+   "club": false,
+   "suggestions": [
+    {
+     "ingredientId": "ryze_predvarena",
+     "score": 0.399,
+     "via": "rýže ve varných sáčcích",
+     "nameCs": "předvařená rýže",
+     "reasons": [
+      "hint-category:grain"
+     ]
+    },
+    {
+     "ingredientId": "ryze_dlouhozrnna",
+     "score": 0.105,
+     "via": "rýže",
+     "nameCs": "dlouhozrnná rýže",
+     "reasons": [
+      "negative:hork",
+      "hint-category:grain"
+     ]
+    }
+   ],
+   "pack": "0.5 l",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=5&pageSize=100",
+   "promo": false
+  },
+  {
+   "store": "globus",
+   "source": "globus",
    "title": "Radegast Ryze hořká 12 6x0,33l",
    "czkPerKg": 55.51,
    "price": 109.9,
@@ -21665,6 +22720,41 @@
    "pack": "1.98 l",
    "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=0&pageSize=100",
    "promo": false
+  },
+  {
+   "store": "lidl",
+   "source": "lidl",
+   "title": "- Skořicový šnek",
+   "czkPerKg": 111.3,
+   "price": 8.9,
+   "validFrom": "2026-12-09",
+   "validTo": "2026-12-13",
+   "confidence": 0.39,
+   "status": "unmatched",
+   "club": false,
+   "suggestions": [
+    {
+     "ingredientId": "sneci",
+     "score": 0.39,
+     "via": "šneků",
+     "nameCs": "šneci",
+     "reasons": [
+      "hint-category:seafood"
+     ]
+    },
+    {
+     "ingredientId": "skorice_mleta",
+     "score": 0.336,
+     "via": "skořice",
+     "nameCs": "mletá skořice",
+     "reasons": [
+      "hint-category:spice"
+     ]
+    }
+   ],
+   "pack": "100 g",
+   "url": "https://www.lidl.cz/q/api/category/h/pekarna/h10096086?assortment=CZ&locale=cs_CZ&version=v2.0.0&fetchsize=200",
+   "promo": true
   },
   {
    "store": "globus",
@@ -21746,6 +22836,33 @@
    "promo": true
   },
   {
+   "store": "lidl",
+   "source": "lidl",
+   "title": "- Holandský karbanátek s goudou",
+   "czkPerKg": 166.5,
+   "price": 99.9,
+   "originalPrice": 129.9,
+   "validFrom": "2026-12-10",
+   "validTo": "2026-12-13",
+   "confidence": 0.357,
+   "status": "unmatched",
+   "club": false,
+   "suggestions": [
+    {
+     "ingredientId": "gouda",
+     "score": 0.357,
+     "via": "gouda",
+     "nameCs": "gouda",
+     "reasons": [
+      "hint-category:dairy"
+     ]
+    }
+   ],
+   "pack": "1 kg",
+   "url": "https://www.lidl.cz/q/api/category/h/mrazene-potraviny-mrazene-potraviny/h10071049?assortment=CZ&locale=cs_CZ&version=v2.0.0&fetchsize=200",
+   "promo": true
+  },
+  {
    "store": "globus",
    "source": "globus",
    "title": "Barcelo Gran Anejo 37,5% 0,7l",
@@ -21786,7 +22903,7 @@
     }
    ],
    "pack": "0.7 l",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=6&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=7&pageSize=100",
    "promo": false
   },
   {
@@ -21858,87 +22975,6 @@
    ],
    "pack": "150 g",
    "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=3&pageSize=100",
-   "promo": true
-  },
-  {
-   "store": "globus",
-   "source": "globus",
-   "title": "Louhovaný preclík se sýrem Globus 120g",
-   "czkPerKg": 124.17,
-   "price": 14.9,
-   "originalPrice": 19.9,
-   "validFrom": "2026-12-09",
-   "validTo": "2026-12-15",
-   "confidence": 0.357,
-   "status": "unmatched",
-   "club": false,
-   "suggestions": [
-    {
-     "ingredientId": "eidam",
-     "score": 0.357,
-     "via": "sýrem",
-     "nameCs": "eidam",
-     "reasons": [
-      "hint-category:dairy"
-     ]
-    }
-   ],
-   "pack": "120 g",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=4&pageSize=100",
-   "promo": true
-  },
-  {
-   "store": "globus",
-   "source": "globus",
-   "title": "Müllermilch Mléčný nápoj Jahoda 400 g",
-   "czkPerKg": 47.25,
-   "price": 18.9,
-   "originalPrice": 31.9,
-   "validFrom": "2026-12-08",
-   "validTo": "2026-12-26",
-   "confidence": 0.357,
-   "status": "unmatched",
-   "club": false,
-   "suggestions": [
-    {
-     "ingredientId": "jahody",
-     "score": 0.357,
-     "via": "jahody",
-     "nameCs": "jahody",
-     "reasons": [
-      "hint-category:fruit"
-     ]
-    }
-   ],
-   "pack": "400 g",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=4&pageSize=100",
-   "promo": true
-  },
-  {
-   "store": "globus",
-   "source": "globus",
-   "title": "Müllermilch Mléčný nápoj Jahoda 400 g",
-   "czkPerKg": 42.25,
-   "price": 16.9,
-   "originalPrice": 31.9,
-   "validFrom": "2026-12-09",
-   "validTo": "2026-12-26",
-   "confidence": 0.357,
-   "status": "unmatched",
-   "club": true,
-   "suggestions": [
-    {
-     "ingredientId": "jahody",
-     "score": 0.357,
-     "via": "jahody",
-     "nameCs": "jahody",
-     "reasons": [
-      "hint-category:fruit"
-     ]
-    }
-   ],
-   "pack": "400 g",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=4&pageSize=100",
    "promo": true
   },
   {
@@ -22116,7 +23152,7 @@
     }
    ],
    "pack": "700 ml",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=7&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=6&pageSize=100",
    "promo": false
   },
   {
@@ -22184,6 +23220,32 @@
   {
    "store": "globus",
    "source": "globus",
+   "title": "Peprmintový likér 20% 0,5l",
+   "czkPerKg": 239.8,
+   "price": 119.9,
+   "validFrom": "2026-12-08",
+   "validTo": "2026-12-26",
+   "confidence": 0.336,
+   "status": "unmatched",
+   "club": false,
+   "suggestions": [
+    {
+     "ingredientId": "pepr_cerny",
+     "score": 0.336,
+     "via": "pepř",
+     "nameCs": "černý pepř",
+     "reasons": [
+      "hint-category:spice"
+     ]
+    }
+   ],
+   "pack": "0.5 l",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=4&pageSize=100",
+   "promo": false
+  },
+  {
+   "store": "globus",
+   "source": "globus",
    "title": "Republica Exclusive 35% 0,5l",
    "czkPerKg": 399.8,
    "price": 199.9,
@@ -22230,7 +23292,7 @@
     }
    ],
    "pack": "0.7 l",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=7&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=6&pageSize=100",
    "promo": false
   },
   {
@@ -22257,7 +23319,7 @@
     }
    ],
    "pack": "0.75 l",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=7&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=5&pageSize=100",
    "promo": true
   },
   {
@@ -22346,7 +23408,7 @@
     }
    ],
    "pack": "0.7 l",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=6&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=7&pageSize=100",
    "promo": true
   },
   {
@@ -22357,7 +23419,7 @@
    "price": 5.93,
    "originalPrice": 8.9,
    "validFrom": "2026-12-14",
-   "validTo": "2026-12-20",
+   "validTo": "2026-12-16",
    "confidence": 0.312,
    "status": "unmatched",
    "club": false,
@@ -22488,7 +23550,7 @@
    "store": "lidl",
    "source": "lidl",
    "title": "CREATABLE Jídelní servis »Candy Drops Mix«, 12dílná nebo 16dílná sada",
-   "price": 2029.0,
+   "price": 1829.0,
    "originalPrice": 2699.0,
    "confidence": 0.3,
    "status": "unmatched",
@@ -22565,7 +23627,7 @@
     }
    ],
    "pack": "1.5 l",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=10&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=6&pageSize=100",
    "promo": false
   },
   {
@@ -22663,7 +23725,7 @@
     }
    ],
    "pack": "0.6 l",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=6&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=7&pageSize=100",
    "promo": true
   },
   {
@@ -22726,7 +23788,7 @@
     }
    ],
    "pack": "0.7 l",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=6&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=5&pageSize=100",
    "promo": true
   },
   {
@@ -22789,7 +23851,7 @@
     }
    ],
    "pack": "0.5 l",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=6&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=5&pageSize=100",
    "promo": true
   },
   {
@@ -22816,7 +23878,7 @@
     }
    ],
    "pack": "650 g",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=5&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=4&pageSize=100",
    "promo": true
   },
   {
@@ -22843,7 +23905,7 @@
     }
    ],
    "pack": "650 g",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=5&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=4&pageSize=100",
    "promo": true
   },
   {
@@ -22897,7 +23959,7 @@
     }
    ],
    "pack": "0.75 l",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=6&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=5&pageSize=100",
    "promo": true
   },
   {
@@ -23138,6 +24200,44 @@
   {
    "store": "globus",
    "source": "globus",
+   "title": "Moët & Chandon Brut Imperial 750 ml",
+   "czkPerKg": 1465.33,
+   "price": 1099.0,
+   "originalPrice": 1399.0,
+   "validFrom": "2026-12-08",
+   "validTo": "2026-12-26",
+   "confidence": 0.27,
+   "status": "unmatched",
+   "club": false,
+   "suggestions": [
+    {
+     "ingredientId": "cizrna_sterilovana",
+     "score": 0.27,
+     "via": "chana",
+     "nameCs": "sterilovaná cizrna",
+     "reasons": [
+      "hint-category:legume",
+      "sibling:chosen"
+     ]
+    },
+    {
+     "ingredientId": "cizrna_susena",
+     "score": 0.162,
+     "via": "chana",
+     "nameCs": "sušená cizrna",
+     "reasons": [
+      "hint-category:legume",
+      "sibling:other"
+     ]
+    }
+   ],
+   "pack": "0.75 l",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=4&pageSize=100",
+   "promo": true
+  },
+  {
+   "store": "globus",
+   "source": "globus",
    "title": "Moët & Chandon Impérial Brut 1,5l",
    "czkPerKg": 1666.0,
    "price": 2499.0,
@@ -23197,7 +24297,7 @@
     }
    ],
    "pack": "0.75 l",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=7&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=5&pageSize=100",
    "promo": true
   },
   {
@@ -23241,7 +24341,7 @@
     }
    ],
    "pack": "1.5 l",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=7&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=5&pageSize=100",
    "promo": false
   },
   {
@@ -23268,7 +24368,7 @@
     }
    ],
    "pack": "0.7 l",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=7&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=6&pageSize=100",
    "promo": true
   },
   {
@@ -23304,7 +24404,7 @@
     }
    ],
    "pack": "0.7 l",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=6&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=7&pageSize=100",
    "promo": true
   },
   {
@@ -23348,7 +24448,7 @@
     }
    ],
    "pack": "3 l",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=6&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=5&pageSize=100",
    "promo": false
   },
   {
@@ -23375,34 +24475,7 @@
     }
    ],
    "pack": "2.25 l",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=6&pageSize=100",
-   "promo": true
-  },
-  {
-   "store": "globus",
-   "source": "globus",
-   "title": "Medovník originál Classic 850 g",
-   "czkPerKg": 211.65,
-   "price": 179.9,
-   "originalPrice": 299.9,
-   "validFrom": "2026-12-09",
-   "validTo": "2026-12-26",
-   "confidence": 0.2,
-   "status": "unmatched",
-   "club": false,
-   "suggestions": [
-    {
-     "ingredientId": "med",
-     "score": 0.2,
-     "via": "med",
-     "nameCs": "med",
-     "reasons": [
-      "negative:medov,medovnik"
-     ]
-    }
-   ],
-   "pack": "850 g",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=4&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=5&pageSize=100",
    "promo": true
   },
   {
@@ -23480,7 +24553,7 @@
     }
    ],
    "pack": "400 ml",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=11&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=10&pageSize=100",
    "promo": false
   },
   {
@@ -23536,7 +24609,7 @@
    "status": "unmatched",
    "club": false,
    "pack": "1 ks",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=11&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=12&pageSize=100",
    "promo": false
   },
   {
@@ -23553,36 +24626,6 @@
   {
    "store": "globus",
    "source": "globus",
-   "title": "ACTIMEL Bílý 8x100g",
-   "price": 79.9,
-   "originalPrice": 134.9,
-   "validFrom": "2026-12-08",
-   "validTo": "2026-12-26",
-   "confidence": 0.0,
-   "status": "unmatched",
-   "club": false,
-   "pack": "800 g",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=4&pageSize=100",
-   "promo": true
-  },
-  {
-   "store": "globus",
-   "source": "globus",
-   "title": "ACTIMEL Bílý 8x100g",
-   "price": 69.9,
-   "originalPrice": 134.9,
-   "validFrom": "2026-12-09",
-   "validTo": "2026-12-26",
-   "confidence": 0.0,
-   "status": "unmatched",
-   "club": true,
-   "pack": "800 g",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=4&pageSize=100",
-   "promo": true
-  },
-  {
-   "store": "globus",
-   "source": "globus",
    "title": "ALIGATOR Smart Chytré brýle SPORT, modré",
    "price": 1799.0,
    "validFrom": "2026-11-10",
@@ -23591,7 +24634,7 @@
    "status": "unmatched",
    "club": false,
    "pack": "1 ks",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=5&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=6&pageSize=100",
    "promo": false
   },
   {
@@ -23649,7 +24692,7 @@
    "status": "unmatched",
    "club": false,
    "pack": "0.7 l",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=7&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=6&pageSize=100",
    "promo": false
   },
   {
@@ -23699,7 +24742,8 @@
    "store": "billa",
    "source": "billa-text",
    "title": "Activia Nápoj",
-   "price": 17.42,
+   "price": 12.9,
+   "originalPrice": 32.9,
    "validFrom": "2026-12-09",
    "validTo": "2026-12-15",
    "confidence": 0.0,
@@ -23838,7 +24882,7 @@
    "status": "unmatched",
    "club": false,
    "pack": "1 ks",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=9&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=11&pageSize=100",
    "promo": false
   },
   {
@@ -23853,7 +24897,7 @@
    "status": "unmatched",
    "club": true,
    "pack": "1 ks",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=9&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=11&pageSize=100",
    "promo": true
   },
   {
@@ -23867,7 +24911,7 @@
    "status": "unmatched",
    "club": false,
    "pack": "1 ks",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=9&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=10&pageSize=100",
    "promo": false
   },
   {
@@ -23882,7 +24926,7 @@
    "status": "unmatched",
    "club": true,
    "pack": "1 ks",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=9&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=10&pageSize=100",
    "promo": true
   },
   {
@@ -23983,7 +25027,7 @@
    "status": "unmatched",
    "club": false,
    "pack": "1 ks",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=10&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=9&pageSize=100",
    "promo": true
   },
   {
@@ -23998,7 +25042,7 @@
    "status": "unmatched",
    "club": false,
    "pack": "1 ks",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=10&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=9&pageSize=100",
    "promo": true
   },
   {
@@ -24154,7 +25198,7 @@
    "status": "unmatched",
    "club": false,
    "pack": "1 balení",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=11&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=10&pageSize=100",
    "promo": false
   },
   {
@@ -24283,7 +25327,7 @@
    "status": "unmatched",
    "club": false,
    "pack": "0.7 l",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=10&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=6&pageSize=100",
    "promo": false
   },
   {
@@ -24326,7 +25370,7 @@
    "status": "unmatched",
    "club": false,
    "pack": "1 ks",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=9&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=11&pageSize=100",
    "promo": true
   },
   {
@@ -24341,7 +25385,7 @@
    "status": "unmatched",
    "club": true,
    "pack": "1 ks",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=9&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=11&pageSize=100",
    "promo": true
   },
   {
@@ -24412,7 +25456,7 @@
    "status": "unmatched",
    "club": false,
    "pack": "1 ks",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=10&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=9&pageSize=100",
    "promo": true
   },
   {
@@ -24427,7 +25471,7 @@
    "status": "unmatched",
    "club": false,
    "pack": "1 ks",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=10&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=9&pageSize=100",
    "promo": true
   },
   {
@@ -24456,7 +25500,7 @@
    "status": "unmatched",
    "club": false,
    "pack": "1.5 l",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=7&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=5&pageSize=100",
    "promo": true
   },
   {
@@ -24513,6 +25557,20 @@
    "club": false,
    "pack": "0.5 l",
    "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=2&pageSize=100",
+   "promo": false
+  },
+  {
+   "store": "globus",
+   "source": "globus",
+   "title": "Božkov Standard 28% 0,5l",
+   "price": 129.9,
+   "validFrom": "2026-12-08",
+   "validTo": "2026-12-26",
+   "confidence": 0.0,
+   "status": "unmatched",
+   "club": false,
+   "pack": "0.5 l",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=4&pageSize=100",
    "promo": false
   },
   {
@@ -24653,7 +25711,7 @@
    "status": "unmatched",
    "club": false,
    "pack": "1 ks",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=9&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=11&pageSize=100",
    "promo": true
   },
   {
@@ -24682,21 +25740,7 @@
    "status": "unmatched",
    "club": false,
    "pack": "1 ks",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=10&pageSize=100",
-   "promo": true
-  },
-  {
-   "store": "lidl",
-   "source": "lidl",
-   "title": "COCA-COLA Limonáda",
-   "price": 99.9,
-   "validFrom": "2026-12-07",
-   "validTo": "2026-12-09",
-   "confidence": 0.0,
-   "status": "unmatched",
-   "club": false,
-   "pack": "1 l",
-   "url": "https://www.lidl.cz/q/api/category/c/potraviny-a-napoje/s10068374?assortment=CZ&locale=cs_CZ&version=v2.0.0&fetchsize=200",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=9&pageSize=100",
    "promo": true
   },
   {
@@ -24740,7 +25784,7 @@
    "status": "unmatched",
    "club": false,
    "pack": "0.75 l",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=6&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=7&pageSize=100",
    "promo": false
   },
   {
@@ -24754,7 +25798,7 @@
    "status": "unmatched",
    "club": false,
    "pack": "0.7 l",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=7&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=6&pageSize=100",
    "promo": false
   },
   {
@@ -24860,6 +25904,21 @@
   {
    "store": "globus",
    "source": "globus",
+   "title": "Carlson vánoční kosmetický balíček",
+   "price": 349.9,
+   "originalPrice": 549.9,
+   "validFrom": "2026-11-24",
+   "validTo": "2027-01-04",
+   "confidence": 0.0,
+   "status": "unmatched",
+   "club": false,
+   "pack": "1 ks",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=5&pageSize=100",
+   "promo": true
+  },
+  {
+   "store": "globus",
+   "source": "globus",
    "title": "Casio Klávesový nástroj CT S300",
    "price": 3399.0,
    "originalPrice": 5499.0,
@@ -24884,7 +25943,7 @@
    "status": "unmatched",
    "club": false,
    "pack": "1 ks",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=10&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=9&pageSize=100",
    "promo": true
   },
   {
@@ -24898,7 +25957,7 @@
    "status": "unmatched",
    "club": false,
    "pack": "0.75 l",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=6&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=7&pageSize=100",
    "promo": false
   },
   {
@@ -24913,7 +25972,7 @@
    "status": "unmatched",
    "club": false,
    "pack": "1.5 l",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=7&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=5&pageSize=100",
    "promo": true
   },
   {
@@ -24928,6 +25987,20 @@
    "club": false,
    "pack": "0.75 l",
    "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=3&pageSize=100",
+   "promo": false
+  },
+  {
+   "store": "globus",
+   "source": "globus",
+   "title": "Chateau Valtice Valvin Dominium Tramin 750 ml",
+   "price": 79.9,
+   "validFrom": "2026-12-08",
+   "validTo": "2026-12-26",
+   "confidence": 0.0,
+   "status": "unmatched",
+   "club": false,
+   "pack": "0.75 l",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=4&pageSize=100",
    "promo": false
   },
   {
@@ -25074,6 +26147,20 @@
   {
    "store": "globus",
    "source": "globus",
+   "title": "Coca-Cola 2l",
+   "price": 36.9,
+   "validFrom": "2026-12-08",
+   "validTo": "2026-12-26",
+   "confidence": 0.0,
+   "status": "unmatched",
+   "club": false,
+   "pack": "2 l",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=5&pageSize=100",
+   "promo": false
+  },
+  {
+   "store": "globus",
+   "source": "globus",
    "title": "Coca-Cola 500 ml",
    "price": 24.9,
    "validFrom": "2026-11-25",
@@ -25124,7 +26211,7 @@
    "status": "unmatched",
    "club": false,
    "pack": "2.25 l",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=6&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=5&pageSize=100",
    "promo": false
   },
   {
@@ -25226,7 +26313,7 @@
    "status": "unmatched",
    "club": false,
    "pack": "1 ks",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=10&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=6&pageSize=100",
    "promo": true
   },
   {
@@ -25327,7 +26414,7 @@
    "status": "unmatched",
    "club": false,
    "pack": "1 balení",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=10&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=11&pageSize=100",
    "promo": true
   },
   {
@@ -25342,7 +26429,7 @@
    "status": "unmatched",
    "club": false,
    "pack": "1 balení",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=10&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=6&pageSize=100",
    "promo": true
   },
   {
@@ -25402,7 +26489,7 @@
    "status": "unmatched",
    "club": false,
    "pack": "1 ks",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=10&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=9&pageSize=100",
    "promo": true
   },
   {
@@ -25445,7 +26532,7 @@
    "status": "unmatched",
    "club": false,
    "pack": "1 ks",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=10&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=9&pageSize=100",
    "promo": true
   },
   {
@@ -25490,7 +26577,7 @@
    "status": "unmatched",
    "club": false,
    "pack": "1 balení",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=10&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=11&pageSize=100",
    "promo": true
   },
   {
@@ -25519,7 +26606,7 @@
    "status": "unmatched",
    "club": false,
    "pack": "200 ml",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=7&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=6&pageSize=100",
    "promo": true
   },
   {
@@ -25889,7 +26976,7 @@
    "status": "unmatched",
    "club": false,
    "pack": "1 balení",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=10&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=11&pageSize=100",
    "promo": false
   },
   {
@@ -25904,7 +26991,7 @@
    "status": "unmatched",
    "club": false,
    "pack": "1.65 l",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=6&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=5&pageSize=100",
    "promo": true
   },
   {
@@ -25920,6 +27007,21 @@
    "club": false,
    "pack": "240 g",
    "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=1&pageSize=100",
+   "promo": true
+  },
+  {
+   "store": "globus",
+   "source": "globus",
+   "title": "Dárkové balení mini Fuet 3x80g",
+   "price": 149.9,
+   "originalPrice": 169.9,
+   "validFrom": "2026-11-24",
+   "validTo": "2027-01-04",
+   "confidence": 0.0,
+   "status": "unmatched",
+   "club": false,
+   "pack": "240 g",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=4&pageSize=100",
    "promo": true
   },
   {
@@ -26036,7 +27138,7 @@
    "status": "unmatched",
    "club": false,
    "pack": "0.7 l",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=6&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=7&pageSize=100",
    "promo": false
   },
   {
@@ -26141,20 +27243,6 @@
    "pack": "1 ks",
    "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=3&pageSize=100",
    "promo": true
-  },
-  {
-   "store": "globus",
-   "source": "globus",
-   "title": "Fa Deosprej Moonlight Magic 150ml",
-   "price": 49.9,
-   "validFrom": "2026-12-09",
-   "validTo": "2026-12-26",
-   "confidence": 0.0,
-   "status": "unmatched",
-   "club": false,
-   "pack": "150 ml",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=4&pageSize=100",
-   "promo": false
   },
   {
    "store": "globus",
@@ -26424,7 +27512,7 @@
    "status": "unmatched",
    "club": false,
    "pack": "0.5 l",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=6&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=7&pageSize=100",
    "promo": true
   },
   {
@@ -26622,7 +27710,7 @@
    "status": "unmatched",
    "club": false,
    "pack": "204 g",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=11&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=10&pageSize=100",
    "promo": false
   },
   {
@@ -26686,21 +27774,6 @@
   {
    "store": "globus",
    "source": "globus",
-   "title": "Globus Zbojnická placka 110 g",
-   "price": 14.9,
-   "originalPrice": 18.9,
-   "validFrom": "2026-12-09",
-   "validTo": "2026-12-15",
-   "confidence": 0.0,
-   "status": "unmatched",
-   "club": false,
-   "pack": "110 g",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=4&pageSize=100",
-   "promo": true
-  },
-  {
-   "store": "globus",
-   "source": "globus",
    "title": "Glóbus Naše Země Průzkumník",
    "price": 1599.0,
    "originalPrice": 1999.0,
@@ -26710,7 +27783,7 @@
    "status": "unmatched",
    "club": false,
    "pack": "1 ks",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=10&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=9&pageSize=100",
    "promo": true
   },
   {
@@ -26842,6 +27915,20 @@
    "promo": false
   },
   {
+   "store": "globus",
+   "source": "globus",
+   "title": "Habánské sklepy Pálava polosuché 0,75l",
+   "price": 84.9,
+   "validFrom": "2026-11-25",
+   "validTo": "2027-01-04",
+   "confidence": 0.0,
+   "status": "unmatched",
+   "club": false,
+   "pack": "0.75 l",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=10&pageSize=100",
+   "promo": false
+  },
+  {
    "store": "albert",
    "source": "albert-text",
    "title": "Halls Bonbony",
@@ -26923,6 +28010,20 @@
    "club": false,
    "pack": "75 g",
    "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=2&pageSize=100",
+   "promo": false
+  },
+  {
+   "store": "globus",
+   "source": "globus",
+   "title": "Hamé Májka 75g",
+   "price": 14.9,
+   "validFrom": "2026-12-09",
+   "validTo": "2026-12-26",
+   "confidence": 0.0,
+   "status": "unmatched",
+   "club": false,
+   "pack": "75 g",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=4&pageSize=100",
    "promo": false
   },
   {
@@ -27078,7 +28179,7 @@
    "status": "unmatched",
    "club": false,
    "pack": "0.7 l",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=6&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=7&pageSize=100",
    "promo": true
   },
   {
@@ -27137,7 +28238,21 @@
    "status": "unmatched",
    "club": false,
    "pack": "1 ks",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=5&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=4&pageSize=100",
+   "promo": true
+  },
+  {
+   "store": "billa",
+   "source": "billa-text",
+   "title": "High protein kapsička",
+   "price": 28.88,
+   "validFrom": "2026-12-09",
+   "validTo": "2026-12-15",
+   "confidence": 0.0,
+   "status": "unmatched",
+   "club": false,
+   "pack": "950 g",
+   "url": "https://view.publitas.com/billa-cz/maly-letak-9-12-15-12-2026",
    "promo": true
   },
   {
@@ -27226,6 +28341,21 @@
    "club": false,
    "pack": "0.75 l",
    "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=3&pageSize=100",
+   "promo": true
+  },
+  {
+   "store": "globus",
+   "source": "globus",
+   "title": "IL Calore Primitivo IGP PUGLIA 0,75l",
+   "price": 199.9,
+   "originalPrice": 259.9,
+   "validFrom": "2026-12-08",
+   "validTo": "2026-12-26",
+   "confidence": 0.0,
+   "status": "unmatched",
+   "club": false,
+   "pack": "0.75 l",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=4&pageSize=100",
    "promo": true
   },
   {
@@ -27408,7 +28538,7 @@
    "status": "unmatched",
    "club": false,
    "pack": "3 l",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=10&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=6&pageSize=100",
    "promo": true
   },
   {
@@ -27494,6 +28624,20 @@
    "club": false,
    "pack": "0.7 l",
    "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=3&pageSize=100",
+   "promo": false
+  },
+  {
+   "store": "globus",
+   "source": "globus",
+   "title": "Jim Beam 40% 0,7 l",
+   "price": 299.9,
+   "validFrom": "2026-12-08",
+   "validTo": "2026-12-26",
+   "confidence": 0.0,
+   "status": "unmatched",
+   "club": false,
+   "pack": "0.7 l",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=5&pageSize=100",
    "promo": false
   },
   {
@@ -27621,7 +28765,7 @@
    "status": "unmatched",
    "club": false,
    "pack": "700 ml",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=8&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=6&pageSize=100",
    "promo": false
   },
   {
@@ -27678,7 +28822,7 @@
    "status": "unmatched",
    "club": false,
    "pack": "1 ks",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=12&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=10&pageSize=100",
    "promo": true
   },
   {
@@ -27693,7 +28837,7 @@
    "status": "unmatched",
    "club": true,
    "pack": "1 ks",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=12&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=10&pageSize=100",
    "promo": true
   },
   {
@@ -27767,7 +28911,7 @@
    "status": "unmatched",
    "club": false,
    "pack": "100 g",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=4&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=5&pageSize=100",
    "promo": true
   },
   {
@@ -27897,7 +29041,7 @@
    "status": "unmatched",
    "club": false,
    "pack": "1 ks",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=9&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=11&pageSize=100",
    "promo": true
   },
   {
@@ -28015,6 +29159,20 @@
    "promo": false
   },
   {
+   "store": "globus",
+   "source": "globus",
+   "title": "Krušovice 11 sklo",
+   "price": 11.9,
+   "validFrom": "2026-12-08",
+   "validTo": "2026-12-26",
+   "confidence": 0.0,
+   "status": "unmatched",
+   "club": false,
+   "pack": "0.5 l",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=4&pageSize=100",
+   "promo": false
+  },
+  {
    "store": "albert",
    "source": "albert-text",
    "title": "Krušovice 12",
@@ -28114,21 +29272,6 @@
    "promo": true
   },
   {
-   "store": "globus",
-   "source": "globus",
-   "title": "Královský bochník Globus 2000 g",
-   "price": 49.9,
-   "originalPrice": 61.9,
-   "validFrom": "2026-12-09",
-   "validTo": "2026-12-15",
-   "confidence": 0.0,
-   "status": "unmatched",
-   "club": false,
-   "pack": "2000 g",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=4&pageSize=100",
-   "promo": true
-  },
-  {
    "store": "albert",
    "source": "albert-text",
    "title": "Krémová náplň",
@@ -28155,6 +29298,21 @@
    "club": false,
    "pack": "750 g",
    "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=3&pageSize=100",
+   "promo": true
+  },
+  {
+   "store": "globus",
+   "source": "globus",
+   "title": "Kuchenmeister Vánoční štola 750 g",
+   "price": 119.9,
+   "originalPrice": 149.9,
+   "validFrom": "2026-12-08",
+   "validTo": "2026-12-26",
+   "confidence": 0.0,
+   "status": "unmatched",
+   "club": false,
+   "pack": "750 g",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=5&pageSize=100",
    "promo": true
   },
   {
@@ -28299,7 +29457,7 @@
    "status": "unmatched",
    "club": false,
    "pack": "1 ks",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=12&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=10&pageSize=100",
    "promo": true
   },
   {
@@ -28314,7 +29472,7 @@
    "status": "unmatched",
    "club": false,
    "pack": "1 ks",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=12&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=10&pageSize=100",
    "promo": true
   },
   {
@@ -28358,7 +29516,7 @@
    "status": "unmatched",
    "club": false,
    "pack": "1 ks",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=11&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=10&pageSize=100",
    "promo": true
   },
   {
@@ -28373,7 +29531,7 @@
    "status": "unmatched",
    "club": false,
    "pack": "1 ks",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=12&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=10&pageSize=100",
    "promo": true
   },
   {
@@ -28388,7 +29546,7 @@
    "status": "unmatched",
    "club": false,
    "pack": "1 ks",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=11&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=10&pageSize=100",
    "promo": true
   },
   {
@@ -28403,7 +29561,7 @@
    "status": "unmatched",
    "club": false,
    "pack": "1 ks",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=12&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=10&pageSize=100",
    "promo": true
   },
   {
@@ -28424,6 +29582,21 @@
   {
    "store": "globus",
    "source": "globus",
+   "title": "Lamart Lt1255 Tlakový Hrnec 4L Steam",
+   "price": 1499.0,
+   "originalPrice": 1899.0,
+   "validFrom": "2026-11-24",
+   "validTo": "2027-01-04",
+   "confidence": 0.0,
+   "status": "unmatched",
+   "club": false,
+   "pack": "1 ks",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=4&pageSize=100",
+   "promo": true
+  },
+  {
+   "store": "globus",
+   "source": "globus",
    "title": "Lamart PEKÁČ SE SKLENĚNOU POKLICÍ 28 X 28CM ČERVENÝ ČÁST LT1286",
    "price": 699.9,
    "originalPrice": 899.9,
@@ -28433,7 +29606,7 @@
    "status": "unmatched",
    "club": false,
    "pack": "1 ks",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=11&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=10&pageSize=100",
    "promo": true
   },
   {
@@ -28606,7 +29779,7 @@
    "status": "unmatched",
    "club": false,
    "pack": "1 ks",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=11&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=12&pageSize=100",
    "promo": true
   },
   {
@@ -28627,6 +29800,21 @@
   {
    "store": "globus",
    "source": "globus",
+   "title": "Ložní povlečení 3D Sněhulák s lucernou 3ks",
+   "price": 349.9,
+   "originalPrice": 599.9,
+   "validFrom": "2026-11-24",
+   "validTo": "2027-01-04",
+   "confidence": 0.0,
+   "status": "unmatched",
+   "club": false,
+   "pack": "1 ks",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=4&pageSize=100",
+   "promo": true
+  },
+  {
+   "store": "globus",
+   "source": "globus",
    "title": "Ložní souprava Grinch Grinchmas",
    "price": 449.9,
    "originalPrice": 699.9,
@@ -28636,7 +29824,7 @@
    "status": "unmatched",
    "club": false,
    "pack": "1 ks",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=5&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=6&pageSize=100",
    "promo": true
   },
   {
@@ -28684,6 +29872,21 @@
    "promo": true
   },
   {
+   "store": "globus",
+   "source": "globus",
+   "title": "Lučina přírodní pro celou rodinu 180g",
+   "price": 42.9,
+   "originalPrice": 62.9,
+   "validFrom": "2026-12-08",
+   "validTo": "2026-12-26",
+   "confidence": 0.0,
+   "status": "unmatched",
+   "club": false,
+   "pack": "180 g",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=5&pageSize=100",
+   "promo": true
+  },
+  {
    "store": "billa",
    "source": "billa-text",
    "title": "L’Oréal casting",
@@ -28710,6 +29913,21 @@
    "club": false,
    "pack": "500 ml",
    "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=2&pageSize=100",
+   "promo": true
+  },
+  {
+   "store": "lidl",
+   "source": "lidl",
+   "title": "MANO DUONA Pizza kapsa",
+   "price": 8.9,
+   "originalPrice": 11.9,
+   "validFrom": "2026-12-07",
+   "validTo": "2026-12-13",
+   "confidence": 0.0,
+   "status": "unmatched",
+   "club": false,
+   "pack": "100 g",
+   "url": "https://www.lidl.cz/q/api/category/c/potraviny-a-napoje/s10068374?assortment=CZ&locale=cs_CZ&version=v2.0.0&fetchsize=200",
    "promo": true
   },
   {
@@ -28753,7 +29971,7 @@
    "status": "unmatched",
    "club": false,
    "pack": "0.7 l",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=6&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=7&pageSize=100",
    "promo": false
   },
   {
@@ -28797,7 +30015,7 @@
    "status": "unmatched",
    "club": false,
    "pack": "500 ks",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=10&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=9&pageSize=100",
    "promo": true
   },
   {
@@ -28926,7 +30144,7 @@
    "status": "unmatched",
    "club": false,
    "pack": "0.7 l",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=6&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=7&pageSize=100",
    "promo": false
   },
   {
@@ -29198,7 +30416,7 @@
    "status": "unmatched",
    "club": false,
    "pack": "1 ks",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=10&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=9&pageSize=100",
    "promo": true
   },
   {
@@ -29213,7 +30431,7 @@
    "status": "unmatched",
    "club": false,
    "pack": "0.15 l",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=6&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=7&pageSize=100",
    "promo": true
   },
   {
@@ -29315,7 +30533,7 @@
    "status": "unmatched",
    "club": false,
    "pack": "1 balení",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=10&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=11&pageSize=100",
    "promo": true
   },
   {
@@ -29386,7 +30604,7 @@
    "status": "unmatched",
    "club": false,
    "pack": "75 ml",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=11&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=10&pageSize=100",
    "promo": false
   },
   {
@@ -29430,6 +30648,21 @@
    "club": false,
    "pack": "1 ks",
    "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=2&pageSize=100",
+   "promo": true
+  },
+  {
+   "store": "globus",
+   "source": "globus",
+   "title": "Niceboy Kulmofén AirBlow PRO",
+   "price": 999.9,
+   "originalPrice": 1499.0,
+   "validFrom": "2026-11-23",
+   "validTo": "2027-01-04",
+   "confidence": 0.0,
+   "status": "unmatched",
+   "club": false,
+   "pack": "1 ks",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=5&pageSize=100",
    "promo": true
   },
   {
@@ -29566,8 +30799,8 @@
    "title": "ODKOLEK Mistr zrna",
    "price": 39.9,
    "originalPrice": 49.9,
-   "validFrom": "2026-12-03",
-   "validTo": "2027-01-03",
+   "validFrom": "2026-12-14",
+   "validTo": "2026-12-16",
    "confidence": 0.0,
    "status": "unmatched",
    "club": false,
@@ -29587,7 +30820,7 @@
    "status": "unmatched",
    "club": false,
    "pack": "1 ks",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=11&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=12&pageSize=100",
    "promo": true
   },
   {
@@ -29875,7 +31108,7 @@
    "status": "unmatched",
    "club": false,
    "pack": "1 ks",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=5&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=6&pageSize=100",
    "promo": true
   },
   {
@@ -29891,6 +31124,21 @@
    "club": false,
    "pack": "1 ks",
    "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=2&pageSize=100",
+   "promo": true
+  },
+  {
+   "store": "globus",
+   "source": "globus",
+   "title": "PILOT FX BALL Cosmic Dreams, nebeská modrá",
+   "price": 49.9,
+   "originalPrice": 69.9,
+   "validFrom": "2026-11-23",
+   "validTo": "2027-01-01",
+   "confidence": 0.0,
+   "status": "unmatched",
+   "club": false,
+   "pack": "1 ks",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=5&pageSize=100",
    "promo": true
   },
   {
@@ -29964,7 +31212,7 @@
    "status": "unmatched",
    "club": false,
    "pack": "1 ks",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=5&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=6&pageSize=100",
    "promo": true
   },
   {
@@ -29979,7 +31227,7 @@
    "status": "unmatched",
    "club": false,
    "pack": "1 ks",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=5&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=6&pageSize=100",
    "promo": true
   },
   {
@@ -30010,6 +31258,21 @@
    "club": false,
    "pack": "1 ks",
    "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=2&pageSize=100",
+   "promo": true
+  },
+  {
+   "store": "globus",
+   "source": "globus",
+   "title": "PREGO HOME DEKA BERÁNEK 130X170CM VÁN26",
+   "price": 299.9,
+   "originalPrice": 399.9,
+   "validFrom": "2026-11-24",
+   "validTo": "2027-01-04",
+   "confidence": 0.0,
+   "status": "unmatched",
+   "club": false,
+   "pack": "1 ks",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=4&pageSize=100",
    "promo": true
   },
   {
@@ -30074,6 +31337,21 @@
   {
    "store": "globus",
    "source": "globus",
+   "title": "PREGO PAPUČE DÁ.PZ26 GL255-R26-EW001",
+   "price": 149.9,
+   "originalPrice": 249.9,
+   "validFrom": "2026-11-24",
+   "validTo": "2027-01-04",
+   "confidence": 0.0,
+   "status": "unmatched",
+   "club": false,
+   "pack": "1 ks",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=5&pageSize=100",
+   "promo": true
+  },
+  {
+   "store": "globus",
+   "source": "globus",
    "title": "PREGO ŠATY DÁ.PZ26 YH-25006N",
    "price": 699.9,
    "originalPrice": 999.9,
@@ -30083,7 +31361,7 @@
    "status": "unmatched",
    "club": false,
    "pack": "1 ks",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=10&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=11&pageSize=100",
    "promo": true
   },
   {
@@ -30112,7 +31390,7 @@
    "status": "unmatched",
    "club": false,
    "pack": "1 balení",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=11&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=10&pageSize=100",
    "promo": true
   },
   {
@@ -30285,7 +31563,7 @@
    "status": "unmatched",
    "club": false,
    "pack": "1 ks",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=9&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=11&pageSize=100",
    "promo": true
   },
   {
@@ -30519,21 +31797,6 @@
    "promo": true
   },
   {
-   "store": "lidl",
-   "source": "lidl",
-   "title": "Pizza kapsa",
-   "price": 8.9,
-   "originalPrice": 11.9,
-   "validFrom": "2026-12-07",
-   "validTo": "2026-12-13",
-   "confidence": 0.0,
-   "status": "unmatched",
-   "club": false,
-   "pack": "100 g",
-   "url": "https://www.lidl.cz/q/api/category/c/potraviny-a-napoje/s10068374?assortment=CZ&locale=cs_CZ&version=v2.0.0&fetchsize=200",
-   "promo": true
-  },
-  {
    "store": "globus",
    "source": "globus",
    "title": "Pletené rukavice Lilo a Stitch",
@@ -30544,7 +31807,7 @@
    "status": "unmatched",
    "club": false,
    "pack": "1 ks",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=5&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=6&pageSize=100",
    "promo": false
   },
   {
@@ -30671,7 +31934,7 @@
    "status": "unmatched",
    "club": false,
    "pack": "1 ks",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=10&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=9&pageSize=100",
    "promo": true
   },
   {
@@ -30700,7 +31963,7 @@
    "status": "unmatched",
    "club": false,
    "pack": "1 ks",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=5&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=6&pageSize=100",
    "promo": true
   },
   {
@@ -30876,6 +32139,20 @@
    "promo": false
   },
   {
+   "store": "globus",
+   "source": "globus",
+   "title": "Pringles Original 165 g",
+   "price": 59.9,
+   "validFrom": "2026-12-08",
+   "validTo": "2026-12-26",
+   "confidence": 0.0,
+   "status": "unmatched",
+   "club": false,
+   "pack": "165 g",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=5&pageSize=100",
+   "promo": false
+  },
+  {
    "store": "billa",
    "source": "billa-text",
    "title": "Professorado",
@@ -30944,7 +32221,7 @@
    "status": "unmatched",
    "club": false,
    "pack": "1 ks",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=11&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=12&pageSize=100",
    "promo": true
   },
   {
@@ -31060,7 +32337,7 @@
    "status": "unmatched",
    "club": false,
    "pack": "1 ks",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=9&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=11&pageSize=100",
    "promo": true
   },
   {
@@ -31075,7 +32352,7 @@
    "status": "unmatched",
    "club": false,
    "pack": "1 ks",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=9&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=11&pageSize=100",
    "promo": true
   },
   {
@@ -31161,7 +32438,7 @@
    "status": "unmatched",
    "club": false,
    "pack": "1 ks",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=6&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=8&pageSize=100",
    "promo": true
   },
   {
@@ -31191,7 +32468,7 @@
    "status": "unmatched",
    "club": false,
    "pack": "1.41 kg",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=10&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=6&pageSize=100",
    "promo": true
   },
   {
@@ -31319,7 +32596,7 @@
    "status": "unmatched",
    "club": false,
    "pack": "1 ks",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=9&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=11&pageSize=100",
    "promo": false
   },
   {
@@ -31334,7 +32611,7 @@
    "status": "unmatched",
    "club": true,
    "pack": "1 ks",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=9&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=11&pageSize=100",
    "promo": true
   },
   {
@@ -31348,7 +32625,7 @@
    "status": "unmatched",
    "club": false,
    "pack": "1 ks",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=9&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=11&pageSize=100",
    "promo": false
   },
   {
@@ -31363,7 +32640,7 @@
    "status": "unmatched",
    "club": false,
    "pack": "0.75 l",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=7&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=5&pageSize=100",
    "promo": true
   },
   {
@@ -31392,7 +32669,7 @@
    "status": "unmatched",
    "club": false,
    "pack": "1 ks",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=10&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=6&pageSize=100",
    "promo": true
   },
   {
@@ -31481,6 +32758,20 @@
    "club": false,
    "pack": "1 ks",
    "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=2&pageSize=100",
+   "promo": false
+  },
+  {
+   "store": "globus",
+   "source": "globus",
+   "title": "Sada vozíků Worldpack Helsinki 50 cm *tmavě modrá",
+   "price": 1099.0,
+   "validFrom": "2026-11-24",
+   "validTo": "2027-01-04",
+   "confidence": 0.0,
+   "status": "unmatched",
+   "club": false,
+   "pack": "1 ks",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=4&pageSize=100",
    "promo": false
   },
   {
@@ -31581,7 +32872,7 @@
    "status": "unmatched",
    "club": false,
    "pack": "1 ks",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=5&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=6&pageSize=100",
    "promo": true
   },
   {
@@ -31596,7 +32887,7 @@
    "status": "unmatched",
    "club": true,
    "pack": "1 ks",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=5&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=6&pageSize=100",
    "promo": true
   },
   {
@@ -31611,7 +32902,7 @@
    "status": "unmatched",
    "club": false,
    "pack": "1 ks",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=10&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=6&pageSize=100",
    "promo": true
   },
   {
@@ -31626,7 +32917,7 @@
    "status": "unmatched",
    "club": true,
    "pack": "1 ks",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=10&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=6&pageSize=100",
    "promo": true
   },
   {
@@ -31641,6 +32932,20 @@
    "club": false,
    "pack": "1 ks",
    "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=2&pageSize=100",
+   "promo": false
+  },
+  {
+   "store": "globus",
+   "source": "globus",
+   "title": "Sencor Holicí strojek SMS 5011SL",
+   "price": 599.9,
+   "validFrom": "2026-11-23",
+   "validTo": "2027-01-04",
+   "confidence": 0.0,
+   "status": "unmatched",
+   "club": false,
+   "pack": "1 ks",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=5&pageSize=100",
    "promo": false
   },
   {
@@ -31744,7 +33049,7 @@
    "status": "unmatched",
    "club": false,
    "pack": "1 ks",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=9&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=11&pageSize=100",
    "promo": true
   },
   {
@@ -31759,7 +33064,7 @@
    "status": "unmatched",
    "club": false,
    "pack": "1 ks",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=9&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=11&pageSize=100",
    "promo": true
   },
   {
@@ -31774,7 +33079,7 @@
    "status": "unmatched",
    "club": false,
    "pack": "1 ks",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=9&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=11&pageSize=100",
    "promo": true
   },
   {
@@ -31789,7 +33094,7 @@
    "status": "unmatched",
    "club": true,
    "pack": "1 ks",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=9&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=11&pageSize=100",
    "promo": true
   },
   {
@@ -31834,7 +33139,7 @@
    "status": "unmatched",
    "club": false,
    "pack": "1 ks",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=9&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=11&pageSize=100",
    "promo": true
   },
   {
@@ -31893,7 +33198,7 @@
    "status": "unmatched",
    "club": false,
    "pack": "1 ks",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=10&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=9&pageSize=100",
    "promo": true
   },
   {
@@ -32066,7 +33371,7 @@
    "status": "unmatched",
    "club": false,
    "pack": "1 ks",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=10&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=11&pageSize=100",
    "promo": true
   },
   {
@@ -32334,7 +33639,7 @@
    "status": "unmatched",
    "club": false,
    "pack": "700 g",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=5&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=4&pageSize=100",
    "promo": false
   },
   {
@@ -32363,7 +33668,7 @@
    "status": "unmatched",
    "club": false,
    "pack": "1 ks",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=5&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=6&pageSize=100",
    "promo": true
   },
   {
@@ -32378,7 +33683,7 @@
    "status": "unmatched",
    "club": true,
    "pack": "1 ks",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=5&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=6&pageSize=100",
    "promo": true
   },
   {
@@ -32393,7 +33698,7 @@
    "status": "unmatched",
    "club": false,
    "pack": "1 ks",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=5&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=6&pageSize=100",
    "promo": true
   },
   {
@@ -32465,7 +33770,7 @@
    "status": "unmatched",
    "club": false,
    "pack": "0.24 l",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=6&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=5&pageSize=100",
    "promo": true
   },
   {
@@ -32606,7 +33911,7 @@
    "status": "unmatched",
    "club": false,
    "pack": "1 ks",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=11&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=12&pageSize=100",
    "promo": false
   },
   {
@@ -32825,6 +34130,36 @@
   {
    "store": "globus",
    "source": "globus",
+   "title": "VYH.DEČKA SUB 181BE SENCOR",
+   "price": 499.9,
+   "originalPrice": 599.9,
+   "validFrom": "2026-11-23",
+   "validTo": "2027-01-04",
+   "confidence": 0.0,
+   "status": "unmatched",
+   "club": false,
+   "pack": "1 ks",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=5&pageSize=100",
+   "promo": true
+  },
+  {
+   "store": "globus",
+   "source": "globus",
+   "title": "VYH.DEČKA SUB 181BE SENCOR",
+   "price": 449.9,
+   "originalPrice": 599.9,
+   "validFrom": "2026-11-24",
+   "validTo": "2027-01-04",
+   "confidence": 0.0,
+   "status": "unmatched",
+   "club": true,
+   "pack": "1 ks",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=5&pageSize=100",
+   "promo": true
+  },
+  {
+   "store": "globus",
+   "source": "globus",
    "title": "Valtické podzemí dárkové balení  RŠ+RV 2x0,75l",
    "price": 249.9,
    "originalPrice": 299.9,
@@ -32834,7 +34169,7 @@
    "status": "unmatched",
    "club": false,
    "pack": "1.5 l",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=7&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=5&pageSize=100",
    "promo": true
   },
   {
@@ -32862,7 +34197,7 @@
    "status": "unmatched",
    "club": false,
    "pack": "0.75 l",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=6&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=5&pageSize=100",
    "promo": false
   },
   {
@@ -32933,7 +34268,7 @@
    "status": "unmatched",
    "club": false,
    "pack": "1 balení",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=11&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=10&pageSize=100",
    "promo": true
   },
   {
@@ -33005,7 +34340,7 @@
    "status": "unmatched",
    "club": false,
    "pack": "0.5 l",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=6&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=7&pageSize=100",
    "promo": true
   },
   {
@@ -33117,7 +34452,7 @@
    "status": "unmatched",
    "club": false,
    "pack": "190 g",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=5&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=4&pageSize=100",
    "promo": false
   },
   {
@@ -33260,7 +34595,7 @@
    "status": "unmatched",
    "club": false,
    "pack": "1 balení",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=11&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=10&pageSize=100",
    "promo": true
   },
   {
@@ -33274,7 +34609,7 @@
    "status": "unmatched",
    "club": false,
    "pack": "1 balení",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=11&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=6&pageSize=100",
    "promo": false
   },
   {
@@ -33318,6 +34653,21 @@
    "club": false,
    "pack": "125 g",
    "url": "https://letaky.albert.cz/50hm_akcni_letak/",
+   "promo": true
+  },
+  {
+   "store": "lidl",
+   "source": "lidl",
+   "title": "Vícezrnný diamant",
+   "price": 9.9,
+   "originalPrice": 12.9,
+   "validFrom": "2026-12-09",
+   "validTo": "2026-12-13",
+   "confidence": 0.0,
+   "status": "unmatched",
+   "club": false,
+   "pack": "100 g",
+   "url": "https://www.lidl.cz/q/api/category/h/pekarna/h10096086?assortment=CZ&locale=cs_CZ&version=v2.0.0&fetchsize=200",
    "promo": true
   },
   {
@@ -33517,7 +34867,7 @@
    "status": "unmatched",
    "club": false,
    "pack": "0.75 l",
-   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=7&pageSize=100",
+   "url": "https://www.globus.cz/api/v1/gsoa/actionOffers/houses/4005/actionProductsCatalog?page=5&pageSize=100",
    "promo": false
   },
   {
@@ -34259,6 +35609,6 @@
    "promo": true
   }
  ],
- "reviewTotal": 547,
- "unmatchedTotal": 981
+ "reviewTotal": 573,
+ "unmatchedTotal": 1003
 }
