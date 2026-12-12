@@ -2,8 +2,8 @@
  "v": 1,
  "market": "cz",
  "currency": "CZK",
- "run": "2026-12-11T17:26:33+00:00",
- "today": "2026-12-11",
+ "run": "2026-12-12T16:19:10+00:00",
+ "today": "2026-12-12",
  "sources": {
   "globus": {
    "source": "globus",
@@ -14,7 +14,7 @@
     "globus": 1277
    },
    "requests": 14,
-   "elapsed_s": 36.4,
+   "elapsed_s": 33.1,
    "notes": [
     "house 4005: totalCount=1266, offers=1277"
    ],
@@ -24,15 +24,15 @@
   "lidl": {
    "source": "lidl",
    "ok": true,
-   "count": 98,
+   "count": 95,
    "error": null,
    "stores": {
-    "lidl": 98
+    "lidl": 95
    },
    "requests": 14,
    "elapsed_s": 13.3,
    "notes": [
-    "15 categories, 98 products"
+    "15 categories, 95 products"
    ],
    "tier": "primary",
    "market": "cz"
@@ -46,7 +46,7 @@
     "penny": 53
    },
    "requests": 2,
-   "elapsed_s": 1.5,
+   "elapsed_s": 1.4,
    "notes": [
     "total=46, offers=53"
    ],
@@ -62,7 +62,7 @@
     "albert": 834
    },
    "requests": 5,
-   "elapsed_s": 4.2,
+   "elapsed_s": 5.1,
    "notes": [
     "Albert - 50HM_akcni_letak (2026-12-09..2026-12-15): 32 spreads, 465 offers",
     "Albert - 50SM_akcni_letak (2026-12-09..2026-12-15): 26 spreads, 369 offers"
@@ -79,7 +79,7 @@
     "billa": 374
    },
    "requests": 5,
-   "elapsed_s": 4.3,
+   "elapsed_s": 4.1,
    "notes": [
     "velky-letak-9-12-15-12-2026: 21 spreads, 316 offers",
     "maly-letak-9-12-15-12-2026: 6 spreads, 58 offers"
@@ -94,7 +94,7 @@
    "error": null,
    "stores": {},
    "requests": 2,
-   "elapsed_s": 1.5,
+   "elapsed_s": 1.6,
    "notes": [
     "09.12.2026 - 15.12.2026: 2026-12-09..2026-12-15",
     "14.12.2026 - 15.12.2026: 2026-12-14..2026-12-15",
@@ -145,14 +145,22 @@
   },
   "kupi": {
    "source": "kupi",
-   "ok": false,
-   "count": 0,
-   "error": "blocked: HTTP 403 bot protection (cloudflare) for https://www.kupi.cz/hledej?f=m%C3%A1slo",
-   "stores": {},
-   "requests": 2,
-   "elapsed_s": 1.1,
+   "ok": true,
+   "count": 906,
+   "error": null,
+   "stores": {
+    "albert": 184,
+    "billa": 175,
+    "lidl": 125,
+    "globus": 103,
+    "tesco": 108,
+    "kaufland": 101,
+    "penny": 110
+   },
+   "requests": 171,
+   "elapsed_s": 171.1,
    "notes": [
-    "stopped at term maslo: blocked/robots"
+    "170 terms, 0 failed, 906 offers"
    ],
    "tier": "fallback",
    "market": "cz"
@@ -227,12 +235,12 @@
    "cf_mitigated": null
   },
   "www.kupi.cz": {
-   "requests": 2,
+   "requests": 171,
    "statuses": {
-    "403": 2
+    "200": 171
    },
    "server": "cloudflare",
-   "cf_mitigated": "challenge"
+   "cf_mitigated": null
   }
  },
  "robots": [
@@ -377,14 +385,55 @@
   },
   {
    "host": "www.kupi.cz",
-   "status": 403,
-   "error": "blocked: HTTP 403 bot protection (cloudflare) for https://www.kupi.cz/robots.txt",
-   "rules": 0,
-   "disallow": [],
+   "status": 200,
+   "error": null,
+   "rules": 148,
+   "disallow": [
+    "Disallow: /",
+    "Disallow: /",
+    "Disallow: /",
+    "Disallow: /welcome",
+    "Disallow: /404",
+    "Disallow: /login",
+    "Disallow: /popup/*",
+    "Disallow: /logging",
+    "Disallow: /get-locality-by-gps",
+    "Disallow: /nakupni-listek",
+    "Disallow: /get-mesto",
+    "Disallow: /get-slevy",
+    "Disallow: /get-letaky",
+    "Disallow: /get-akce",
+    "Disallow: /get-znacky",
+    "Disallow: /hlidani",
+    "Disallow: /uzivatel",
+    "Disallow: /oblibene",
+    "Disallow: /oblibene-kategorie",
+    "Disallow: /set-oblibene-letaky",
+    "Disallow: /send",
+    "Disallow: /kupici",
+    "Disallow: /objednavka",
+    "Disallow: /redir/*",
+    "Disallow: /nakup/*",
+    "Disallow: /mailing",
+    "Disallow: /redir.php",
+    "Disallow: /tipy",
+    "Disallow: /letak2/*",
+    "Disallow: /letak-dots/*",
+    "Disallow: /mailing/unsubscribe/*",
+    "Disallow: /magazin/pr-clanky",
+    "Disallow: /magazin/clanek-nahled/*",
+    "Disallow: /uzivatel/autorizace",
+    "Disallow: /prihlasit/facebook",
+    "Disallow: /oauth/*",
+    "Disallow: /odhlasit-se",
+    "Disallow: /prihlasit/facebook/overeni",
+    "Disallow: /prihlasit/facebook/potvrzeni-uctu",
+    "Disallow: /letak/nahled/*"
+   ],
    "crawl_delay": null
   }
  ],
  "notFetched": [],
- "requests_made": 44,
+ "requests_made": 213,
  "cache_hits": 0
 }

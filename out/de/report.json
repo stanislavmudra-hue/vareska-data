@@ -1,8 +1,8 @@
 {
  "market": "de",
  "currency": "EUR",
- "date": "2026-12-11",
- "generatedAt": "2026-12-11T17:28:21Z",
+ "date": "2026-12-12",
+ "generatedAt": "2026-12-12T16:23:42Z",
  "startedAt": null,
  "durationSec": null,
  "status": "ok",
@@ -14,16 +14,16 @@
  },
  "offers": {
   "perSource": {
-   "lidl_de": 129
+   "lidl_de": 128
   },
-  "total": 129,
+  "total": 128,
   "path": "out/de/offers.json"
  },
  "matching": {
   "path": "out/de/matched.json",
-  "generated": "2026-12-11",
+  "generated": "2026-12-12",
   "matched": 1,
-  "review": 39,
+  "review": 38,
   "unmatched": 89,
   "ignored": 0,
   "byStatus": {
@@ -46,7 +46,7 @@
   "promoRows": 1,
   "mapperStats": {
    "matched": 1,
-   "review": 39,
+   "review": 38,
    "unmatched": 89,
    "ignored": 0
   }
@@ -58,8 +58,8 @@
   "catalogPath": "catalog/ingredients.json",
   "catalogSize": 1191,
   "skipped": {},
-  "previousUpdated": "2026-12-10",
-  "today": "2026-12-11",
+  "previousUpdated": "2026-12-11",
+  "today": "2026-12-12",
   "rows": 1,
   "rowsPerStore": {
    "lidl": 1
@@ -108,7 +108,7 @@
   "v": 2,
   "market": "de",
   "currency": "EUR",
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "ingredients": 1,
   "pairs": 1,
   "perStore": {
@@ -141,22 +141,22 @@
   "v": 1,
   "market": "de",
   "currency": "EUR",
-  "run": "2026-12-11T17:27:48+00:00",
-  "today": "2026-12-11",
+  "run": "2026-12-12T16:23:12+00:00",
+  "today": "2026-12-12",
   "sources": {
    "lidl_de": {
     "source": "lidl_de",
     "ok": true,
-    "count": 129,
+    "count": 128,
     "error": null,
     "stores": {
-     "lidl": 129
+     "lidl": 128
     },
     "requests": 7,
-    "elapsed_s": 6.9,
+    "elapsed_s": 6.3,
     "notes": [
      "category API lists the online wine shop only; in-store groceries are not exposed",
-     "8 categories, 129 products"
+     "8 categories, 128 products"
     ],
     "tier": "primary",
     "market": "de"
