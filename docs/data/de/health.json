@@ -1,39 +1,39 @@
 {
  "market": "de",
  "currency": "EUR",
- "date": "2026-12-12",
- "generatedAt": "2026-12-12T16:23:42Z",
+ "date": "2026-12-13",
+ "generatedAt": "2026-12-13T15:24:00Z",
  "status": "ok",
  "ok": true,
  "run": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "startedAt": null,
-  "finishedAt": "2026-12-12T16:23:42Z",
+  "finishedAt": "2026-12-13T15:24:00Z",
   "durationSec": null,
-  "offers": 128,
+  "offers": 129,
   "deals": 0,
   "priced": 1,
   "matched": 1,
   "review": 38,
-  "unmatched": 89,
+  "unmatched": 90,
   "ok": true
  },
- "lastSuccessfulRun": "2026-12-12",
- "pricesUpdated": "2026-12-12",
+ "lastSuccessfulRun": "2026-12-13",
+ "pricesUpdated": "2026-12-13",
  "sources": {
   "lidl_de": {
    "label": "lidl_de",
    "ok": true,
    "skipped": false,
-   "items": 128,
+   "items": 129,
    "matched": 1,
    "requests": 7,
-   "durationSec": 6.3,
+   "durationSec": 7.0,
    "error": null,
    "robots": null,
    "notes": [
     "category API lists the online wine shop only; in-store groceries are not exposed",
-    "8 categories, 128 products"
+    "8 categories, 129 products"
    ],
    "tier": "primary",
    "fetchedAt": null
@@ -122,38 +122,6 @@
   "errors": []
  },
  "recentRuns": [
-  {
-   "date": "2026-11-28",
-   "market": "de",
-   "generatedAt": "2026-11-28T09:41:31Z",
-   "durationSec": null,
-   "status": "ok",
-   "ok": true,
-   "offers": 128,
-   "perSource": {
-    "lidl_de": 128
-   },
-   "matched": 1,
-   "review": 38,
-   "unmatched": 89,
-   "deals": 0,
-   "priced": 1,
-   "pairsPriced": 1,
-   "perStore": {
-    "aldiNord": 0,
-    "aldiSued": 0,
-    "lidl": 1,
-    "kaufland": 0,
-    "edeka": 0,
-    "rewe": 0,
-    "penny": 0,
-    "netto": 0,
-    "norma": 0
-   },
-   "stale": 0,
-   "dropped": 0,
-   "warnings": 0
-  },
   {
    "date": "2026-11-29",
    "market": "de",
@@ -552,6 +520,38 @@
    "matched": 1,
    "review": 38,
    "unmatched": 89,
+   "deals": 0,
+   "priced": 1,
+   "pairsPriced": 1,
+   "perStore": {
+    "aldiNord": 0,
+    "aldiSued": 0,
+    "lidl": 1,
+    "kaufland": 0,
+    "edeka": 0,
+    "rewe": 0,
+    "penny": 0,
+    "netto": 0,
+    "norma": 0
+   },
+   "stale": 0,
+   "dropped": 0,
+   "warnings": 0
+  },
+  {
+   "date": "2026-12-13",
+   "market": "de",
+   "generatedAt": "2026-12-13T15:24:00Z",
+   "durationSec": null,
+   "status": "ok",
+   "ok": true,
+   "offers": 129,
+   "perSource": {
+    "lidl_de": 129
+   },
+   "matched": 1,
+   "review": 38,
+   "unmatched": 90,
    "deals": 0,
    "priced": 1,
    "pairsPriced": 1,
