@@ -1,52 +1,54 @@
 {
  "market": "sk",
  "currency": "EUR",
- "date": "2026-12-13",
- "generatedAt": "2026-12-13T15:24:00Z",
+ "date": "2026-12-14",
+ "generatedAt": "2026-12-14T16:42:40Z",
  "startedAt": null,
  "durationSec": null,
- "status": "ok",
+ "status": "warning",
  "ok": true,
- "warnings": [],
+ "warnings": [
+  "2 stale price(s) dropped (> 21 days)"
+ ],
  "validation": {
   "ok": true,
   "errors": []
  },
  "offers": {
   "perSource": {
-   "lidl_sk": 28
+   "lidl_sk": 17
   },
-  "total": 28,
+  "total": 17,
   "path": "out/sk/offers.json"
  },
  "matching": {
   "path": "out/sk/matched.json",
-  "generated": "2026-12-13",
-  "matched": 9,
-  "review": 9,
-  "unmatched": 7,
-  "ignored": 3,
+  "generated": "2026-12-14",
+  "matched": 5,
+  "review": 6,
+  "unmatched": 4,
+  "ignored": 2,
   "byStatus": {
-   "matched": 9
+   "matched": 5
   },
   "matchedPerSource": {
-   "lidl_sk": 9
+   "lidl_sk": 5
   },
   "matchedPerStore": {
    "tesco": 0,
-   "lidl": 9,
+   "lidl": 5,
    "kaufland": 0,
    "billa": 0,
    "coopJednota": 0,
    "terno": 0,
    "fresh": 0
   },
-  "promoRows": 9,
+  "promoRows": 4,
   "mapperStats": {
-   "matched": 9,
-   "review": 9,
-   "unmatched": 7,
-   "ignored": 3
+   "matched": 5,
+   "review": 6,
+   "unmatched": 4,
+   "ignored": 2
   }
  },
  "build": {
@@ -56,21 +58,21 @@
   "catalogPath": "catalog/ingredients.json",
   "catalogSize": 1191,
   "skipped": {},
-  "previousUpdated": "2026-12-12",
-  "today": "2026-12-13",
-  "rows": 9,
+  "previousUpdated": "2026-12-13",
+  "today": "2026-12-14",
+  "rows": 5,
   "rowsPerStore": {
-   "lidl": 9
+   "lidl": 5
   },
   "rowsPerSource": {
-   "lidl_sk": 9
+   "lidl_sk": 5
   },
-  "promoRows": 9,
+  "promoRows": 4,
   "clubRows": 0,
   "ingredientsPriced": 20,
   "pairsPriced": 20,
-  "pairsFresh": 8,
-  "pairsFromPromoOnly": 8,
+  "pairsFresh": 4,
+  "pairsFromPromoOnly": 3,
   "storesPriced": {
    "tesco": 0,
    "lidl": 20,
@@ -80,31 +82,31 @@
    "terno": 0,
    "fresh": 0
   },
-  "deals": 8,
+  "deals": 4,
   "dealsCarried": 0,
   "stale": [
-   {
-    "ingredientId": "avokado",
-    "store": "lidl",
-    "czkPerKg": 5.8,
-    "lastSeen": "2026-11-22",
-    "ageDays": 21,
-    "reason": "not_matched_today"
-   },
    {
     "ingredientId": "banan",
     "store": "lidl",
     "czkPerKg": 1.0,
     "lastSeen": "2026-12-06",
-    "ageDays": 7,
+    "ageDays": 8,
     "reason": "not_matched_today"
    },
    {
-    "ingredientId": "croissant",
+    "ingredientId": "boruvky",
     "store": "lidl",
-    "czkPerKg": 5.1,
-    "lastSeen": "2026-11-22",
-    "ageDays": 21,
+    "czkPerKg": 15.1,
+    "lastSeen": "2026-12-13",
+    "ageDays": 1,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "brokolice_mrazena",
+    "store": "lidl",
+    "czkPerKg": 1.8,
+    "lastSeen": "2026-12-13",
+    "ageDays": 1,
     "reason": "not_matched_today"
    },
    {
@@ -112,7 +114,15 @@
     "store": "lidl",
     "czkPerKg": 1.9,
     "lastSeen": "2026-11-29",
-    "ageDays": 14,
+    "ageDays": 15,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "eidam",
+    "store": "lidl",
+    "czkPerKg": 5.4,
+    "lastSeen": "2026-12-13",
+    "ageDays": 1,
     "reason": "not_matched_today"
    },
    {
@@ -120,15 +130,7 @@
     "store": "lidl",
     "czkPerKg": 6.5,
     "lastSeen": "2026-12-06",
-    "ageDays": 7,
-    "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "kachna_cela",
-    "store": "lidl",
-    "czkPerKg": 3.0,
-    "lastSeen": "2026-11-22",
-    "ageDays": 21,
+    "ageDays": 8,
     "reason": "not_matched_today"
    },
    {
@@ -136,7 +138,7 @@
     "store": "lidl",
     "czkPerKg": 7.5,
     "lastSeen": "2026-12-06",
-    "ageDays": 7,
+    "ageDays": 8,
     "reason": "not_matched_today"
    },
    {
@@ -144,7 +146,7 @@
     "store": "lidl",
     "czkPerKg": 2.9,
     "lastSeen": "2026-11-29",
-    "ageDays": 14,
+    "ageDays": 15,
     "reason": "not_matched_today"
    },
    {
@@ -152,7 +154,23 @@
     "store": "lidl",
     "czkPerKg": 2.6,
     "lastSeen": "2026-11-29",
-    "ageDays": 14,
+    "ageDays": 15,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "majoneza",
+    "store": "lidl",
+    "czkPerKg": 4.8,
+    "lastSeen": "2026-12-13",
+    "ageDays": 1,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "margarin",
+    "store": "lidl",
+    "czkPerKg": 3.2,
+    "lastSeen": "2026-12-13",
+    "ageDays": 1,
     "reason": "not_matched_today"
    },
    {
@@ -160,7 +178,15 @@
     "store": "lidl",
     "czkPerKg": 3.4,
     "lastSeen": "2026-11-29",
-    "ageDays": 14,
+    "ageDays": 15,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "rybi_file",
+    "store": "lidl",
+    "czkPerKg": 6.7,
+    "lastSeen": "2026-12-13",
+    "ageDays": 1,
     "reason": "not_matched_today"
    },
    {
@@ -168,7 +194,15 @@
     "store": "lidl",
     "czkPerKg": 4.0,
     "lastSeen": "2026-12-06",
-    "ageDays": 7,
+    "ageDays": 8,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "veprova_pecene",
+    "store": "lidl",
+    "czkPerKg": 3.0,
+    "lastSeen": "2026-12-13",
+    "ageDays": 1,
     "reason": "not_matched_today"
    },
    {
@@ -176,13 +210,28 @@
     "store": "lidl",
     "czkPerKg": 3.5,
     "lastSeen": "2026-11-29",
-    "ageDays": 14,
+    "ageDays": 15,
     "reason": "not_matched_today"
    }
   ],
-  "staleCount": 12,
-  "dropped": [],
-  "droppedCount": 0,
+  "staleCount": 16,
+  "dropped": [
+   {
+    "ingredientId": "avokado",
+    "store": "lidl",
+    "czkPerKg": 5.8,
+    "lastSeen": "2026-11-22",
+    "ageDays": 22
+   },
+   {
+    "ingredientId": "croissant",
+    "store": "lidl",
+    "czkPerKg": 5.1,
+    "lastSeen": "2026-11-22",
+    "ageDays": 22
+   }
+  ],
+  "droppedCount": 2,
   "storesMissing": [
    "tesco",
    "kaufland",
@@ -199,7 +248,7 @@
   "v": 2,
   "market": "sk",
   "currency": "EUR",
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "ingredients": 20,
   "pairs": 20,
   "perStore": {
@@ -211,38 +260,38 @@
    "terno": 0,
    "fresh": 0
   },
-  "deals": 8,
+  "deals": 4,
   "dealsPerStore": {
    "tesco": 0,
-   "lidl": 8,
+   "lidl": 4,
    "kaufland": 0,
    "billa": 0,
    "coopJednota": 0,
    "terno": 0,
    "fresh": 0
   },
-  "sizeBytes": 2603
+  "sizeBytes": 1955
  },
  "pricesV2Path": null,
  "fetch": {
   "v": 1,
   "market": "sk",
   "currency": "EUR",
-  "run": "2026-12-13T15:23:13+00:00",
-  "today": "2026-12-13",
+  "run": "2026-12-14T16:41:49+00:00",
+  "today": "2026-12-14",
   "sources": {
    "lidl_sk": {
     "source": "lidl_sk",
     "ok": true,
-    "count": 28,
+    "count": 17,
     "error": null,
     "stores": {
-     "lidl": 28
+     "lidl": 17
     },
     "requests": 2,
-    "elapsed_s": 2.0,
+    "elapsed_s": 1.3,
     "notes": [
-     "0 categories, 28 products"
+     "0 categories, 17 products"
     ],
     "tier": "primary",
     "market": "sk"
