@@ -1,33 +1,31 @@
 {
  "market": "sk",
  "currency": "EUR",
- "date": "2026-12-14",
- "generatedAt": "2026-12-14T16:42:40Z",
+ "date": "2026-12-15",
+ "generatedAt": "2026-12-15T21:06:56Z",
  "startedAt": null,
  "durationSec": null,
- "status": "warning",
+ "status": "ok",
  "ok": true,
- "warnings": [
-  "2 stale price(s) dropped (> 21 days)"
- ],
+ "warnings": [],
  "validation": {
   "ok": true,
   "errors": []
  },
  "offers": {
   "perSource": {
-   "lidl_sk": 17
+   "lidl_sk": 16
   },
-  "total": 17,
+  "total": 16,
   "path": "out/sk/offers.json"
  },
  "matching": {
   "path": "out/sk/matched.json",
-  "generated": "2026-12-14",
+  "generated": "2026-12-15",
   "matched": 5,
   "review": 6,
   "unmatched": 4,
-  "ignored": 2,
+  "ignored": 1,
   "byStatus": {
    "matched": 5
   },
@@ -48,7 +46,7 @@
    "matched": 5,
    "review": 6,
    "unmatched": 4,
-   "ignored": 2
+   "ignored": 1
   }
  },
  "build": {
@@ -58,8 +56,8 @@
   "catalogPath": "catalog/ingredients.json",
   "catalogSize": 1191,
   "skipped": {},
-  "previousUpdated": "2026-12-13",
-  "today": "2026-12-14",
+  "previousUpdated": "2026-12-14",
+  "today": "2026-12-15",
   "rows": 5,
   "rowsPerStore": {
    "lidl": 5
@@ -90,7 +88,7 @@
     "store": "lidl",
     "czkPerKg": 1.0,
     "lastSeen": "2026-12-06",
-    "ageDays": 8,
+    "ageDays": 9,
     "reason": "not_matched_today"
    },
    {
@@ -98,7 +96,7 @@
     "store": "lidl",
     "czkPerKg": 15.1,
     "lastSeen": "2026-12-13",
-    "ageDays": 1,
+    "ageDays": 2,
     "reason": "not_matched_today"
    },
    {
@@ -106,7 +104,7 @@
     "store": "lidl",
     "czkPerKg": 1.8,
     "lastSeen": "2026-12-13",
-    "ageDays": 1,
+    "ageDays": 2,
     "reason": "not_matched_today"
    },
    {
@@ -114,7 +112,7 @@
     "store": "lidl",
     "czkPerKg": 1.9,
     "lastSeen": "2026-11-29",
-    "ageDays": 15,
+    "ageDays": 16,
     "reason": "not_matched_today"
    },
    {
@@ -122,7 +120,7 @@
     "store": "lidl",
     "czkPerKg": 5.4,
     "lastSeen": "2026-12-13",
-    "ageDays": 1,
+    "ageDays": 2,
     "reason": "not_matched_today"
    },
    {
@@ -130,7 +128,7 @@
     "store": "lidl",
     "czkPerKg": 6.5,
     "lastSeen": "2026-12-06",
-    "ageDays": 8,
+    "ageDays": 9,
     "reason": "not_matched_today"
    },
    {
@@ -138,7 +136,7 @@
     "store": "lidl",
     "czkPerKg": 7.5,
     "lastSeen": "2026-12-06",
-    "ageDays": 8,
+    "ageDays": 9,
     "reason": "not_matched_today"
    },
    {
@@ -146,7 +144,7 @@
     "store": "lidl",
     "czkPerKg": 2.9,
     "lastSeen": "2026-11-29",
-    "ageDays": 15,
+    "ageDays": 16,
     "reason": "not_matched_today"
    },
    {
@@ -154,7 +152,7 @@
     "store": "lidl",
     "czkPerKg": 2.6,
     "lastSeen": "2026-11-29",
-    "ageDays": 15,
+    "ageDays": 16,
     "reason": "not_matched_today"
    },
    {
@@ -162,7 +160,7 @@
     "store": "lidl",
     "czkPerKg": 4.8,
     "lastSeen": "2026-12-13",
-    "ageDays": 1,
+    "ageDays": 2,
     "reason": "not_matched_today"
    },
    {
@@ -170,7 +168,7 @@
     "store": "lidl",
     "czkPerKg": 3.2,
     "lastSeen": "2026-12-13",
-    "ageDays": 1,
+    "ageDays": 2,
     "reason": "not_matched_today"
    },
    {
@@ -178,7 +176,7 @@
     "store": "lidl",
     "czkPerKg": 3.4,
     "lastSeen": "2026-11-29",
-    "ageDays": 15,
+    "ageDays": 16,
     "reason": "not_matched_today"
    },
    {
@@ -186,7 +184,7 @@
     "store": "lidl",
     "czkPerKg": 6.7,
     "lastSeen": "2026-12-13",
-    "ageDays": 1,
+    "ageDays": 2,
     "reason": "not_matched_today"
    },
    {
@@ -194,7 +192,7 @@
     "store": "lidl",
     "czkPerKg": 4.0,
     "lastSeen": "2026-12-06",
-    "ageDays": 8,
+    "ageDays": 9,
     "reason": "not_matched_today"
    },
    {
@@ -202,7 +200,7 @@
     "store": "lidl",
     "czkPerKg": 3.0,
     "lastSeen": "2026-12-13",
-    "ageDays": 1,
+    "ageDays": 2,
     "reason": "not_matched_today"
    },
    {
@@ -210,28 +208,13 @@
     "store": "lidl",
     "czkPerKg": 3.5,
     "lastSeen": "2026-11-29",
-    "ageDays": 15,
+    "ageDays": 16,
     "reason": "not_matched_today"
    }
   ],
   "staleCount": 16,
-  "dropped": [
-   {
-    "ingredientId": "avokado",
-    "store": "lidl",
-    "czkPerKg": 5.8,
-    "lastSeen": "2026-11-22",
-    "ageDays": 22
-   },
-   {
-    "ingredientId": "croissant",
-    "store": "lidl",
-    "czkPerKg": 5.1,
-    "lastSeen": "2026-11-22",
-    "ageDays": 22
-   }
-  ],
-  "droppedCount": 2,
+  "dropped": [],
+  "droppedCount": 0,
   "storesMissing": [
    "tesco",
    "kaufland",
@@ -248,7 +231,7 @@
   "v": 2,
   "market": "sk",
   "currency": "EUR",
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "ingredients": 20,
   "pairs": 20,
   "perStore": {
@@ -277,21 +260,21 @@
   "v": 1,
   "market": "sk",
   "currency": "EUR",
-  "run": "2026-12-14T16:41:49+00:00",
-  "today": "2026-12-14",
+  "run": "2026-12-15T21:06:08+00:00",
+  "today": "2026-12-15",
   "sources": {
    "lidl_sk": {
     "source": "lidl_sk",
     "ok": true,
-    "count": 17,
+    "count": 16,
     "error": null,
     "stores": {
-     "lidl": 17
+     "lidl": 16
     },
     "requests": 2,
-    "elapsed_s": 1.3,
+    "elapsed_s": 1.9,
     "notes": [
-     "0 categories, 17 products"
+     "0 categories, 16 products"
     ],
     "tier": "primary",
     "market": "sk"
