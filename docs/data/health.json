@@ -1,39 +1,37 @@
 {
  "market": "cz",
  "currency": "CZK",
- "date": "2026-12-15",
- "generatedAt": "2026-12-15T21:06:56Z",
- "status": "ok",
+ "date": "2026-12-16",
+ "generatedAt": "2026-12-16T13:05:50Z",
+ "status": "warning",
  "ok": true,
  "run": {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "startedAt": null,
-  "finishedAt": "2026-12-15T21:06:56Z",
+  "finishedAt": "2026-12-16T13:05:50Z",
   "durationSec": null,
-  "offers": 5034,
-  "deals": 1264,
-  "priced": 282,
-  "matched": 1841,
-  "review": 890,
-  "unmatched": 1407,
+  "offers": 2466,
+  "deals": 409,
+  "priced": 280,
+  "matched": 377,
+  "review": 537,
+  "unmatched": 952,
   "ok": true
  },
- "lastSuccessfulRun": "2026-12-15",
- "pricesUpdated": "2026-12-15",
+ "lastSuccessfulRun": "2026-12-16",
+ "pricesUpdated": "2026-12-16",
  "sources": {
   "albert-text": {
    "label": "albert-text",
    "ok": true,
    "skipped": false,
-   "items": 1621,
-   "matched": 275,
-   "requests": 7,
-   "durationSec": 7.0,
+   "items": 787,
+   "matched": 134,
+   "requests": 5,
+   "durationSec": 4.9,
    "error": null,
    "robots": null,
    "notes": [
-    "Albert - 50HM_akcni_letak (2026-12-09..2026-12-15): 32 spreads, 465 offers",
-    "Albert - 50SM_akcni_letak (2026-12-09..2026-12-15): 26 spreads, 369 offers",
     "Albert - 51HM_akcni_letak (2026-12-16..2026-12-20): 28 spreads, 430 offers",
     "Albert - 51SM_akcni_letak (2026-12-16..2026-12-20): 24 spreads, 357 offers"
    ],
@@ -44,15 +42,13 @@
    "label": "billa-text",
    "ok": true,
    "skipped": false,
-   "items": 715,
-   "matched": 153,
-   "requests": 7,
-   "durationSec": 6.3,
+   "items": 341,
+   "matched": 75,
+   "requests": 5,
+   "durationSec": 4.1,
    "error": null,
    "robots": null,
    "notes": [
-    "velky-letak-9-12-15-12-2026: 21 spreads, 316 offers",
-    "maly-letak-9-12-15-12-2026: 6 spreads, 58 offers",
     "velky-letak-16-12-24-12-2026: 23 spreads, 298 offers",
     "maly-letak-16-12-24-12-2026: 6 spreads, 43 offers"
    ],
@@ -63,14 +59,14 @@
    "label": "globus",
    "ok": true,
    "skipped": false,
-   "items": 1277,
-   "matched": 129,
-   "requests": 14,
-   "durationSec": 34.6,
+   "items": 1246,
+   "matched": 121,
+   "requests": 13,
+   "durationSec": 93.4,
    "error": null,
    "robots": null,
    "notes": [
-    "house 4005: totalCount=1266, offers=1277"
+    "house 4005: totalCount=1198, offers=1246"
    ],
    "tier": "primary",
    "fetchedAt": null
@@ -82,14 +78,11 @@
    "items": 0,
    "matched": null,
    "requests": 2,
-   "durationSec": 2.1,
+   "durationSec": 1.6,
    "error": null,
    "robots": null,
    "notes": [
-    "09.12.2026 - 15.12.2026: 2026-12-09..2026-12-15",
     "16.12.2026 - 20.12.2026: 2026-12-16..2026-12-20",
-    "14.12.2026 - 15.12.2026: 2026-12-14..2026-12-15",
-    "09.12.2026 - 15.12.2026: 2026-12-09..2026-12-15",
     "16.12.2026 - 20.12.2026: 2026-12-16..2026-12-20",
     "25.11.2026 - 24.12.2026: 2026-11-25..2026-12-24",
     "metadata only - Kaufland prices come from the kupi provider"
@@ -99,16 +92,16 @@
   },
   "kupi": {
    "label": "kupi",
-   "ok": true,
+   "ok": false,
    "skipped": false,
-   "items": 1305,
-   "matched": 1232,
-   "requests": 171,
-   "durationSec": 185.8,
-   "error": null,
+   "items": 0,
+   "matched": null,
+   "requests": 2,
+   "durationSec": 1.0,
+   "error": "blocked: HTTP 403 bot protection (cloudflare) for https://www.kupi.cz/hledej?f=m%C3%A1slo",
    "robots": null,
    "notes": [
-    "170 terms, 0 failed, 1305 offers"
+    "stopped at term maslo: blocked/robots"
    ],
    "tier": "fallback",
    "fetchedAt": null
@@ -117,14 +110,14 @@
    "label": "lidl",
    "ok": true,
    "skipped": false,
-   "items": 63,
-   "matched": 31,
-   "requests": 13,
-   "durationSec": 12.8,
+   "items": 71,
+   "matched": 39,
+   "requests": 14,
+   "durationSec": 13.5,
    "error": null,
    "robots": null,
    "notes": [
-    "14 categories, 63 products"
+    "15 categories, 71 products"
    ],
    "tier": "primary",
    "fetchedAt": null
@@ -133,14 +126,14 @@
    "label": "penny",
    "ok": true,
    "skipped": false,
-   "items": 53,
-   "matched": 21,
+   "items": 21,
+   "matched": 8,
    "requests": 2,
-   "durationSec": 1.5,
+   "durationSec": 1.2,
    "error": null,
    "robots": null,
    "notes": [
-    "total=46, offers=53"
+    "total=21, offers=21"
    ],
    "tier": "primary",
    "fetchedAt": null
@@ -148,99 +141,69 @@
  },
  "perStore": {
   "albert": {
-   "priced": 197,
-   "deals": 299,
-   "rowsToday": 551,
+   "priced": 182,
+   "deals": 84,
+   "rowsToday": 134,
    "missingToday": false,
    "notFetched": false
   },
   "lidl": {
-   "priced": 119,
-   "deals": 96,
-   "rowsToday": 104,
+   "priced": 115,
+   "deals": 39,
+   "rowsToday": 39,
    "missingToday": false,
    "notFetched": false
   },
   "kaufland": {
-   "priced": 118,
-   "deals": 146,
-   "rowsToday": 173,
-   "missingToday": false,
+   "priced": 111,
+   "deals": 74,
+   "rowsToday": 0,
+   "missingToday": true,
    "notFetched": false
   },
   "tesco": {
-   "priced": 97,
-   "deals": 122,
-   "rowsToday": 138,
-   "missingToday": false,
+   "priced": 92,
+   "deals": 87,
+   "rowsToday": 0,
+   "missingToday": true,
    "notFetched": false
   },
   "billa": {
-   "priced": 171,
-   "deals": 268,
-   "rowsToday": 400,
+   "priced": 169,
+   "deals": 57,
+   "rowsToday": 75,
    "missingToday": false,
    "notFetched": false
   },
   "penny": {
-   "priced": 127,
-   "deals": 161,
-   "rowsToday": 194,
+   "priced": 121,
+   "deals": 8,
+   "rowsToday": 8,
    "missingToday": false,
    "notFetched": false
   },
   "globus": {
-   "priced": 155,
-   "deals": 172,
-   "rowsToday": 281,
+   "priced": 145,
+   "deals": 60,
+   "rowsToday": 121,
    "missingToday": false,
    "notFetched": false
   }
  },
  "notFetched": [],
- "stale": 444,
- "dropped": 0,
- "warnings": [],
+ "stale": 733,
+ "dropped": 72,
+ "warnings": [
+  "store 'kaufland' had no matched rows today (carry-forward only)",
+  "store 'tesco' had no matched rows today (carry-forward only)",
+  "source 'kupi' failed: blocked: HTTP 403 bot protection (cloudflare) for https://www.kupi.cz/hledej?f=m%C3%A1slo",
+  "72 stale price(s) dropped (> 21 days)"
+ ],
  "validation": {
   "ok": true,
   "errors": []
  },
  "recentRuns": [
-  {
-   "date": "2026-12-01",
-   "market": "cz",
-   "generatedAt": "2026-12-01T18:28:39Z",
-   "durationSec": null,
-   "status": "warning",
-   "ok": true,
-   "offers": 5462,
-   "perSource": {
-    "albert-text": 1883,
-    "billa-text": 664,
-    "globus": 1416,
-    "kupi": 1373,
-    "lidl": 55,
-    "penny": 71
-   },
-   "matched": 1873,
-   "review": 918,
-   "unmatched": 1550,
-   "deals": 1257,
-   "priced": 291,
-   "pairsPriced": 953,
-   "perStore": {
-    "albert": 192,
-    "lidl": 128,
-    "kaufland": 111,
-    "tesco": 92,
-    "billa": 150,
-    "penny": 116,
-    "globus": 164
-   },
-   "stale": 435,
-   "dropped": 62,
-   "warnings": 1
-  },
   {
    "date": "2026-12-03",
    "market": "cz",
@@ -689,6 +652,40 @@
    "stale": 444,
    "dropped": 0,
    "warnings": 0
+  },
+  {
+   "date": "2026-12-16",
+   "market": "cz",
+   "generatedAt": "2026-12-16T13:05:50Z",
+   "durationSec": null,
+   "status": "warning",
+   "ok": true,
+   "offers": 2466,
+   "perSource": {
+    "albert-text": 787,
+    "billa-text": 341,
+    "globus": 1246,
+    "lidl": 71,
+    "penny": 21
+   },
+   "matched": 377,
+   "review": 537,
+   "unmatched": 952,
+   "deals": 409,
+   "priced": 280,
+   "pairsPriced": 935,
+   "perStore": {
+    "albert": 182,
+    "lidl": 115,
+    "kaufland": 111,
+    "tesco": 92,
+    "billa": 169,
+    "penny": 121,
+    "globus": 145
+   },
+   "stale": 733,
+   "dropped": 72,
+   "warnings": 4
   }
  ]
 }

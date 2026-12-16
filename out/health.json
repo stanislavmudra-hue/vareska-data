@@ -2,21 +2,21 @@
  "v": 1,
  "market": "cz",
  "currency": "CZK",
- "run": "2026-12-15T21:01:58+00:00",
- "today": "2026-12-15",
+ "run": "2026-12-16T13:03:04+00:00",
+ "today": "2026-12-16",
  "sources": {
   "globus": {
    "source": "globus",
    "ok": true,
-   "count": 1277,
+   "count": 1246,
    "error": null,
    "stores": {
-    "globus": 1277
+    "globus": 1246
    },
-   "requests": 14,
-   "elapsed_s": 34.6,
+   "requests": 13,
+   "elapsed_s": 93.4,
    "notes": [
-    "house 4005: totalCount=1266, offers=1277"
+    "house 4005: totalCount=1198, offers=1246"
    ],
    "tier": "primary",
    "market": "cz"
@@ -24,15 +24,15 @@
   "lidl": {
    "source": "lidl",
    "ok": true,
-   "count": 63,
+   "count": 71,
    "error": null,
    "stores": {
-    "lidl": 63
+    "lidl": 71
    },
-   "requests": 13,
-   "elapsed_s": 12.8,
+   "requests": 14,
+   "elapsed_s": 13.5,
    "notes": [
-    "14 categories, 63 products"
+    "15 categories, 71 products"
    ],
    "tier": "primary",
    "market": "cz"
@@ -40,15 +40,15 @@
   "penny": {
    "source": "penny",
    "ok": true,
-   "count": 53,
+   "count": 21,
    "error": null,
    "stores": {
-    "penny": 53
+    "penny": 21
    },
    "requests": 2,
-   "elapsed_s": 1.5,
+   "elapsed_s": 1.2,
    "notes": [
-    "total=46, offers=53"
+    "total=21, offers=21"
    ],
    "tier": "primary",
    "market": "cz"
@@ -56,16 +56,14 @@
   "albert": {
    "source": "albert",
    "ok": true,
-   "count": 1621,
+   "count": 787,
    "error": null,
    "stores": {
-    "albert": 1621
+    "albert": 787
    },
-   "requests": 7,
-   "elapsed_s": 7.0,
+   "requests": 5,
+   "elapsed_s": 4.9,
    "notes": [
-    "Albert - 50HM_akcni_letak (2026-12-09..2026-12-15): 32 spreads, 465 offers",
-    "Albert - 50SM_akcni_letak (2026-12-09..2026-12-15): 26 spreads, 369 offers",
     "Albert - 51HM_akcni_letak (2026-12-16..2026-12-20): 28 spreads, 430 offers",
     "Albert - 51SM_akcni_letak (2026-12-16..2026-12-20): 24 spreads, 357 offers"
    ],
@@ -75,16 +73,14 @@
   "billa": {
    "source": "billa",
    "ok": true,
-   "count": 715,
+   "count": 341,
    "error": null,
    "stores": {
-    "billa": 715
+    "billa": 341
    },
-   "requests": 7,
-   "elapsed_s": 6.3,
+   "requests": 5,
+   "elapsed_s": 4.1,
    "notes": [
-    "velky-letak-9-12-15-12-2026: 21 spreads, 316 offers",
-    "maly-letak-9-12-15-12-2026: 6 spreads, 58 offers",
     "velky-letak-16-12-24-12-2026: 23 spreads, 298 offers",
     "maly-letak-16-12-24-12-2026: 6 spreads, 43 offers"
    ],
@@ -98,26 +94,14 @@
    "error": null,
    "stores": {},
    "requests": 2,
-   "elapsed_s": 2.1,
+   "elapsed_s": 1.6,
    "notes": [
-    "09.12.2026 - 15.12.2026: 2026-12-09..2026-12-15",
     "16.12.2026 - 20.12.2026: 2026-12-16..2026-12-20",
-    "14.12.2026 - 15.12.2026: 2026-12-14..2026-12-15",
-    "09.12.2026 - 15.12.2026: 2026-12-09..2026-12-15",
     "16.12.2026 - 20.12.2026: 2026-12-16..2026-12-20",
     "25.11.2026 - 24.12.2026: 2026-11-25..2026-12-24",
     "metadata only - Kaufland prices come from the kupi provider"
    ],
    "periods": [
-    {
-     "name": "Kaufland",
-     "title": "09.12.2026 - 15.12.2026",
-     "offer_from": "2026-12-09",
-     "offer_to": "2026-12-15",
-     "published": "2026-12-06",
-     "pdf": "https://assets.leaflets.schwarz/leaflets/pdfs/01a232da-6258-754c-8a17-c00e3aeba77b/Kaufland-09-12-2026-15-12-2026-00.pdf",
-     "subcategory": "KDZ"
-    },
     {
      "name": "Kaufland",
      "title": "16.12.2026 - 20.12.2026",
@@ -126,24 +110,6 @@
      "published": "2026-12-13",
      "pdf": "https://assets.leaflets.schwarz/leaflets/pdfs/01a25265-5562-795c-b784-55185a71350d/Kaufland-16-12-2026-20-12-2026-00.pdf",
      "subcategory": "KDZ"
-    },
-    {
-     "name": "Kaufland",
-     "title": "14.12.2026 - 15.12.2026",
-     "offer_from": "2026-12-14",
-     "offer_to": "2026-12-15",
-     "published": "2026-12-11",
-     "pdf": "https://assets.leaflets.schwarz/leaflets/pdfs/01a23740-a728-7569-827f-18a79fd99b94/Kaufland-14-12-2026-15-12-2026-00.pdf",
-     "subcategory": "Leaflet1"
-    },
-    {
-     "name": "Kaufland",
-     "title": "09.12.2026 - 15.12.2026",
-     "offer_from": "2026-12-09",
-     "offer_to": "2026-12-15",
-     "published": "2026-12-06",
-     "pdf": "https://assets.leaflets.schwarz/leaflets/pdfs/01a24216-8a09-7c63-bb42-8890106e561e/Kaufland-09-12-2026-15-12-2026-00.pdf",
-     "subcategory": "Hyper1"
     },
     {
      "name": "Kaufland",
@@ -169,22 +135,14 @@
   },
   "kupi": {
    "source": "kupi",
-   "ok": true,
-   "count": 1305,
-   "error": null,
-   "stores": {
-    "tesco": 148,
-    "billa": 258,
-    "albert": 294,
-    "penny": 183,
-    "kaufland": 177,
-    "lidl": 81,
-    "globus": 164
-   },
-   "requests": 171,
-   "elapsed_s": 185.8,
+   "ok": false,
+   "count": 0,
+   "error": "blocked: HTTP 403 bot protection (cloudflare) for https://www.kupi.cz/hledej?f=m%C3%A1slo",
+   "stores": {},
+   "requests": 2,
+   "elapsed_s": 1.0,
    "notes": [
-    "170 terms, 0 failed, 1305 offers"
+    "stopped at term maslo: blocked/robots"
    ],
    "tier": "fallback",
    "market": "cz"
@@ -192,17 +150,17 @@
  },
  "hosts": {
   "www.globus.cz": {
-   "requests": 14,
+   "requests": 13,
    "statuses": {
-    "200": 14
+    "200": 13
    },
    "server": "cloudflare",
    "cf_mitigated": null
   },
   "www.lidl.cz": {
-   "requests": 13,
+   "requests": 14,
    "statuses": {
-    "200": 13
+    "200": 14
    },
    "server": "myracloud",
    "cf_mitigated": null
@@ -224,10 +182,10 @@
    "cf_mitigated": null
   },
   "letaky.albert.cz": {
-   "requests": 5,
+   "requests": 3,
    "statuses": {
     "404": 1,
-    "200": 4
+    "200": 2
    },
    "server": "Apache",
    "cf_mitigated": null
@@ -241,10 +199,10 @@
    "cf_mitigated": null
   },
   "view.publitas.com": {
-   "requests": 5,
+   "requests": 3,
    "statuses": {
     "404": 1,
-    "200": 4
+    "200": 2
    },
    "server": "nginx",
    "cf_mitigated": null
@@ -259,12 +217,12 @@
    "cf_mitigated": null
   },
   "www.kupi.cz": {
-   "requests": 171,
+   "requests": 2,
    "statuses": {
-    "200": 171
+    "403": 2
    },
    "server": "cloudflare",
-   "cf_mitigated": null
+   "cf_mitigated": "challenge"
   }
  },
  "robots": [
@@ -409,55 +367,14 @@
   },
   {
    "host": "www.kupi.cz",
-   "status": 200,
-   "error": null,
-   "rules": 148,
-   "disallow": [
-    "Disallow: /",
-    "Disallow: /",
-    "Disallow: /",
-    "Disallow: /welcome",
-    "Disallow: /404",
-    "Disallow: /login",
-    "Disallow: /popup/*",
-    "Disallow: /logging",
-    "Disallow: /get-locality-by-gps",
-    "Disallow: /nakupni-listek",
-    "Disallow: /get-mesto",
-    "Disallow: /get-slevy",
-    "Disallow: /get-letaky",
-    "Disallow: /get-akce",
-    "Disallow: /get-znacky",
-    "Disallow: /hlidani",
-    "Disallow: /uzivatel",
-    "Disallow: /oblibene",
-    "Disallow: /oblibene-kategorie",
-    "Disallow: /set-oblibene-letaky",
-    "Disallow: /send",
-    "Disallow: /kupici",
-    "Disallow: /objednavka",
-    "Disallow: /redir/*",
-    "Disallow: /nakup/*",
-    "Disallow: /mailing",
-    "Disallow: /redir.php",
-    "Disallow: /tipy",
-    "Disallow: /letak2/*",
-    "Disallow: /letak-dots/*",
-    "Disallow: /mailing/unsubscribe/*",
-    "Disallow: /magazin/pr-clanky",
-    "Disallow: /magazin/clanek-nahled/*",
-    "Disallow: /uzivatel/autorizace",
-    "Disallow: /prihlasit/facebook",
-    "Disallow: /oauth/*",
-    "Disallow: /odhlasit-se",
-    "Disallow: /prihlasit/facebook/overeni",
-    "Disallow: /prihlasit/facebook/potvrzeni-uctu",
-    "Disallow: /letak/nahled/*"
-   ],
+   "status": 403,
+   "error": "blocked: HTTP 403 bot protection (cloudflare) for https://www.kupi.cz/robots.txt",
+   "rules": 0,
+   "disallow": [],
    "crawl_delay": null
   }
  ],
  "notFetched": [],
- "requests_made": 216,
+ "requests_made": 43,
  "cache_hits": 0
 }
