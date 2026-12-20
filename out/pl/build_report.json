@@ -5,24 +5,24 @@
  "catalogPath": "catalog/ingredients.json",
  "catalogSize": 1191,
  "skipped": {},
- "previousUpdated": "2026-12-18",
- "today": "2026-12-19",
- "rows": 5,
+ "previousUpdated": "2026-12-19",
+ "today": "2026-12-20",
+ "rows": 8,
  "rowsPerStore": {
-  "lidl": 5
+  "lidl": 8
  },
  "rowsPerSource": {
-  "lidl_pl": 5
+  "lidl_pl": 8
  },
- "promoRows": 5,
+ "promoRows": 8,
  "clubRows": 0,
- "ingredientsPriced": 14,
- "pairsPriced": 14,
+ "ingredientsPriced": 12,
+ "pairsPriced": 12,
  "pairsFresh": 4,
  "pairsFromPromoOnly": 4,
  "storesPriced": {
   "biedronka": 0,
-  "lidl": 14,
+  "lidl": 12,
   "kaufland": 0,
   "auchan": 0,
   "carrefour": 0,
@@ -31,7 +31,7 @@
   "aldi": 0,
   "zabka": 0
  },
- "deals": 5,
+ "deals": 8,
  "dealsCarried": 0,
  "stale": [
   {
@@ -39,7 +39,7 @@
    "store": "lidl",
    "czkPerKg": 60.0,
    "lastSeen": "2026-12-16",
-   "ageDays": 3,
+   "ageDays": 4,
    "reason": "not_matched_today"
   },
   {
@@ -47,7 +47,7 @@
    "store": "lidl",
    "czkPerKg": 12.0,
    "lastSeen": "2026-12-09",
-   "ageDays": 10,
+   "ageDays": 11,
    "reason": "not_matched_today"
   },
   {
@@ -55,15 +55,7 @@
    "store": "lidl",
    "czkPerKg": 10.0,
    "lastSeen": "2026-12-06",
-   "ageDays": 13,
-   "reason": "not_matched_today"
-  },
-  {
-   "ingredientId": "kiwi",
-   "store": "lidl",
-   "czkPerKg": 33.2,
-   "lastSeen": "2026-11-28",
-   "ageDays": 21,
+   "ageDays": 14,
    "reason": "not_matched_today"
   },
   {
@@ -71,7 +63,7 @@
    "store": "lidl",
    "czkPerKg": 28.0,
    "lastSeen": "2026-12-05",
-   "ageDays": 14,
+   "ageDays": 15,
    "reason": "not_matched_today"
   },
   {
@@ -79,15 +71,7 @@
    "store": "lidl",
    "czkPerKg": 1.3,
    "lastSeen": "2026-12-06",
-   "ageDays": 13,
-   "reason": "not_matched_today"
-  },
-  {
-   "ingredientId": "salam_trvanlivy",
-   "store": "lidl",
-   "czkPerKg": 162.4,
-   "lastSeen": "2026-11-28",
-   "ageDays": 21,
+   "ageDays": 14,
    "reason": "not_matched_today"
   },
   {
@@ -95,7 +79,7 @@
    "store": "lidl",
    "czkPerKg": 7.0,
    "lastSeen": "2026-12-13",
-   "ageDays": 6,
+   "ageDays": 7,
    "reason": "not_matched_today"
   },
   {
@@ -103,7 +87,7 @@
    "store": "lidl",
    "czkPerKg": 16.0,
    "lastSeen": "2026-12-01",
-   "ageDays": 18,
+   "ageDays": 19,
    "reason": "not_matched_today"
   },
   {
@@ -111,13 +95,28 @@
    "store": "lidl",
    "czkPerKg": 16.9,
    "lastSeen": "2026-12-16",
-   "ageDays": 3,
+   "ageDays": 4,
    "reason": "not_matched_today"
   }
  ],
- "staleCount": 10,
- "dropped": [],
- "droppedCount": 0,
+ "staleCount": 8,
+ "dropped": [
+  {
+   "ingredientId": "kiwi",
+   "store": "lidl",
+   "czkPerKg": 33.2,
+   "lastSeen": "2026-11-28",
+   "ageDays": 22
+  },
+  {
+   "ingredientId": "salam_trvanlivy",
+   "store": "lidl",
+   "czkPerKg": 162.4,
+   "lastSeen": "2026-11-28",
+   "ageDays": 22
+  }
+ ],
+ "droppedCount": 2,
  "storesMissing": [
   "biedronka",
   "kaufland",

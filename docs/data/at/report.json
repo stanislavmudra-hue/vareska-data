@@ -1,31 +1,33 @@
 {
  "market": "at",
  "currency": "EUR",
- "date": "2026-12-19",
- "generatedAt": "2026-12-19T07:22:04Z",
+ "date": "2026-12-20",
+ "generatedAt": "2026-12-20T07:28:30Z",
  "startedAt": null,
  "durationSec": null,
- "status": "ok",
+ "status": "warning",
  "ok": true,
- "warnings": [],
+ "warnings": [
+  "6 stale price(s) dropped (> 21 days)"
+ ],
  "validation": {
   "ok": true,
   "errors": []
  },
  "offers": {
   "perSource": {
-   "lidl_at": 124
+   "lidl_at": 170
   },
-  "total": 124,
+  "total": 170,
   "path": "out/at/offers.json"
  },
  "matching": {
   "path": "out/at/matched.json",
-  "generated": "2026-12-19",
+  "generated": "2026-12-20",
   "matched": 13,
-  "review": 29,
-  "unmatched": 79,
-  "ignored": 3,
+  "review": 36,
+  "unmatched": 119,
+  "ignored": 2,
   "byStatus": {
    "matched": 13
   },
@@ -44,9 +46,9 @@
   "promoRows": 13,
   "mapperStats": {
    "matched": 13,
-   "review": 29,
-   "unmatched": 79,
-   "ignored": 3
+   "review": 36,
+   "unmatched": 119,
+   "ignored": 2
   }
  },
  "build": {
@@ -56,8 +58,8 @@
   "catalogPath": "catalog/ingredients.json",
   "catalogSize": 1191,
   "skipped": {},
-  "previousUpdated": "2026-12-18",
-  "today": "2026-12-19",
+  "previousUpdated": "2026-12-19",
+  "today": "2026-12-20",
   "rows": 13,
   "rowsPerStore": {
    "lidl": 13
@@ -67,44 +69,44 @@
   },
   "promoRows": 13,
   "clubRows": 0,
-  "ingredientsPriced": 27,
-  "pairsPriced": 27,
-  "pairsFresh": 7,
-  "pairsFromPromoOnly": 7,
+  "ingredientsPriced": 21,
+  "pairsPriced": 21,
+  "pairsFresh": 0,
+  "pairsFromPromoOnly": 0,
   "storesPriced": {
    "billa": 0,
    "spar": 0,
    "interspar": 0,
    "hofer": 0,
-   "lidl": 27,
+   "lidl": 21,
    "penny": 0,
    "mpreis": 0
   },
-  "deals": 12,
+  "deals": 13,
   "dealsCarried": 0,
   "stale": [
-   {
-    "ingredientId": "aperol",
-    "store": "lidl",
-    "czkPerKg": 12.4,
-    "lastSeen": "2026-11-28",
-    "ageDays": 21,
-    "reason": "not_matched_today"
-   },
    {
     "ingredientId": "arasidy",
     "store": "lidl",
     "czkPerKg": 3.5,
     "lastSeen": "2026-12-01",
-    "ageDays": 18,
+    "ageDays": 19,
     "reason": "not_matched_today"
    },
    {
-    "ingredientId": "campari",
+    "ingredientId": "avokado",
     "store": "lidl",
-    "czkPerKg": 14.3,
-    "lastSeen": "2026-11-28",
-    "ageDays": 21,
+    "czkPerKg": 3.4,
+    "lastSeen": "2026-12-19",
+    "ageDays": 1,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "boruvky",
+    "store": "lidl",
+    "czkPerKg": 11.9,
+    "lastSeen": "2026-12-19",
+    "ageDays": 1,
     "reason": "not_matched_today"
    },
    {
@@ -112,23 +114,15 @@
     "store": "lidl",
     "czkPerKg": 2.0,
     "lastSeen": "2026-12-09",
-    "ageDays": 10,
+    "ageDays": 11,
     "reason": "not_matched_today"
    },
    {
-    "ingredientId": "cuketa",
+    "ingredientId": "emental",
     "store": "lidl",
-    "czkPerKg": 1.4,
-    "lastSeen": "2026-11-28",
-    "ageDays": 21,
-    "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "granatove_jablko",
-    "store": "lidl",
-    "czkPerKg": 1.5,
-    "lastSeen": "2026-11-28",
-    "ageDays": 21,
+    "czkPerKg": 8.7,
+    "lastSeen": "2026-12-19",
+    "ageDays": 1,
     "reason": "not_matched_today"
    },
    {
@@ -136,7 +130,15 @@
     "store": "lidl",
     "czkPerKg": 38.8,
     "lastSeen": "2026-12-12",
-    "ageDays": 7,
+    "ageDays": 8,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "lici",
+    "store": "lidl",
+    "czkPerKg": 4.5,
+    "lastSeen": "2026-12-19",
+    "ageDays": 1,
     "reason": "not_matched_today"
    },
    {
@@ -144,7 +146,7 @@
     "store": "lidl",
     "czkPerKg": 20.0,
     "lastSeen": "2026-12-05",
-    "ageDays": 14,
+    "ageDays": 15,
     "reason": "not_matched_today"
    },
    {
@@ -152,7 +154,15 @@
     "store": "lidl",
     "czkPerKg": 10.0,
     "lastSeen": "2026-12-16",
-    "ageDays": 3,
+    "ageDays": 4,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "margarin",
+    "store": "lidl",
+    "czkPerKg": 5.0,
+    "lastSeen": "2026-12-19",
+    "ageDays": 1,
     "reason": "not_matched_today"
    },
    {
@@ -160,7 +170,7 @@
     "store": "lidl",
     "czkPerKg": 0.3,
     "lastSeen": "2026-12-16",
-    "ageDays": 3,
+    "ageDays": 4,
     "reason": "not_matched_today"
    },
    {
@@ -168,15 +178,7 @@
     "store": "lidl",
     "czkPerKg": 0.8,
     "lastSeen": "2026-12-01",
-    "ageDays": 18,
-    "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "olej_dynovy",
-    "store": "lidl",
-    "czkPerKg": 26.1,
-    "lastSeen": "2026-11-28",
-    "ageDays": 21,
+    "ageDays": 19,
     "reason": "not_matched_today"
    },
    {
@@ -184,7 +186,7 @@
     "store": "lidl",
     "czkPerKg": 13.0,
     "lastSeen": "2026-12-01",
-    "ageDays": 18,
+    "ageDays": 19,
     "reason": "not_matched_today"
    },
    {
@@ -192,7 +194,15 @@
     "store": "lidl",
     "czkPerKg": 1.1,
     "lastSeen": "2026-12-12",
-    "ageDays": 7,
+    "ageDays": 8,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "rybi_prsty",
+    "store": "lidl",
+    "czkPerKg": 6.5,
+    "lastSeen": "2026-12-19",
+    "ageDays": 1,
     "reason": "not_matched_today"
    },
    {
@@ -200,7 +210,7 @@
     "store": "lidl",
     "czkPerKg": 25.5,
     "lastSeen": "2026-12-16",
-    "ageDays": 3,
+    "ageDays": 4,
     "reason": "not_matched_today"
    },
    {
@@ -208,7 +218,7 @@
     "store": "lidl",
     "czkPerKg": 2.4,
     "lastSeen": "2026-12-05",
-    "ageDays": 14,
+    "ageDays": 15,
     "reason": "not_matched_today"
    },
    {
@@ -216,7 +226,7 @@
     "store": "lidl",
     "czkPerKg": 9.7,
     "lastSeen": "2026-12-12",
-    "ageDays": 7,
+    "ageDays": 8,
     "reason": "not_matched_today"
    },
    {
@@ -224,7 +234,15 @@
     "store": "lidl",
     "czkPerKg": 2.8,
     "lastSeen": "2026-12-01",
-    "ageDays": 18,
+    "ageDays": 19,
+    "reason": "not_matched_today"
+   },
+   {
+    "ingredientId": "syr_raclette",
+    "store": "lidl",
+    "czkPerKg": 12.6,
+    "lastSeen": "2026-12-19",
+    "ageDays": 1,
     "reason": "not_matched_today"
    },
    {
@@ -232,21 +250,56 @@
     "store": "lidl",
     "czkPerKg": 14.0,
     "lastSeen": "2026-12-12",
-    "ageDays": 7,
+    "ageDays": 8,
     "reason": "not_matched_today"
+   }
+  ],
+  "staleCount": 21,
+  "dropped": [
+   {
+    "ingredientId": "aperol",
+    "store": "lidl",
+    "czkPerKg": 12.4,
+    "lastSeen": "2026-11-28",
+    "ageDays": 22
+   },
+   {
+    "ingredientId": "campari",
+    "store": "lidl",
+    "czkPerKg": 14.3,
+    "lastSeen": "2026-11-28",
+    "ageDays": 22
+   },
+   {
+    "ingredientId": "cuketa",
+    "store": "lidl",
+    "czkPerKg": 1.4,
+    "lastSeen": "2026-11-28",
+    "ageDays": 22
+   },
+   {
+    "ingredientId": "granatove_jablko",
+    "store": "lidl",
+    "czkPerKg": 1.5,
+    "lastSeen": "2026-11-28",
+    "ageDays": 22
+   },
+   {
+    "ingredientId": "olej_dynovy",
+    "store": "lidl",
+    "czkPerKg": 26.1,
+    "lastSeen": "2026-11-28",
+    "ageDays": 22
    },
    {
     "ingredientId": "zeli_pekingske",
     "store": "lidl",
     "czkPerKg": 1.0,
     "lastSeen": "2026-11-28",
-    "ageDays": 21,
-    "reason": "not_matched_today"
+    "ageDays": 22
    }
   ],
-  "staleCount": 20,
-  "dropped": [],
-  "droppedCount": 0,
+  "droppedCount": 6,
   "storesMissing": [
    "billa",
    "spar",
@@ -263,50 +316,50 @@
   "v": 2,
   "market": "at",
   "currency": "EUR",
-  "updated": "2026-12-19",
-  "ingredients": 27,
-  "pairs": 27,
+  "updated": "2026-12-20",
+  "ingredients": 21,
+  "pairs": 21,
   "perStore": {
    "billa": 0,
    "spar": 0,
    "interspar": 0,
    "hofer": 0,
-   "lidl": 27,
+   "lidl": 21,
    "penny": 0,
    "mpreis": 0
   },
-  "deals": 12,
+  "deals": 13,
   "dealsPerStore": {
    "billa": 0,
    "spar": 0,
    "interspar": 0,
    "hofer": 0,
-   "lidl": 12,
+   "lidl": 13,
    "penny": 0,
    "mpreis": 0
   },
-  "sizeBytes": 3486
+  "sizeBytes": 3483
  },
  "pricesV2Path": null,
  "fetch": {
   "v": 1,
   "market": "at",
   "currency": "EUR",
-  "run": "2026-12-19T07:21:39+00:00",
-  "today": "2026-12-19",
+  "run": "2026-12-20T07:28:03+00:00",
+  "today": "2026-12-20",
   "sources": {
    "lidl_at": {
     "source": "lidl_at",
     "ok": true,
-    "count": 124,
+    "count": 170,
     "error": null,
     "stores": {
-     "lidl": 124
+     "lidl": 170
     },
-    "requests": 15,
-    "elapsed_s": 14.2,
+    "requests": 16,
+    "elapsed_s": 15.2,
     "notes": [
-     "15 categories, 124 products"
+     "16 categories, 170 products"
     ],
     "tier": "primary",
     "market": "at"
@@ -314,9 +367,9 @@
   },
   "hosts": {
    "www.lidl.at": {
-    "requests": 15,
+    "requests": 16,
     "statuses": {
-     "200": 15
+     "200": 16
     },
     "server": "myracloud",
     "cf_mitigated": null
@@ -353,7 +406,7 @@
    "penny",
    "mpreis"
   ],
-  "requests_made": 15,
+  "requests_made": 16,
   "cache_hits": 0
  },
  "fetchPath": "out/at/health.json",

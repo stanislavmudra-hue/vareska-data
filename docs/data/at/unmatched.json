@@ -1,46 +1,125 @@
 {
- "date": "2026-12-19",
+ "date": "2026-12-20",
  "review": [
   {
-   "ingredientId": "datle",
+   "ingredientId": "kukurice_klas",
    "store": "lidl",
    "source": "lidl_at",
-   "title": "DELUXE Datteln im Speckmantel",
-   "czkPerKg": 23.27,
-   "price": 3.49,
-   "validFrom": "2026-12-17",
-   "validTo": "2026-12-19",
+   "title": "Maiskölbchen",
+   "czkPerKg": 8.65,
+   "price": 1.99,
+   "validFrom": "2026-12-28",
+   "validTo": "2026-12-29",
+   "confidence": 0.84,
+   "status": "review",
+   "club": false,
+   "suggestions": [
+    {
+     "ingredientId": "kukurice_klas",
+     "score": 1.0,
+     "via": "Maiskolben",
+     "nameCs": "čerstvá kukuřice v klasu",
+     "name": "Maiskolben"
+    }
+   ],
+   "pack": "230 ml",
+   "url": "https://www.lidl.at/q/api/category/h/lebensmittelvorrat/h10096095?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
+   "promo": true
+  },
+  {
+   "ingredientId": "mozzarella",
+   "store": "lidl",
+   "source": "lidl_at",
+   "title": "ALPENGUT Mozzarella gerieben",
+   "czkPerKg": 7.23,
+   "price": 2.89,
+   "validFrom": "2026-12-28",
+   "validTo": "2026-12-29",
    "confidence": 0.839,
    "status": "review",
    "club": false,
    "suggestions": [
     {
-     "ingredientId": "datle",
+     "ingredientId": "mozzarella",
      "score": 0.839,
-     "via": "Datteln",
-     "nameCs": "datle",
-     "name": "Datteln"
+     "via": "Mozzarella",
+     "nameCs": "mozzarella",
+     "name": "Mozzarella"
+    }
+   ],
+   "pack": "400 g",
+   "url": "https://www.lidl.at/q/api/category/h/kaese-milchprodukte-eier/h10095761?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
+   "promo": true
+  },
+  {
+   "ingredientId": "kompot_ananasovy",
+   "store": "lidl",
+   "source": "lidl_at",
+   "title": "FRESHONA Ananas Scheiben",
+   "czkPerKg": 2.11,
+   "price": 1.79,
+   "originalPrice": 2.29,
+   "validFrom": "2026-12-28",
+   "validTo": "2026-12-29",
+   "confidence": 0.839,
+   "status": "review",
+   "club": false,
+   "suggestions": [
+    {
+     "ingredientId": "kompot_ananasovy",
+     "score": 0.839,
+     "via": "Ananas aus der Dose",
+     "nameCs": "ananasový kompot",
+     "name": "Ananas aus der Dose"
     },
     {
-     "ingredientId": "sirup_datlovy",
-     "score": 0.671,
-     "via": "Dattelsirup",
-     "nameCs": "datlový sirup",
-     "name": "Dattelsirup"
-    },
-    {
-     "ingredientId": "rajcata_datlova",
-     "score": 0.336,
-     "via": "Datteltomaten",
-     "nameCs": "datlová rajčata",
-     "name": "Datteltomaten",
+     "ingredientId": "ananas",
+     "score": 0.713,
+     "via": "Ananas",
+     "nameCs": "ananas",
+     "name": "Ananas",
      "reasons": [
-      "hint-category:vegetable"
+      "ambiguous:kompot_ananasovy"
+     ]
+    },
+    {
+     "ingredientId": "ananasovy_dzus",
+     "score": 0.336,
+     "via": "Ananassaft",
+     "nameCs": "ananasový džus",
+     "name": "Ananassaft",
+     "reasons": [
+      "hint-category:beverage"
      ]
     }
    ],
-   "pack": "150 g",
+   "pack": "850 ml",
    "url": "https://www.lidl.at/q/api/category/c/essen-trinken/s10068374?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
+   "promo": true
+  },
+  {
+   "ingredientId": "veprova_panenka",
+   "store": "lidl",
+   "source": "lidl_at",
+   "title": "Frische Schweinefilets im Doppelpack",
+   "czkPerKg": 9.99,
+   "price": 9.99,
+   "validFrom": "2026-12-28",
+   "validTo": "2026-12-29",
+   "confidence": 0.839,
+   "status": "review",
+   "club": false,
+   "suggestions": [
+    {
+     "ingredientId": "veprova_panenka",
+     "score": 0.839,
+     "via": "Schweinefilet",
+     "nameCs": "vepřová panenka",
+     "name": "Schweinefilet"
+    }
+   ],
+   "pack": "1 kg",
+   "url": "https://www.lidl.at/q/api/category/h/fleisch-gefluegel/h10095752?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
    "promo": true
   },
   {
@@ -69,28 +148,35 @@
    "promo": true
   },
   {
-   "ingredientId": "listove_teste",
+   "ingredientId": "olej_repkovy",
    "store": "lidl",
    "source": "lidl_at",
-   "title": "CHEF SELECT 100 Mini Blätterteighäppchen",
-   "czkPerKg": 6.58,
-   "price": 5.99,
-   "validFrom": "2026-12-17",
-   "validTo": "2026-12-19",
-   "confidence": 0.8,
+   "title": "Rapsöl mit Buttergeschmack",
+   "czkPerKg": 6.5,
+   "price": 2.99,
+   "validFrom": "2026-12-23",
+   "validTo": "2026-12-24",
+   "confidence": 0.839,
    "status": "review",
    "club": false,
    "suggestions": [
     {
-     "ingredientId": "listove_teste",
-     "score": 0.8,
-     "via": "Blätterteig",
-     "nameCs": "listové těsto",
-     "name": "Blätterteig"
+     "ingredientId": "olej_repkovy",
+     "score": 0.839,
+     "via": "Rapsöl",
+     "nameCs": "řepkový olej",
+     "name": "Rapsöl"
+    },
+    {
+     "ingredientId": "maslo",
+     "score": 0.624,
+     "via": "Butter",
+     "nameCs": "máslo",
+     "name": "Butter"
     }
    ],
-   "pack": "910 g",
-   "url": "https://www.lidl.at/q/api/category/h/tiefkuehlkost-gefrorene-lebensmittel/h10071049?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
+   "pack": "500 ml",
+   "url": "https://www.lidl.at/q/api/category/h/oele-gewuerze-saucen/h10096110?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
    "promo": true
   },
   {
@@ -191,31 +277,6 @@
    "promo": true
   },
   {
-   "ingredientId": "sumec",
-   "store": "lidl",
-   "source": "lidl_at",
-   "title": "Welsfilet",
-   "czkPerKg": 46.6,
-   "price": 6.99,
-   "validFrom": "2026-12-17",
-   "validTo": "2026-12-19",
-   "confidence": 0.8,
-   "status": "review",
-   "club": false,
-   "suggestions": [
-    {
-     "ingredientId": "sumec",
-     "score": 0.8,
-     "via": "Wels",
-     "nameCs": "sumec",
-     "name": "Wels"
-    }
-   ],
-   "pack": "150 g",
-   "url": "https://www.lidl.at/q/api/category/h/fisch-meeresfruechte/h10071050?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
-   "promo": true
-  },
-  {
    "ingredientId": "cedar",
    "store": "lidl",
    "source": "lidl_at",
@@ -245,10 +306,10 @@
    "store": "lidl",
    "source": "lidl_at",
    "title": "DELUXE Schottischer Räucherlachs",
-   "czkPerKg": 24.97,
-   "price": 7.99,
-   "validFrom": "2026-12-17",
-   "validTo": "2026-12-19",
+   "czkPerKg": 21.84,
+   "price": 6.99,
+   "validFrom": "2026-12-28",
+   "validTo": "2026-12-29",
    "confidence": 0.78,
    "status": "review",
    "club": false,
@@ -262,7 +323,7 @@
     }
    ],
    "pack": "320 g",
-   "url": "https://www.lidl.at/q/api/category/c/essen-trinken/s10068374?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
+   "url": "https://www.lidl.at/q/api/category/h/fisch-meeresfruechte/h10071050?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
    "promo": true
   },
   {
@@ -301,7 +362,7 @@
     }
    ],
    "pack": "250 g",
-   "url": "https://www.lidl.at/q/api/category/c/essen-trinken/s10068374?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
+   "url": "https://www.lidl.at/q/api/category/h/suessigkeiten-snacks/h10096205?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
    "promo": true
   },
   {
@@ -330,64 +391,67 @@
    "promo": true
   },
   {
-   "ingredientId": "hruska",
+   "ingredientId": "pivo_lezak",
    "store": "lidl",
    "source": "lidl_at",
-   "title": "Nashi-Birne",
-   "czkPerKg": 2.72,
-   "price": 0.49,
-   "originalPrice": 0.99,
-   "validFrom": "2026-12-17",
-   "validTo": "2026-12-19",
+   "title": "HEINEKEN Lagerbier",
+   "czkPerKg": 2.5,
+   "price": 9.99,
+   "validFrom": "2026-12-23",
+   "validTo": "2026-12-24",
    "confidence": 0.78,
    "status": "review",
    "club": false,
    "suggestions": [
     {
-     "ingredientId": "hruska",
+     "ingredientId": "pivo_lezak",
      "score": 0.78,
-     "via": "Birne",
-     "nameCs": "hruška",
-     "name": "Birne"
-    },
-    {
-     "ingredientId": "dzus_hruskovy",
-     "score": 0.312,
-     "via": "Birnensaft",
-     "nameCs": "hruškový džus",
-     "name": "Birnensaft",
+     "via": "Lagerbier",
+     "nameCs": "pivo ležák",
+     "name": "Lagerbier",
      "reasons": [
-      "hint-category:beverage"
+      "sibling:chosen"
      ]
     }
    ],
-   "pack": "1 ks",
-   "url": "https://www.lidl.at/q/api/category/c/essen-trinken/s10068374?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
+   "pack": "3.96 l",
+   "url": "https://www.lidl.at/q/api/category/h/wein-bier-spirituosen/h10096268?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
    "promo": true
   },
   {
-   "ingredientId": "croissant",
+   "ingredientId": "vinna_klobasa",
    "store": "lidl",
    "source": "lidl_at",
-   "title": "Nutella Croissants",
-   "czkPerKg": 11.74,
-   "price": 3.99,
-   "validFrom": "2026-12-17",
-   "validTo": "2026-12-19",
+   "title": "Salzburger Bratwurst",
+   "czkPerKg": 7.48,
+   "price": 2.99,
+   "originalPrice": 3.99,
+   "validFrom": "2026-12-23",
+   "validTo": "2026-12-24",
    "confidence": 0.78,
    "status": "review",
    "club": false,
    "suggestions": [
     {
-     "ingredientId": "croissant",
+     "ingredientId": "vinna_klobasa",
      "score": 0.78,
-     "via": "Croissant",
-     "nameCs": "croissant",
-     "name": "Croissant"
+     "via": "Bratwurst",
+     "nameCs": "vinná klobása",
+     "name": "Bratwurst"
+    },
+    {
+     "ingredientId": "sul",
+     "score": 0.336,
+     "via": "Salz",
+     "nameCs": "sůl",
+     "name": "Salz",
+     "reasons": [
+      "hint-category:condiment"
+     ]
     }
    ],
-   "pack": "340 g",
-   "url": "https://www.lidl.at/q/api/category/h/backwaren/h10096086?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
+   "pack": "400 g",
+   "url": "https://www.lidl.at/q/api/category/h/fleisch-gefluegel/h10095752?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
    "promo": true
   },
   {
@@ -413,31 +477,6 @@
    ],
    "pack": "300 g",
    "url": "https://www.lidl.at/q/api/category/h/kaese-milchprodukte-eier/h10095761?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
-   "promo": true
-  },
-  {
-   "ingredientId": "veprova_panenka",
-   "store": "lidl",
-   "source": "lidl_at",
-   "title": "Schweinefilet flüssig gewürzt",
-   "czkPerKg": 9.07,
-   "price": 4.99,
-   "validFrom": "2026-12-17",
-   "validTo": "2026-12-19",
-   "confidence": 0.767,
-   "status": "review",
-   "club": false,
-   "suggestions": [
-    {
-     "ingredientId": "veprova_panenka",
-     "score": 0.767,
-     "via": "Schweinefilet",
-     "nameCs": "vepřová panenka",
-     "name": "Schweinefilet"
-    }
-   ],
-   "pack": "550 g",
-   "url": "https://www.lidl.at/q/api/category/h/fleisch-gefluegel/h10095752?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
    "promo": true
   },
   {
@@ -476,6 +515,64 @@
    "promo": true
   },
   {
+   "ingredientId": "syr_raclette",
+   "store": "lidl",
+   "source": "lidl_at",
+   "title": "Let's have a party! Raclette-Käse-Variation",
+   "czkPerKg": 14.15,
+   "price": 8.49,
+   "validFrom": "2026-12-28",
+   "validTo": "2026-12-29",
+   "confidence": 0.714,
+   "status": "review",
+   "club": false,
+   "suggestions": [
+    {
+     "ingredientId": "syr_raclette",
+     "score": 0.714,
+     "via": "Raclette-Käse",
+     "nameCs": "sýr raclette",
+     "name": "Raclette-Käse"
+    },
+    {
+     "ingredientId": "leco_sterilovane",
+     "score": 0.54,
+     "via": "Letscho im Glas",
+     "nameCs": "lečo ve sklenici",
+     "name": "Letscho im Glas"
+    }
+   ],
+   "pack": "600 g",
+   "url": "https://www.lidl.at/q/api/category/c/essen-trinken/s10068374?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
+   "promo": true
+  },
+  {
+   "ingredientId": "olej_olivovy",
+   "store": "lidl",
+   "source": "lidl_at",
+   "title": "PRIMADONNA Natives Olivenöl extra",
+   "czkPerKg": 8.68,
+   "price": 5.99,
+   "originalPrice": 6.99,
+   "validFrom": "2026-12-23",
+   "validTo": "2026-12-24",
+   "confidence": 0.714,
+   "status": "review",
+   "club": false,
+   "suggestions": [
+    {
+     "ingredientId": "olej_olivovy",
+     "score": 0.714,
+     "via": "Olivenöl",
+     "nameCs": "olivový olej",
+     "name": "Olivenöl"
+    }
+   ],
+   "pack": "750 ml",
+   "url": "https://www.lidl.at/q/api/category/c/essen-trinken/s10068374?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
+   "promo": true
+  },
+  {
    "ingredientId": "mleko_35",
    "store": "lidl",
    "source": "lidl_at",
@@ -557,6 +654,46 @@
    ],
    "pack": "1 l",
    "url": "https://www.lidl.at/q/api/category/h/kaese-milchprodukte-eier/h10095761?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
+   "promo": true
+  },
+  {
+   "ingredientId": "olej_repkovy",
+   "store": "lidl",
+   "source": "lidl_at",
+   "title": "VITA DOR Rapsöl",
+   "czkPerKg": 1.62,
+   "price": 1.49,
+   "originalPrice": 1.89,
+   "validFrom": "2026-12-28",
+   "validTo": "2026-12-29",
+   "confidence": 0.714,
+   "status": "review",
+   "club": false,
+   "suggestions": [
+    {
+     "ingredientId": "olej_repkovy",
+     "score": 0.714,
+     "via": "Rapsöl",
+     "nameCs": "řepkový olej",
+     "name": "Rapsöl"
+    },
+    {
+     "ingredientId": "prazma",
+     "score": 0.571,
+     "via": "Dorade",
+     "nameCs": "pražma",
+     "name": "Dorade"
+    },
+    {
+     "ingredientId": "treska_jatra",
+     "score": 0.571,
+     "via": "Dorschleber",
+     "nameCs": "tresčí játra",
+     "name": "Dorschleber"
+    }
+   ],
+   "pack": "1 l",
+   "url": "https://www.lidl.at/q/api/category/c/essen-trinken/s10068374?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
    "promo": true
   },
   {
@@ -630,178 +767,341 @@
     }
    ],
    "pack": "200 g",
-   "url": "https://www.lidl.at/q/api/category/c/essen-trinken/s10068374?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
+   "url": "https://www.lidl.at/q/api/category/h/tiefkuehlkost-gefrorene-lebensmittel/h10071049?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
    "promo": true
   },
   {
-   "ingredientId": "srnci_maso",
+   "ingredientId": "losos_konzerva",
    "store": "lidl",
    "source": "lidl_at",
-   "title": "Frische Reh Medaillons",
-   "czkPerKg": 33.3,
-   "price": 9.99,
-   "validFrom": "2026-12-17",
-   "validTo": "2026-12-19",
+   "title": "Lachsfilet im Ganzen",
+   "czkPerKg": 14.99,
+   "price": 14.99,
+   "originalPrice": 19.99,
+   "validFrom": "2026-12-28",
+   "validTo": "2026-12-29",
    "confidence": 0.671,
    "status": "review",
    "club": false,
    "suggestions": [
     {
-     "ingredientId": "srnci_maso",
+     "ingredientId": "losos_konzerva",
      "score": 0.671,
-     "via": "Rehfleisch",
-     "nameCs": "srnčí maso",
-     "name": "Rehfleisch"
+     "via": "Lachs aus der Dose",
+     "nameCs": "losos v konzervě",
+     "name": "Lachs aus der Dose"
     },
     {
-     "ingredientId": "med",
-     "score": 0.312,
-     "via": "med",
-     "nameCs": "med",
-     "name": "Honig",
+     "ingredientId": "losos",
+     "score": 0.571,
+     "via": "Lachs",
+     "nameCs": "losos",
+     "name": "Lachs",
      "reasons": [
-      "hint-category:sweetener"
+      "ambiguous:losos_konzerva"
      ]
     }
    ],
-   "pack": "300 g",
-   "url": "https://www.lidl.at/q/api/category/h/fleisch-gefluegel/h10095752?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
+   "pack": "1 kg",
+   "url": "https://www.lidl.at/q/api/category/c/essen-trinken/s10068374?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
    "promo": true
   },
   {
-   "ingredientId": "spek",
+   "ingredientId": "losos_konzerva",
    "store": "lidl",
    "source": "lidl_at",
-   "title": "Casa Mia Tasse Crudo Provola Speck",
-   "czkPerKg": 33.29,
-   "price": 7.99,
-   "validFrom": "2026-12-17",
-   "validTo": "2026-12-19",
+   "title": "Lachsfilet im Ganzen",
+   "czkPerKg": 14.99,
+   "price": 14.99,
+   "validFrom": "2026-12-28",
+   "validTo": "2026-12-29",
+   "confidence": 0.671,
+   "status": "review",
+   "club": false,
+   "suggestions": [
+    {
+     "ingredientId": "losos_konzerva",
+     "score": 0.671,
+     "via": "Lachs aus der Dose",
+     "nameCs": "losos v konzervě",
+     "name": "Lachs aus der Dose"
+    },
+    {
+     "ingredientId": "losos",
+     "score": 0.571,
+     "via": "Lachs",
+     "nameCs": "losos",
+     "name": "Lachs",
+     "reasons": [
+      "ambiguous:losos_konzerva"
+     ]
+    }
+   ],
+   "pack": "1 kg",
+   "url": "https://www.lidl.at/q/api/category/c/essen-trinken/s10068374?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
+   "promo": true
+  },
+  {
+   "ingredientId": "krevety",
+   "store": "lidl",
+   "source": "lidl_at",
+   "title": "FISCHERSTOLZ ASC White Tiger Garnelen",
+   "czkPerKg": 14.98,
+   "price": 5.99,
+   "validFrom": "2026-12-23",
+   "validTo": "2026-12-24",
    "confidence": 0.647,
    "status": "review",
    "club": false,
    "suggestions": [
     {
-     "ingredientId": "spek",
+     "ingredientId": "krevety",
      "score": 0.647,
-     "via": "Speck",
-     "nameCs": "špek",
-     "name": "Speck"
-    }
-   ],
-   "pack": "240 g",
-   "url": "https://www.lidl.at/q/api/category/h/fleisch-gefluegel/h10095752?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
-   "promo": true
-  },
-  {
-   "ingredientId": "smetanovy_tvaroh",
-   "store": "lidl",
-   "source": "lidl_at",
-   "title": "DANONE Dany Sahne",
-   "czkPerKg": 3.11,
-   "price": 0.59,
-   "originalPrice": 0.99,
-   "validFrom": "2026-12-17",
-   "validTo": "2026-12-19",
-   "confidence": 0.624,
-   "status": "review",
-   "club": false,
-   "suggestions": [
-    {
-     "ingredientId": "smetanovy_tvaroh",
-     "score": 0.624,
-     "via": "Sahnequark",
-     "nameCs": "smetanový tvaroh",
-     "name": "Sahnequark"
+     "via": "Garnelen",
+     "nameCs": "krevety",
+     "name": "Garnelen"
     },
     {
-     "ingredientId": "smetanovy_liker",
-     "score": 0.312,
-     "via": "Sahnelikör",
-     "nameCs": "smetanový likér",
-     "name": "Sahnelikör",
+     "ingredientId": "krevetova_pasta",
+     "score": 0.259,
+     "via": "Garnelenpaste",
+     "nameCs": "krevetová pasta",
+     "name": "Garnelenpaste",
      "reasons": [
-      "hint-category:alcohol"
+      "hint-category:condiment"
      ]
     }
    ],
-   "pack": "190 g",
-   "url": "https://www.lidl.at/q/api/category/h/kaese-milchprodukte-eier/h10095761?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
+   "pack": "400 g",
+   "url": "https://www.lidl.at/q/api/category/h/tiefkuehlkost-gefrorene-lebensmittel/h10071049?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
    "promo": true
   },
   {
-   "ingredientId": "salam_sunkovy",
+   "ingredientId": "hermelin",
    "store": "lidl",
    "source": "lidl_at",
-   "title": "DULANO Delikatess Schinken",
-   "czkPerKg": 13.95,
-   "price": 2.79,
-   "originalPrice": 3.79,
-   "validFrom": "2026-12-17",
-   "validTo": "2026-12-19",
+   "title": "Let's have a party! Back Camembert Donuts",
+   "czkPerKg": 11.96,
+   "price": 2.99,
+   "validFrom": "2026-12-28",
+   "validTo": "2026-12-29",
+   "confidence": 0.627,
+   "status": "review",
+   "club": false,
+   "suggestions": [
+    {
+     "ingredientId": "hermelin",
+     "score": 0.627,
+     "via": "Camembert",
+     "nameCs": "hermelín",
+     "name": "Camembert"
+    },
+    {
+     "ingredientId": "leco_sterilovane",
+     "score": 0.54,
+     "via": "Letscho im Glas",
+     "nameCs": "lečo ve sklenici",
+     "name": "Letscho im Glas"
+    },
+    {
+     "ingredientId": "kyprici_prasek",
+     "score": 0.502,
+     "via": "Backpulver",
+     "nameCs": "kypřicí prášek",
+     "name": "Backpulver"
+    }
+   ],
+   "pack": "250 g",
+   "url": "https://www.lidl.at/q/api/category/h/tiefkuehlkost-gefrorene-lebensmittel/h10071049?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
+   "promo": true
+  },
+  {
+   "ingredientId": "orechy_smes",
+   "store": "lidl",
+   "source": "lidl_at",
+   "title": "ALESTO Flavoured Nüsse",
+   "czkPerKg": 19.9,
+   "price": 1.99,
+   "validFrom": "2026-12-28",
+   "validTo": "2026-12-29",
    "confidence": 0.624,
    "status": "review",
    "club": false,
    "suggestions": [
     {
-     "ingredientId": "salam_sunkovy",
+     "ingredientId": "orechy_smes",
      "score": 0.624,
-     "via": "Schinkenwurst",
-     "nameCs": "šunkový salám",
-     "name": "Schinkenwurst"
+     "via": "Nussmischung",
+     "nameCs": "směs ořechů",
+     "name": "Nussmischung"
+    },
+    {
+     "ingredientId": "orechova_napln",
+     "score": 0.53,
+     "via": "Nussfüllung",
+     "nameCs": "ořechová náplň",
+     "name": "Nussfüllung",
+     "reasons": [
+      "ambiguous:orechy_smes"
+     ]
+    }
+   ],
+   "pack": "100 g",
+   "url": "https://www.lidl.at/q/api/category/h/suessigkeiten-snacks/h10096205?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
+   "promo": true
+  },
+  {
+   "ingredientId": "kapr",
+   "store": "lidl",
+   "source": "lidl_at",
+   "title": "AMA Karpfenfilet",
+   "czkPerKg": 24.95,
+   "price": 4.99,
+   "validFrom": "2026-12-23",
+   "validTo": "2026-12-24",
+   "confidence": 0.624,
+   "status": "review",
+   "club": false,
+   "suggestions": [
+    {
+     "ingredientId": "kapr",
+     "score": 0.624,
+     "via": "Karpfen",
+     "nameCs": "kapr",
+     "name": "Karpfen"
+    },
+    {
+     "ingredientId": "amarant",
+     "score": 0.336,
+     "via": "Amaranth",
+     "nameCs": "amarant",
+     "name": "Amaranth",
+     "reasons": [
+      "hint-category:grain"
+     ]
+    },
+    {
+     "ingredientId": "amaretti",
+     "score": 0.336,
+     "via": "Amaretti",
+     "nameCs": "amaretti",
+     "name": "Amaretti",
+     "reasons": [
+      "hint-category:bakery"
+     ]
     }
    ],
    "pack": "200 g",
-   "url": "https://www.lidl.at/q/api/category/c/essen-trinken/s10068374?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
+   "url": "https://www.lidl.at/q/api/category/h/fisch-meeresfruechte/h10071050?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
    "promo": true
   },
   {
-   "ingredientId": "salam_trvanlivy",
+   "ingredientId": "liskove_orechy",
    "store": "lidl",
    "source": "lidl_at",
-   "title": "Kantwurst oder Salami",
-   "czkPerKg": 17.07,
-   "price": 2.39,
-   "validFrom": "2026-12-17",
-   "validTo": "2026-12-19",
+   "title": "FAVORINA Haselnusskipferl",
+   "czkPerKg": 8.73,
+   "price": 3.49,
+   "validFrom": "2026-12-23",
+   "validTo": "2026-12-24",
    "confidence": 0.624,
    "status": "review",
    "club": false,
    "suggestions": [
     {
-     "ingredientId": "salam_trvanlivy",
+     "ingredientId": "liskove_orechy",
      "score": 0.624,
-     "via": "trvanlivý salám",
-     "nameCs": "trvanlivý salám",
-     "name": "Dauerwurst"
+     "via": "Haselnüsse",
+     "nameCs": "lískové ořechy",
+     "name": "Haselnüsse"
+    },
+    {
+     "ingredientId": "zajic",
+     "score": 0.312,
+     "via": "Hase",
+     "nameCs": "zajíc",
+     "name": "Hase",
+     "reasons": [
+      "hint-category:meat"
+     ]
     }
    ],
-   "pack": "140 g",
-   "url": "https://www.lidl.at/q/api/category/h/fleisch-gefluegel/h10095752?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
+   "pack": "400 g",
+   "url": "https://www.lidl.at/q/api/category/h/suessigkeiten-snacks/h10096205?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
    "promo": true
   },
   {
-   "ingredientId": "sul",
+   "ingredientId": "vlasske_orechy",
    "store": "lidl",
    "source": "lidl_at",
-   "title": "MILBONA Weißkäse in Salzlake",
-   "czkPerKg": 8.49,
-   "price": 8.49,
-   "validFrom": "2026-12-17",
-   "validTo": "2026-12-19",
+   "title": "FAVORINA Walnusskipferl",
+   "czkPerKg": 8.73,
+   "price": 3.49,
+   "validFrom": "2026-12-23",
+   "validTo": "2026-12-24",
    "confidence": 0.624,
    "status": "review",
    "club": false,
    "suggestions": [
     {
-     "ingredientId": "sul",
+     "ingredientId": "vlasske_orechy",
      "score": 0.624,
-     "via": "Salz",
-     "nameCs": "sůl",
-     "name": "Salz"
+     "via": "Walnüsse",
+     "nameCs": "vlašské ořechy",
+     "name": "Walnüsse"
     }
    ],
-   "pack": "1 kg",
+   "pack": "400 g",
+   "url": "https://www.lidl.at/q/api/category/h/suessigkeiten-snacks/h10096205?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
+   "promo": true
+  },
+  {
+   "ingredientId": "med",
+   "store": "lidl",
+   "source": "lidl_at",
+   "title": "Glutenfreie Honigkugeln",
+   "czkPerKg": 18.26,
+   "price": 4.29,
+   "validFrom": "2026-12-28",
+   "validTo": "2026-12-29",
+   "confidence": 0.624,
+   "status": "review",
+   "club": false,
+   "suggestions": [
+    {
+     "ingredientId": "med",
+     "score": 0.624,
+     "via": "Honig",
+     "nameCs": "med",
+     "name": "Honig"
+    }
+   ],
+   "pack": "235 g",
+   "url": "https://www.lidl.at/q/api/category/h/suessigkeiten-snacks/h10096205?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
+   "promo": true
+  },
+  {
+   "ingredientId": "med",
+   "store": "lidl",
+   "source": "lidl_at",
+   "title": "Marlenka Honigkugeln",
+   "czkPerKg": 18.26,
+   "price": 4.29,
+   "validFrom": "2026-12-28",
+   "validTo": "2026-12-29",
+   "confidence": 0.624,
+   "status": "review",
+   "club": false,
+   "suggestions": [
+    {
+     "ingredientId": "med",
+     "score": 0.624,
+     "via": "Honig",
+     "nameCs": "med",
+     "name": "Honig"
+    }
+   ],
+   "pack": "235 g",
    "url": "https://www.lidl.at/q/api/category/c/essen-trinken/s10068374?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
    "promo": true
   },
@@ -841,47 +1141,6 @@
    "promo": true
   },
   {
-   "ingredientId": "maliny",
-   "store": "lidl",
-   "source": "lidl_at",
-   "title": "Himbeer-Joghurt-Stange",
-   "price": 0.99,
-   "validFrom": "2026-12-17",
-   "validTo": "2026-12-19",
-   "confidence": 0.614,
-   "status": "review",
-   "club": false,
-   "suggestions": [
-    {
-     "ingredientId": "maliny",
-     "score": 0.614,
-     "via": "Himbeeren",
-     "nameCs": "maliny",
-     "name": "Himbeeren"
-    },
-    {
-     "ingredientId": "ocet_malinovy",
-     "score": 0.614,
-     "via": "Himbeeressig",
-     "nameCs": "malinový ocet",
-     "name": "Himbeeressig"
-    },
-    {
-     "ingredientId": "dzem_malinovy",
-     "score": 0.522,
-     "via": "Himbeermarmelade",
-     "nameCs": "malinový džem",
-     "name": "Himbeermarmelade",
-     "reasons": [
-      "ambiguous:maliny"
-     ]
-    }
-   ],
-   "pack": "1 ks",
-   "url": "https://www.lidl.at/q/api/category/h/backwaren/h10096086?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
-   "promo": true
-  },
-  {
    "ingredientId": "lasagne_platy",
    "store": "lidl",
    "source": "lidl_at",
@@ -911,36 +1170,115 @@
   {
    "store": "lidl",
    "source": "lidl_at",
-   "title": "Mars, Snickers oder Twix 7er",
-   "czkPerKg": 10.76,
-   "price": 3.39,
-   "originalPrice": 3.99,
-   "validFrom": "2026-12-17",
-   "validTo": "2026-12-19",
-   "confidence": 0.58,
+   "title": "ALGIDA Vienetta Vanille",
+   "czkPerKg": 4.6,
+   "price": 2.99,
+   "validFrom": "2026-12-28",
+   "validTo": "2026-12-29",
+   "confidence": 0.571,
    "status": "unmatched",
    "club": false,
    "suggestions": [
     {
-     "ingredientId": "marshmallow",
-     "score": 0.58,
-     "via": "Marshmallows",
-     "nameCs": "marshmallow",
-     "name": "Marshmallows"
+     "ingredientId": "pudinkovy_prasek",
+     "score": 0.571,
+     "via": "Vanillepuddingpulver",
+     "nameCs": "vanilkový pudink v prášku",
+     "name": "Vanillepuddingpulver"
     },
     {
-     "ingredientId": "marsala",
-     "score": 0.29,
-     "via": "Marsala",
-     "nameCs": "marsala",
-     "name": "Marsala",
-     "reasons": [
-      "hint-category:alcohol"
-     ]
+     "ingredientId": "sirup_vanilkovy",
+     "score": 0.571,
+     "via": "Vanillesirup",
+     "nameCs": "vanilkový sirup",
+     "name": "Vanillesirup"
+    },
+    {
+     "ingredientId": "vanilka_lusk",
+     "score": 0.571,
+     "via": "Vanilleschote",
+     "nameCs": "vanilkový lusk",
+     "name": "Vanilleschote"
     }
    ],
-   "pack": "350 g",
+   "pack": "650 ml",
    "url": "https://www.lidl.at/q/api/category/c/essen-trinken/s10068374?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
+   "promo": true
+  },
+  {
+   "store": "lidl",
+   "source": "lidl_at",
+   "title": "DELUXE Frisches Fonduefleisch vom Kalb",
+   "czkPerKg": 25.98,
+   "price": 12.99,
+   "validFrom": "2026-12-28",
+   "validTo": "2026-12-29",
+   "confidence": 0.571,
+   "status": "unmatched",
+   "club": false,
+   "suggestions": [
+    {
+     "ingredientId": "mlete_teleci",
+     "score": 0.571,
+     "via": "Kalbshackfleisch",
+     "nameCs": "mleté telecí maso",
+     "name": "Kalbshackfleisch"
+    },
+    {
+     "ingredientId": "teleci_brzlik",
+     "score": 0.571,
+     "via": "Kalbsbries",
+     "nameCs": "telecí brzlík",
+     "name": "Kalbsbries"
+    },
+    {
+     "ingredientId": "teleci_jatra",
+     "score": 0.571,
+     "via": "Kalbsleber",
+     "nameCs": "telecí játra",
+     "name": "Kalbsleber"
+    }
+   ],
+   "pack": "500 g",
+   "url": "https://www.lidl.at/q/api/category/c/essen-trinken/s10068374?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
+   "promo": true
+  },
+  {
+   "store": "lidl",
+   "source": "lidl_at",
+   "title": "Frisches Min Raclette Schweine-Karree",
+   "czkPerKg": 9.98,
+   "price": 4.99,
+   "validFrom": "2026-12-23",
+   "validTo": "2026-12-24",
+   "confidence": 0.571,
+   "status": "unmatched",
+   "club": false,
+   "suggestions": [
+    {
+     "ingredientId": "mlete_veprove",
+     "score": 0.571,
+     "via": "Schweinehackfleisch",
+     "nameCs": "mleté vepřové maso",
+     "name": "Schweinehackfleisch"
+    },
+    {
+     "ingredientId": "sadlo",
+     "score": 0.571,
+     "via": "Schweineschmalz",
+     "nameCs": "sádlo",
+     "name": "Schweineschmalz"
+    },
+    {
+     "ingredientId": "veprova_jatra",
+     "score": 0.571,
+     "via": "Schweineleber",
+     "nameCs": "vepřová játra",
+     "name": "Schweineleber"
+    }
+   ],
+   "pack": "500 g",
+   "url": "https://www.lidl.at/q/api/category/h/fleisch-gefluegel/h10095752?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
    "promo": true
   },
   {
@@ -975,31 +1313,6 @@
    ],
    "pack": "600 g",
    "url": "https://www.lidl.at/q/api/category/h/kaese-milchprodukte-eier/h10095761?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
-   "promo": true
-  },
-  {
-   "store": "lidl",
-   "source": "lidl_at",
-   "title": "MONSTER® Energy Drink",
-   "czkPerKg": 1.71,
-   "price": 0.89,
-   "originalPrice": 1.69,
-   "validFrom": "2026-12-17",
-   "validTo": "2026-12-19",
-   "confidence": 0.571,
-   "status": "unmatched",
-   "club": false,
-   "suggestions": [
-    {
-     "ingredientId": "energeticky_napoj",
-     "score": 0.571,
-     "via": "Energydrink",
-     "nameCs": "energetický nápoj",
-     "name": "Energydrink"
-    }
-   ],
-   "pack": "0.5 l",
-   "url": "https://www.lidl.at/q/api/category/c/essen-trinken/s10068374?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
    "promo": true
   },
   {
@@ -1043,39 +1356,154 @@
   {
    "store": "lidl",
    "source": "lidl_at",
-   "title": "DELUXE Frische Lammlachse vom Merino Lamm natur",
-   "czkPerKg": 32.48,
-   "price": 12.99,
-   "validFrom": "2026-12-17",
-   "validTo": "2026-12-19",
-   "confidence": 0.518,
+   "title": "LET'S HAVE A PARTY Party Box",
+   "czkPerKg": 9.99,
+   "price": 9.99,
+   "validFrom": "2026-12-28",
+   "validTo": "2026-12-29",
+   "confidence": 0.557,
    "status": "unmatched",
    "club": false,
    "suggestions": [
     {
-     "ingredientId": "jehneci_kolinko",
-     "score": 0.518,
-     "via": "Lammhaxe",
-     "nameCs": "jehněčí kolínko",
-     "name": "Lammhaxe"
-    },
-    {
-     "ingredientId": "jehneci_krk",
-     "score": 0.518,
-     "via": "Lammnacken",
-     "nameCs": "jehněčí krk",
-     "name": "Lammnacken"
-    },
-    {
-     "ingredientId": "jehneci_kyta",
-     "score": 0.518,
-     "via": "Lammkeule",
-     "nameCs": "jehněčí kýta",
-     "name": "Lammkeule"
+     "ingredientId": "leco_sterilovane",
+     "score": 0.557,
+     "via": "Letscho im Glas",
+     "nameCs": "lečo ve sklenici",
+     "name": "Letscho im Glas"
     }
    ],
-   "pack": "400 g",
+   "pack": "1 kg",
+   "url": "https://www.lidl.at/q/api/category/c/essen-trinken/s10068374?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
+   "promo": true
+  },
+  {
+   "store": "lidl",
+   "source": "lidl_at",
+   "title": "Let's have a party! Party-Mix Paprika",
+   "czkPerKg": 8.3,
+   "price": 2.49,
+   "validFrom": "2026-12-28",
+   "validTo": "2026-12-29",
+   "confidence": 0.557,
+   "status": "unmatched",
+   "club": false,
+   "suggestions": [
+    {
+     "ingredientId": "leco_sterilovane",
+     "score": 0.557,
+     "via": "Letscho im Glas",
+     "nameCs": "lečo ve sklenici",
+     "name": "Letscho im Glas"
+    },
+    {
+     "ingredientId": "paprika_vlocky",
+     "score": 0.259,
+     "via": "Paprikaflocken",
+     "nameCs": "paprikové vločky",
+     "name": "Paprikaflocken",
+     "reasons": [
+      "hint-category:spice"
+     ]
+    }
+   ],
+   "pack": "300 g",
+   "url": "https://www.lidl.at/q/api/category/h/suessigkeiten-snacks/h10096205?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
+   "promo": true
+  },
+  {
+   "store": "lidl",
+   "source": "lidl_at",
+   "title": "CIMAROSA Kalifornischer Zinfandel Rosé",
+   "czkPerKg": 2.68,
+   "price": 1.99,
+   "validFrom": "2026-12-28",
+   "validTo": "2026-12-29",
+   "confidence": 0.539,
+   "status": "unmatched",
+   "club": false,
+   "suggestions": [
+    {
+     "ingredientId": "vino_ruzove",
+     "score": 0.539,
+     "via": "Roséwein",
+     "nameCs": "růžové víno",
+     "name": "Roséwein"
+    },
+    {
+     "ingredientId": "kapusta_ruzickova",
+     "score": 0.27,
+     "via": "Rosenkohl",
+     "nameCs": "růžičková kapusta",
+     "name": "Rosenkohl",
+     "reasons": [
+      "hint-category:vegetable"
+     ]
+    },
+    {
+     "ingredientId": "ruzova_voda",
+     "score": 0.27,
+     "via": "Rosenwasser",
+     "nameCs": "růžová voda",
+     "name": "Rosenwasser",
+     "reasons": [
+      "hint-category:other"
+     ]
+    }
+   ],
+   "pack": "0.75 l",
+   "url": "https://www.lidl.at/q/api/category/c/essen-trinken/s10068374?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
+   "promo": true
+  },
+  {
+   "store": "lidl",
+   "source": "lidl_at",
+   "title": "L'ÉTAL DU VOLAILLER Frische Putenbrustschnitzel",
+   "czkPerKg": 8.49,
+   "price": 8.49,
+   "validFrom": "2026-12-28",
+   "validTo": "2026-12-29",
+   "confidence": 0.539,
+   "status": "unmatched",
+   "club": false,
+   "suggestions": [
+    {
+     "ingredientId": "kruti_prsa",
+     "score": 0.539,
+     "via": "Putenbrust",
+     "nameCs": "krůtí prsa",
+     "name": "Putenbrust"
+    }
+   ],
+   "pack": "1 kg",
    "url": "https://www.lidl.at/q/api/category/h/fleisch-gefluegel/h10095752?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
+   "promo": true
+  },
+  {
+   "store": "lidl",
+   "source": "lidl_at",
+   "title": "DELUXE Wachteleier",
+   "czkPerKg": 1.37,
+   "price": 3.29,
+   "validFrom": "2026-12-23",
+   "validTo": "2026-12-24",
+   "confidence": 0.4,
+   "status": "unmatched",
+   "club": false,
+   "suggestions": [
+    {
+     "ingredientId": "krepelka",
+     "score": 0.4,
+     "via": "Wachtel",
+     "nameCs": "křepelka",
+     "name": "Wachtel",
+     "reasons": [
+      "hint-category:poultry"
+     ]
+    }
+   ],
+   "pack": "12 ks",
+   "url": "https://www.lidl.at/q/api/category/h/kaese-milchprodukte-eier/h10095761?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
    "promo": true
   },
   {
@@ -1108,125 +1536,275 @@
   {
    "store": "lidl",
    "source": "lidl_at",
-   "title": "WIESENTALER Knacker",
-   "czkPerKg": 4.49,
-   "price": 4.49,
-   "originalPrice": 5.99,
-   "validFrom": "2026-12-17",
-   "validTo": "2026-12-19",
+   "title": "Märzen",
+   "czkPerKg": 1.48,
+   "price": 14.8,
+   "originalPrice": 26.8,
+   "validFrom": "2026-12-23",
+   "validTo": "2026-12-24",
    "confidence": 0.4,
    "status": "unmatched",
    "club": false,
    "suggestions": [
     {
-     "ingredientId": "knackebrot",
+     "ingredientId": "marcipan",
      "score": 0.4,
-     "via": "Knäckebrot",
-     "nameCs": "knäckebrot",
-     "name": "Knäckebrot",
+     "via": "Marzipan",
+     "nameCs": "marcipán",
+     "name": "Marzipan",
      "reasons": [
-      "hint-category:bakery"
+      "hint-category:nut"
      ]
     }
    ],
-   "pack": "1 kg",
+   "pack": "10 l",
+   "url": "https://www.lidl.at/q/api/category/h/wein-bier-spirituosen/h10096268?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
+   "promo": true
+  },
+  {
+   "store": "lidl",
+   "source": "lidl_at",
+   "title": "Paprika Mix aus Österreich",
+   "czkPerKg": 3.38,
+   "price": 1.49,
+   "originalPrice": 2.49,
+   "validFrom": "2026-12-23",
+   "validTo": "2026-12-24",
+   "confidence": 0.4,
+   "status": "unmatched",
+   "club": false,
+   "suggestions": [
+    {
+     "ingredientId": "paprika_vlocky",
+     "score": 0.4,
+     "via": "Paprikaflocken",
+     "nameCs": "paprikové vločky",
+     "name": "Paprikaflocken",
+     "reasons": [
+      "hint-category:spice"
+     ]
+    }
+   ],
+   "pack": "500 g",
+   "url": "https://www.lidl.at/q/api/category/c/essen-trinken/s10068374?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
+   "promo": true
+  },
+  {
+   "store": "lidl",
+   "source": "lidl_at",
+   "title": "DELUXE Mediterrane Röllchen",
+   "czkPerKg": 34.05,
+   "price": 8.99,
+   "validFrom": "2026-12-28",
+   "validTo": "2026-12-29",
+   "confidence": 0.336,
+   "status": "unmatched",
+   "club": false,
+   "suggestions": [
+    {
+     "ingredientId": "med",
+     "score": 0.336,
+     "via": "med",
+     "nameCs": "med",
+     "name": "Honig",
+     "reasons": [
+      "hint-category:sweetener"
+     ]
+    },
+    {
+     "ingredientId": "zavinace",
+     "score": 0.312,
+     "via": "Rollmöpse",
+     "nameCs": "zavináče",
+     "name": "Rollmöpse",
+     "reasons": [
+      "hint-category:fish"
+     ]
+    }
+   ],
+   "pack": "264 g",
    "url": "https://www.lidl.at/q/api/category/h/fleisch-gefluegel/h10095752?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
    "promo": true
   },
   {
    "store": "lidl",
    "source": "lidl_at",
-   "title": "Racklettekäse mit Knoblauch",
-   "czkPerKg": 15.27,
-   "price": 2.29,
-   "validFrom": "2026-12-17",
-   "validTo": "2026-12-19",
-   "confidence": 0.39,
+   "title": "Grüner Veltliner",
+   "czkPerKg": 2.66,
+   "price": 2.66,
+   "validFrom": "2026-12-23",
+   "validTo": "2026-12-24",
+   "confidence": 0.336,
    "status": "unmatched",
    "club": false,
    "suggestions": [
     {
-     "ingredientId": "cesnek",
-     "score": 0.39,
-     "via": "Knoblauch",
-     "nameCs": "česnek",
-     "name": "Knoblauch",
+     "ingredientId": "caj_zeleny",
+     "score": 0.336,
+     "via": "Grüntee",
+     "nameCs": "zelený čaj",
+     "name": "Grüntee",
+     "reasons": [
+      "hint-category:other"
+     ]
+    },
+    {
+     "ingredientId": "kaderavek",
+     "score": 0.336,
+     "via": "Grünkohl",
+     "nameCs": "kadeřávek",
+     "name": "Grünkohl",
      "reasons": [
       "hint-category:vegetable"
      ]
-    },
+    }
+   ],
+   "pack": "1 l",
+   "url": "https://www.lidl.at/q/api/category/h/wein-bier-spirituosen/h10096268?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
+   "promo": true
+  },
+  {
+   "store": "lidl",
+   "source": "lidl_at",
+   "title": "WIESENTALER AMA Jausenwurst XXL",
+   "czkPerKg": 9.15,
+   "price": 5.49,
+   "validFrom": "2026-12-28",
+   "validTo": "2026-12-29",
+   "confidence": 0.336,
+   "status": "unmatched",
+   "club": false,
+   "suggestions": [
     {
-     "ingredientId": "cesnek_suseny",
-     "score": 0.312,
-     "via": "Knoblauchpulver",
-     "nameCs": "sušený česnek",
-     "name": "Knoblauchpulver",
+     "ingredientId": "amarant",
+     "score": 0.336,
+     "via": "Amaranth",
+     "nameCs": "amarant",
+     "name": "Amaranth",
      "reasons": [
-      "hint-category:spice"
+      "hint-category:grain"
      ]
     },
     {
-     "ingredientId": "cesnekova_sul",
-     "score": 0.312,
-     "via": "Knoblauchsalz",
-     "nameCs": "česneková sůl",
-     "name": "Knoblauchsalz",
+     "ingredientId": "amaretti",
+     "score": 0.336,
+     "via": "Amaretti",
+     "nameCs": "amaretti",
+     "name": "Amaretti",
      "reasons": [
-      "hint-category:spice"
+      "hint-category:bakery"
+     ]
+    },
+    {
+     "ingredientId": "amaretto",
+     "score": 0.336,
+     "via": "Amaretto",
+     "nameCs": "amaretto",
+     "name": "Amaretto",
+     "reasons": [
+      "hint-category:alcohol"
      ]
     }
    ],
-   "pack": "150 g",
+   "pack": "600 g",
+   "url": "https://www.lidl.at/q/api/category/h/fleisch-gefluegel/h10095752?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
+   "promo": true
+  },
+  {
+   "store": "lidl",
+   "source": "lidl_at",
+   "title": "Casa Mia Tasse Crudo Provola Speck",
+   "czkPerKg": 33.29,
+   "price": 7.99,
+   "validFrom": "2026-12-28",
+   "validTo": "2026-12-29",
+   "confidence": 0.324,
+   "status": "unmatched",
+   "club": false,
+   "suggestions": [
+    {
+     "ingredientId": "spek",
+     "score": 0.324,
+     "via": "Speck",
+     "nameCs": "špek",
+     "name": "Speck",
+     "reasons": [
+      "hint-category:meat"
+     ]
+    }
+   ],
+   "pack": "240 g",
    "url": "https://www.lidl.at/q/api/category/h/kaese-milchprodukte-eier/h10095761?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
    "promo": true
   },
   {
    "store": "lidl",
    "source": "lidl_at",
-   "title": "Kaffee Spezial",
-   "czkPerKg": 16.98,
-   "price": 8.49,
-   "validFrom": "2026-12-17",
-   "validTo": "2026-12-19",
-   "confidence": 0.336,
+   "title": "ECKES-GRANINI Sirup Klassik/Ohne Zucker",
+   "czkPerKg": 3.56,
+   "price": 2.49,
+   "originalPrice": 3.99,
+   "validFrom": "2026-12-23",
+   "validTo": "2026-12-24",
+   "confidence": 0.324,
    "status": "unmatched",
    "club": false,
    "suggestions": [
     {
-     "ingredientId": "kavovy_liker",
-     "score": 0.336,
-     "via": "Kaffeelikör",
-     "nameCs": "kávový likér",
-     "name": "Kaffeelikör",
+     "ingredientId": "cukr",
+     "score": 0.324,
+     "via": "Zucker",
+     "nameCs": "cukr krystal",
+     "name": "Zucker",
      "reasons": [
-      "hint-category:alcohol"
+      "hint-category:sweetener"
+     ]
+    },
+    {
+     "ingredientId": "cukrove_zdobeni",
+     "score": 0.259,
+     "via": "Zuckerstreusel",
+     "nameCs": "cukrové zdobení",
+     "name": "Zuckerstreusel",
+     "reasons": [
+      "hint-category:other"
+     ]
+    },
+    {
+     "ingredientId": "cukrovy_sirup",
+     "score": 0.259,
+     "via": "Zuckersirup",
+     "nameCs": "cukrový sirup",
+     "name": "Zuckersirup",
+     "reasons": [
+      "hint-category:sweetener"
      ]
     }
    ],
-   "pack": "500 g",
-   "url": "https://www.lidl.at/q/api/category/h/kaffee-tee-kakao/h10071683?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
+   "pack": "0.7 l",
+   "url": "https://www.lidl.at/q/api/category/h/getraenke/h10071022?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
    "promo": true
   },
   {
    "store": "lidl",
    "source": "lidl_at",
-   "title": "DELUXE Frisches Angus Rumpsteak",
-   "czkPerKg": 43.96,
-   "price": 10.99,
-   "validFrom": "2026-12-17",
-   "validTo": "2026-12-19",
+   "title": "CHEF SELECT Brie Spitzen",
+   "czkPerKg": 9.16,
+   "price": 2.29,
+   "validFrom": "2026-12-28",
+   "validTo": "2026-12-29",
    "confidence": 0.312,
    "status": "unmatched",
    "club": false,
    "suggestions": [
     {
-     "ingredientId": "rum",
+     "ingredientId": "paprika_spicata",
      "score": 0.312,
-     "via": "Rum",
-     "nameCs": "rum",
-     "name": "Rum",
+     "via": "Spitzpaprika",
+     "nameCs": "špičatá paprika",
+     "name": "Spitzpaprika",
      "reasons": [
-      "hint-category:alcohol"
+      "hint-category:vegetable"
      ]
     }
    ],
@@ -1258,7 +1836,7 @@
     }
    ],
    "pack": "400 g",
-   "url": "https://www.lidl.at/q/api/category/c/essen-trinken/s10068374?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
+   "url": "https://www.lidl.at/q/api/category/h/tiefkuehlkost-gefrorene-lebensmittel/h10071049?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
    "promo": true
   },
   {
@@ -1285,7 +1863,7 @@
     }
    ],
    "pack": "125 g",
-   "url": "https://www.lidl.at/q/api/category/c/essen-trinken/s10068374?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
+   "url": "https://www.lidl.at/q/api/category/h/fleisch-gefluegel/h10095752?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
    "promo": true
   },
   {
@@ -1314,6 +1892,90 @@
    ],
    "pack": "1 kg",
    "url": "https://www.lidl.at/q/api/category/h/kaffee-tee-kakao/h10071683?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
+   "promo": true
+  },
+  {
+   "store": "lidl",
+   "source": "lidl_at",
+   "title": "RED BULL Edition",
+   "czkPerKg": 3.8,
+   "price": 0.95,
+   "originalPrice": 1.59,
+   "validFrom": "2026-12-23",
+   "validTo": "2026-12-24",
+   "confidence": 0.307,
+   "status": "unmatched",
+   "club": false,
+   "suggestions": [
+    {
+     "ingredientId": "redkvicky",
+     "score": 0.307,
+     "via": "ředkvičky",
+     "nameCs": "ředkvičky",
+     "name": "Radieschen",
+     "reasons": [
+      "hint-category:vegetable"
+     ]
+    }
+   ],
+   "pack": "250 ml",
+   "url": "https://www.lidl.at/q/api/category/c/essen-trinken/s10068374?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
+   "promo": true
+  },
+  {
+   "store": "lidl",
+   "source": "lidl_at",
+   "title": "RED BULL Winter Edition",
+   "czkPerKg": 3.8,
+   "price": 0.95,
+   "originalPrice": 1.59,
+   "validFrom": "2026-12-23",
+   "validTo": "2026-12-24",
+   "confidence": 0.29,
+   "status": "unmatched",
+   "club": false,
+   "suggestions": [
+    {
+     "ingredientId": "redkvicky",
+     "score": 0.29,
+     "via": "ředkvičky",
+     "nameCs": "ředkvičky",
+     "name": "Radieschen",
+     "reasons": [
+      "hint-category:vegetable"
+     ]
+    }
+   ],
+   "pack": "250 ml",
+   "url": "https://www.lidl.at/q/api/category/h/getraenke/h10071022?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
+   "promo": true
+  },
+  {
+   "store": "lidl",
+   "source": "lidl_at",
+   "title": "RED BULL Winter Edition",
+   "czkPerKg": 3.8,
+   "price": 0.95,
+   "originalPrice": 1.59,
+   "validFrom": "2026-12-23",
+   "validTo": "2026-12-24",
+   "confidence": 0.29,
+   "status": "unmatched",
+   "club": false,
+   "suggestions": [
+    {
+     "ingredientId": "redkvicky",
+     "score": 0.29,
+     "via": "ředkvičky",
+     "nameCs": "ředkvičky",
+     "name": "Radieschen",
+     "reasons": [
+      "hint-category:vegetable"
+     ]
+    }
+   ],
+   "pack": "250 ml",
+   "url": "https://www.lidl.at/q/api/category/h/getraenke/h10071022?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
    "promo": true
   },
   {
@@ -1356,49 +2018,39 @@
   {
    "store": "lidl",
    "source": "lidl_at",
-   "title": "MSC Polardorsch natur XXL",
-   "czkPerKg": 9.15,
-   "price": 5.49,
-   "validFrom": "2026-12-17",
-   "validTo": "2026-12-19",
+   "title": "Frische Mini Rindsschnitzel für Raclette",
+   "czkPerKg": 12.48,
+   "price": 4.99,
+   "originalPrice": 7.99,
+   "validFrom": "2026-12-28",
+   "validTo": "2026-12-29",
    "confidence": 0.285,
    "status": "unmatched",
    "club": false,
    "suggestions": [
     {
-     "ingredientId": "jogurt_bily",
+     "ingredientId": "furikake",
      "score": 0.285,
-     "via": "Naturjoghurt",
-     "nameCs": "bílý jogurt",
-     "name": "Naturjoghurt",
+     "via": "Furikake",
+     "nameCs": "furikake",
+     "name": "Furikake",
      "reasons": [
-      "hint-category:dairy",
-      "sibling:chosen"
-     ]
-    },
-    {
-     "ingredientId": "ryze_natural",
-     "score": 0.285,
-     "via": "Naturreis",
-     "nameCs": "rýže natural",
-     "name": "Naturreis",
-     "reasons": [
-      "hint-category:grain"
+      "hint-category:spice"
      ]
     }
    ],
-   "pack": "600 g",
-   "url": "https://www.lidl.at/q/api/category/h/tiefkuehlkost-gefrorene-lebensmittel/h10071049?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
+   "pack": "400 g",
+   "url": "https://www.lidl.at/q/api/category/h/fleisch-gefluegel/h10095752?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
    "promo": true
   },
   {
    "store": "lidl",
    "source": "lidl_at",
-   "title": "Genießer Pfanne Französische Art",
-   "czkPerKg": 5.37,
-   "price": 3.49,
-   "validFrom": "2026-12-17",
-   "validTo": "2026-12-19",
+   "title": "WIESENTALER Frankfurter nach Landmetzger Art",
+   "czkPerKg": 6.39,
+   "price": 7.99,
+   "validFrom": "2026-12-28",
+   "validTo": "2026-12-29",
    "confidence": 0.27,
    "status": "unmatched",
    "club": false,
@@ -1424,55 +2076,8 @@
      ]
     }
    ],
-   "pack": "650 g",
-   "url": "https://www.lidl.at/q/api/category/h/tiefkuehlkost-gefrorene-lebensmittel/h10071049?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
-   "promo": true
-  },
-  {
-   "store": "lidl",
-   "source": "lidl_at",
-   "title": "Iglo Genießer Pfanne Paprika Huhn",
-   "czkPerKg": 5.37,
-   "price": 3.49,
-   "validFrom": "2026-12-17",
-   "validTo": "2026-12-19",
-   "confidence": 0.27,
-   "status": "unmatched",
-   "club": false,
-   "suggestions": [
-    {
-     "ingredientId": "kureci_jatra",
-     "score": 0.27,
-     "via": "Hühnerleber",
-     "nameCs": "kuřecí játra",
-     "name": "Hühnerleber",
-     "reasons": [
-      "hint-category:poultry"
-     ]
-    },
-    {
-     "ingredientId": "kureci_srdce",
-     "score": 0.27,
-     "via": "Hühnerherzen",
-     "nameCs": "kuřecí srdíčka",
-     "name": "Hühnerherzen",
-     "reasons": [
-      "hint-category:poultry"
-     ]
-    },
-    {
-     "ingredientId": "kureci_zaludky",
-     "score": 0.27,
-     "via": "Hühnermägen",
-     "nameCs": "kuřecí žaludky",
-     "name": "Hühnermägen",
-     "reasons": [
-      "hint-category:poultry"
-     ]
-    }
-   ],
-   "pack": "650 g",
-   "url": "https://www.lidl.at/q/api/category/h/tiefkuehlkost-gefrorene-lebensmittel/h10071049?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
+   "pack": "1.25 kg",
+   "url": "https://www.lidl.at/q/api/category/h/fleisch-gefluegel/h10095752?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
    "promo": true
   },
   {
@@ -1492,6 +2097,20 @@
   {
    "store": "lidl",
    "source": "lidl_at",
+   "title": "ALPENGUT Pizzakäse gerieben",
+   "price": 2.89,
+   "validFrom": "2026-12-28",
+   "validTo": "2026-12-29",
+   "confidence": 0.0,
+   "status": "unmatched",
+   "club": false,
+   "pack": "400 g",
+   "url": "https://www.lidl.at/q/api/category/h/kaese-milchprodukte-eier/h10095761?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
+   "promo": true
+  },
+  {
+   "store": "lidl",
+   "source": "lidl_at",
    "title": "ALPENGUT Tilsiter in Scheiben",
    "price": 5.99,
    "validFrom": "2026-12-21",
@@ -1500,7 +2119,7 @@
    "status": "unmatched",
    "club": false,
    "pack": "800 g",
-   "url": "https://www.lidl.at/q/api/category/c/essen-trinken/s10068374?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
+   "url": "https://www.lidl.at/q/api/category/h/kaese-milchprodukte-eier/h10095761?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
    "promo": true
   },
   {
@@ -1520,10 +2139,25 @@
   {
    "store": "lidl",
    "source": "lidl_at",
-   "title": "BUTCHER'S Frische Festtagspute",
-   "price": 7.99,
-   "validFrom": "2026-12-21",
-   "validTo": "2026-12-22",
+   "title": "BAILEYS Baileys",
+   "price": 12.99,
+   "originalPrice": 16.99,
+   "validFrom": "2026-12-23",
+   "validTo": "2026-12-24",
+   "confidence": 0.0,
+   "status": "unmatched",
+   "club": false,
+   "pack": "0.5 l",
+   "url": "https://www.lidl.at/q/api/category/h/wein-bier-spirituosen/h10096268?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
+   "promo": true
+  },
+  {
+   "store": "lidl",
+   "source": "lidl_at",
+   "title": "BARILLA Nudeln",
+   "price": 1.99,
+   "validFrom": "2026-12-23",
+   "validTo": "2026-12-24",
    "confidence": 0.0,
    "status": "unmatched",
    "club": false,
@@ -1534,15 +2168,89 @@
   {
    "store": "lidl",
    "source": "lidl_at",
-   "title": "Backfischstäbchen",
-   "price": 5.49,
-   "validFrom": "2026-12-17",
-   "validTo": "2026-12-19",
+   "title": "BARILLA Pesto",
+   "price": 2.49,
+   "originalPrice": 3.29,
+   "validFrom": "2026-12-23",
+   "validTo": "2026-12-24",
    "confidence": 0.0,
    "status": "unmatched",
    "club": false,
-   "pack": "728 g",
-   "url": "https://www.lidl.at/q/api/category/h/tiefkuehlkost-gefrorene-lebensmittel/h10071049?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
+   "pack": "190 g",
+   "url": "https://www.lidl.at/q/api/category/c/essen-trinken/s10068374?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
+   "promo": true
+  },
+  {
+   "store": "lidl",
+   "source": "lidl_at",
+   "title": "BARILLA Sugo",
+   "price": 2.49,
+   "originalPrice": 2.99,
+   "validFrom": "2026-12-23",
+   "validTo": "2026-12-24",
+   "confidence": 0.0,
+   "status": "unmatched",
+   "club": false,
+   "pack": "400 g",
+   "url": "https://www.lidl.at/q/api/category/c/essen-trinken/s10068374?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
+   "promo": true
+  },
+  {
+   "store": "lidl",
+   "source": "lidl_at",
+   "title": "BARILLA Sugo",
+   "price": 2.49,
+   "originalPrice": 2.99,
+   "validFrom": "2026-12-23",
+   "validTo": "2026-12-24",
+   "confidence": 0.0,
+   "status": "unmatched",
+   "club": false,
+   "pack": "400 g",
+   "url": "https://www.lidl.at/q/api/category/c/essen-trinken/s10068374?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
+   "promo": true
+  },
+  {
+   "store": "lidl",
+   "source": "lidl_at",
+   "title": "BUTCHER'S Frische Festtagspute",
+   "price": 7.99,
+   "validFrom": "2026-12-21",
+   "validTo": "2026-12-22",
+   "confidence": 0.0,
+   "status": "unmatched",
+   "club": false,
+   "pack": "1 kg",
+   "url": "https://www.lidl.at/q/api/category/h/fleisch-gefluegel/h10095752?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
+   "promo": true
+  },
+  {
+   "store": "lidl",
+   "source": "lidl_at",
+   "title": "Bergbaron",
+   "price": 5.99,
+   "validFrom": "2026-12-23",
+   "validTo": "2026-12-24",
+   "confidence": 0.0,
+   "status": "unmatched",
+   "club": false,
+   "pack": "750 g",
+   "url": "https://www.lidl.at/q/api/category/h/kaese-milchprodukte-eier/h10095761?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
+   "promo": true
+  },
+  {
+   "store": "lidl",
+   "source": "lidl_at",
+   "title": "Bier",
+   "price": 14.4,
+   "originalPrice": 29.8,
+   "validFrom": "2026-12-23",
+   "validTo": "2026-12-24",
+   "confidence": 0.0,
+   "status": "unmatched",
+   "club": false,
+   "pack": "10 l",
+   "url": "https://www.lidl.at/q/api/category/h/wein-bier-spirituosen/h10096268?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
    "promo": true
   },
   {
@@ -1563,15 +2271,31 @@
   {
    "store": "lidl",
    "source": "lidl_at",
-   "title": "Casa Mia Tasse Crudo Provola Milano",
-   "price": 7.99,
-   "validFrom": "2026-12-17",
-   "validTo": "2026-12-19",
+   "title": "COCA-COLA® Coca-Cola, Fanta oder Sprite",
+   "price": 1.49,
+   "originalPrice": 2.89,
+   "validFrom": "2026-12-23",
+   "validTo": "2026-12-24",
    "confidence": 0.0,
    "status": "unmatched",
    "club": false,
-   "pack": "240 g",
-   "url": "https://www.lidl.at/q/api/category/h/fleisch-gefluegel/h10095752?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
+   "pack": "2 l",
+   "url": "https://www.lidl.at/q/api/category/c/essen-trinken/s10068374?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
+   "promo": true
+  },
+  {
+   "store": "lidl",
+   "source": "lidl_at",
+   "title": "Clementinen",
+   "price": 1.59,
+   "originalPrice": 2.46,
+   "validFrom": "2026-12-28",
+   "validTo": "2026-12-29",
+   "confidence": 0.0,
+   "status": "unmatched",
+   "club": false,
+   "pack": "1 kg",
+   "url": "https://www.lidl.at/q/api/category/c/essen-trinken/s10068374?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
    "promo": true
   },
   {
@@ -1633,85 +2357,29 @@
   {
    "store": "lidl",
    "source": "lidl_at",
-   "title": "DELUXE Frischer Rostbraten geschnitten",
-   "price": 9.99,
-   "validFrom": "2026-12-17",
-   "validTo": "2026-12-19",
-   "confidence": 0.0,
-   "status": "unmatched",
-   "club": false,
-   "pack": "450 g",
-   "url": "https://www.lidl.at/q/api/category/h/fleisch-gefluegel/h10095752?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
-   "promo": true
-  },
-  {
-   "store": "lidl",
-   "source": "lidl_at",
-   "title": "DELUXE Frisches Angus Rib Eye Steak",
-   "price": 10.99,
-   "validFrom": "2026-12-17",
-   "validTo": "2026-12-19",
-   "confidence": 0.0,
-   "status": "unmatched",
-   "club": false,
-   "pack": "250 g",
-   "url": "https://www.lidl.at/q/api/category/c/essen-trinken/s10068374?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
-   "promo": true
-  },
-  {
-   "store": "lidl",
-   "source": "lidl_at",
-   "title": "DELUXE Käseteller",
-   "price": 9.99,
-   "validFrom": "2026-12-17",
-   "validTo": "2026-12-19",
-   "confidence": 0.0,
-   "status": "unmatched",
-   "club": false,
-   "pack": "370 g",
-   "url": "https://www.lidl.at/q/api/category/c/essen-trinken/s10068374?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
-   "promo": true
-  },
-  {
-   "store": "lidl",
-   "source": "lidl_at",
-   "title": "DELUXE MSC Vitello Tonnato",
-   "price": 4.49,
-   "validFrom": "2026-12-17",
-   "validTo": "2026-12-19",
-   "confidence": 0.0,
-   "status": "unmatched",
-   "club": false,
-   "pack": "110 g",
-   "url": "https://www.lidl.at/q/api/category/c/essen-trinken/s10068374?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
-   "promo": true
-  },
-  {
-   "store": "lidl",
-   "source": "lidl_at",
-   "title": "DELUXE Pastetenteller",
+   "title": "DELUXE Crémeux de Normandie",
    "price": 2.99,
-   "validFrom": "2026-12-17",
-   "validTo": "2026-12-19",
+   "validFrom": "2026-12-28",
+   "validTo": "2026-12-29",
    "confidence": 0.0,
    "status": "unmatched",
    "club": false,
-   "pack": "200 g",
-   "url": "https://www.lidl.at/q/api/category/c/essen-trinken/s10068374?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
+   "pack": "150 g",
+   "url": "https://www.lidl.at/q/api/category/h/kaese-milchprodukte-eier/h10095761?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
    "promo": true
   },
   {
    "store": "lidl",
    "source": "lidl_at",
-   "title": "DELUXE Schweizer Raclette Platte",
-   "price": 4.49,
-   "validFrom": "2026-12-17",
-   "validTo": "2026-12-19",
+   "title": "DELUXE Raclettespeck",
+   "price": 3.49,
+   "validFrom": "2026-12-28",
+   "validTo": "2026-12-29",
    "confidence": 0.0,
    "status": "unmatched",
    "club": false,
-   "pack": "300 g",
-   "url": "https://www.lidl.at/q/api/category/h/tiefkuehlkost-gefrorene-lebensmittel/h10071049?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
+   "pack": "140 g",
+   "url": "https://www.lidl.at/q/api/category/h/fleisch-gefluegel/h10095752?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
    "promo": true
   },
   {
@@ -1726,6 +2394,35 @@
    "club": false,
    "pack": "300 g",
    "url": "https://www.lidl.at/q/api/category/c/essen-trinken/s10068374?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
+   "promo": true
+  },
+  {
+   "store": "lidl",
+   "source": "lidl_at",
+   "title": "DIAGEO Original",
+   "price": 12.99,
+   "originalPrice": 16.99,
+   "validFrom": "2026-12-23",
+   "validTo": "2026-12-24",
+   "confidence": 0.0,
+   "status": "unmatched",
+   "club": false,
+   "pack": "0.7 l",
+   "url": "https://www.lidl.at/q/api/category/h/wein-bier-spirituosen/h10096268?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
+   "promo": true
+  },
+  {
+   "store": "lidl",
+   "source": "lidl_at",
+   "title": "DULANO Putenaufschnitt",
+   "price": 3.49,
+   "validFrom": "2026-12-23",
+   "validTo": "2026-12-24",
+   "confidence": 0.0,
+   "status": "unmatched",
+   "club": false,
+   "pack": "300 g",
+   "url": "https://www.lidl.at/q/api/category/h/fleisch-gefluegel/h10095752?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
    "promo": true
   },
   {
@@ -1759,6 +2456,20 @@
   {
    "store": "lidl",
    "source": "lidl_at",
+   "title": "Duo",
+   "price": 1.59,
+   "validFrom": "2026-12-23",
+   "validTo": "2026-12-24",
+   "confidence": 0.0,
+   "status": "unmatched",
+   "club": false,
+   "pack": "160 g",
+   "url": "https://www.lidl.at/q/api/category/h/suessigkeiten-snacks/h10096205?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
+   "promo": true
+  },
+  {
+   "store": "lidl",
+   "source": "lidl_at",
    "title": "FAVORINA Edelmarzipan Stollen",
    "price": 5.99,
    "validFrom": "2026-11-05",
@@ -1787,6 +2498,92 @@
   {
    "store": "lidl",
    "source": "lidl_at",
+   "title": "FERRERO Küsschen",
+   "price": 4.99,
+   "validFrom": "2026-12-23",
+   "validTo": "2026-12-24",
+   "confidence": 0.0,
+   "status": "unmatched",
+   "club": false,
+   "pack": "267 g",
+   "url": "https://www.lidl.at/q/api/category/h/suessigkeiten-snacks/h10096205?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
+   "promo": true
+  },
+  {
+   "store": "lidl",
+   "source": "lidl_at",
+   "title": "FERRERO Pocket Coffee",
+   "price": 4.49,
+   "originalPrice": 5.49,
+   "validFrom": "2026-12-23",
+   "validTo": "2026-12-24",
+   "confidence": 0.0,
+   "status": "unmatched",
+   "club": false,
+   "pack": "225 g",
+   "url": "https://www.lidl.at/q/api/category/h/suessigkeiten-snacks/h10096205?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
+   "promo": true
+  },
+  {
+   "store": "lidl",
+   "source": "lidl_at",
+   "title": "FERRERO Raffaello",
+   "price": 3.49,
+   "originalPrice": 4.49,
+   "validFrom": "2026-12-23",
+   "validTo": "2026-12-24",
+   "confidence": 0.0,
+   "status": "unmatched",
+   "club": false,
+   "pack": "230 g",
+   "url": "https://www.lidl.at/q/api/category/h/suessigkeiten-snacks/h10096205?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
+   "promo": true
+  },
+  {
+   "store": "lidl",
+   "source": "lidl_at",
+   "title": "FREEWAY Tonicwater",
+   "price": 1.99,
+   "validFrom": "2026-12-28",
+   "validTo": "2026-12-29",
+   "confidence": 0.0,
+   "status": "unmatched",
+   "club": false,
+   "pack": "800 ml",
+   "url": "https://www.lidl.at/q/api/category/c/essen-trinken/s10068374?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
+   "promo": true
+  },
+  {
+   "store": "lidl",
+   "source": "lidl_at",
+   "title": "FREEWAY Tonicwater",
+   "price": 1.99,
+   "validFrom": "2026-12-28",
+   "validTo": "2026-12-29",
+   "confidence": 0.0,
+   "status": "unmatched",
+   "club": false,
+   "pack": "800 ml",
+   "url": "https://www.lidl.at/q/api/category/c/essen-trinken/s10068374?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
+   "promo": true
+  },
+  {
+   "store": "lidl",
+   "source": "lidl_at",
+   "title": "FREEWAY Tonicwater",
+   "price": 1.99,
+   "validFrom": "2026-12-28",
+   "validTo": "2026-12-29",
+   "confidence": 0.0,
+   "status": "unmatched",
+   "club": false,
+   "pack": "800 ml",
+   "url": "https://www.lidl.at/q/api/category/c/essen-trinken/s10068374?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
+   "promo": true
+  },
+  {
+   "store": "lidl",
+   "source": "lidl_at",
    "title": "Feine Extrawurst",
    "price": 3.99,
    "validFrom": "2026-12-21",
@@ -1795,6 +2592,121 @@
    "status": "unmatched",
    "club": false,
    "pack": "1 kg",
+   "url": "https://www.lidl.at/q/api/category/h/fleisch-gefluegel/h10095752?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
+   "promo": true
+  },
+  {
+   "store": "lidl",
+   "source": "lidl_at",
+   "title": "Feinkostsalat",
+   "price": 1.79,
+   "validFrom": "2026-12-28",
+   "validTo": "2026-12-29",
+   "confidence": 0.0,
+   "status": "unmatched",
+   "club": false,
+   "pack": "200 g",
+   "url": "https://www.lidl.at/q/api/category/h/fertiggerichte/h10071020?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
+   "promo": true
+  },
+  {
+   "store": "lidl",
+   "source": "lidl_at",
+   "title": "Feinkostsalat",
+   "price": 1.79,
+   "validFrom": "2026-12-28",
+   "validTo": "2026-12-29",
+   "confidence": 0.0,
+   "status": "unmatched",
+   "club": false,
+   "pack": "200 g",
+   "url": "https://www.lidl.at/q/api/category/h/fertiggerichte/h10071020?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
+   "promo": true
+  },
+  {
+   "store": "lidl",
+   "source": "lidl_at",
+   "title": "Feinkostsalat",
+   "price": 1.79,
+   "validFrom": "2026-12-28",
+   "validTo": "2026-12-29",
+   "confidence": 0.0,
+   "status": "unmatched",
+   "club": false,
+   "pack": "200 g",
+   "url": "https://www.lidl.at/q/api/category/h/fertiggerichte/h10071020?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
+   "promo": true
+  },
+  {
+   "store": "lidl",
+   "source": "lidl_at",
+   "title": "Feinkostsalat",
+   "price": 1.79,
+   "validFrom": "2026-12-28",
+   "validTo": "2026-12-29",
+   "confidence": 0.0,
+   "status": "unmatched",
+   "club": false,
+   "pack": "200 g",
+   "url": "https://www.lidl.at/q/api/category/h/fertiggerichte/h10071020?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
+   "promo": true
+  },
+  {
+   "store": "lidl",
+   "source": "lidl_at",
+   "title": "Frische Fondue Platte",
+   "price": 6.99,
+   "originalPrice": 9.99,
+   "validFrom": "2026-12-28",
+   "validTo": "2026-12-29",
+   "confidence": 0.0,
+   "status": "unmatched",
+   "club": false,
+   "pack": "500 g",
+   "url": "https://www.lidl.at/q/api/category/h/fleisch-gefluegel/h10095752?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
+   "promo": true
+  },
+  {
+   "store": "lidl",
+   "source": "lidl_at",
+   "title": "Frische Mini Raclette Rindsschnitzel",
+   "price": 6.49,
+   "originalPrice": 9.99,
+   "validFrom": "2026-12-28",
+   "validTo": "2026-12-29",
+   "confidence": 0.0,
+   "status": "unmatched",
+   "club": false,
+   "pack": "500 g",
+   "url": "https://www.lidl.at/q/api/category/h/fleisch-gefluegel/h10095752?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
+   "promo": true
+  },
+  {
+   "store": "lidl",
+   "source": "lidl_at",
+   "title": "Frische Racletteplatte gemischt",
+   "price": 6.99,
+   "originalPrice": 9.99,
+   "validFrom": "2026-12-23",
+   "validTo": "2026-12-24",
+   "confidence": 0.0,
+   "status": "unmatched",
+   "club": false,
+   "pack": "500 g",
+   "url": "https://www.lidl.at/q/api/category/h/fleisch-gefluegel/h10095752?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
+   "promo": true
+  },
+  {
+   "store": "lidl",
+   "source": "lidl_at",
+   "title": "GEFLÜGELHOF Frisches Putenfondue",
+   "price": 4.99,
+   "validFrom": "2026-12-21",
+   "validTo": "2026-12-22",
+   "confidence": 0.0,
+   "status": "unmatched",
+   "club": false,
+   "pack": "500 g",
    "url": "https://www.lidl.at/q/api/category/h/fleisch-gefluegel/h10095752?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
    "promo": true
   },
@@ -1829,44 +2741,15 @@
   {
    "store": "lidl",
    "source": "lidl_at",
-   "title": "HOHES C Vitamin Water",
-   "price": 1.29,
-   "validFrom": "2026-12-17",
-   "validTo": "2026-12-19",
+   "title": "HARIBO Vielfalt",
+   "price": 0.99,
+   "validFrom": "2026-12-28",
+   "validTo": "2026-12-29",
    "confidence": 0.0,
    "status": "unmatched",
    "club": false,
-   "pack": "0.5 l",
-   "url": "https://www.lidl.at/q/api/category/h/getraenke/h10071022?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
-   "promo": true
-  },
-  {
-   "store": "lidl",
-   "source": "lidl_at",
-   "title": "Hamburger",
-   "price": 9.99,
-   "validFrom": "2026-12-17",
-   "validTo": "2026-12-19",
-   "confidence": 0.0,
-   "status": "unmatched",
-   "club": false,
-   "pack": "800 g",
-   "url": "https://www.lidl.at/q/api/category/h/tiefkuehlkost-gefrorene-lebensmittel/h10071049?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
-   "promo": true
-  },
-  {
-   "store": "lidl",
-   "source": "lidl_at",
-   "title": "Hell",
-   "price": 0.79,
-   "originalPrice": 1.59,
-   "validFrom": "2026-12-17",
-   "validTo": "2026-12-19",
-   "confidence": 0.0,
-   "status": "unmatched",
-   "club": false,
-   "pack": "0.5 l",
-   "url": "https://www.lidl.at/q/api/category/h/wein-bier-spirituosen/h10096268?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
+   "pack": "175 g",
+   "url": "https://www.lidl.at/q/api/category/c/essen-trinken/s10068374?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
    "promo": true
   },
   {
@@ -1887,44 +2770,57 @@
   {
    "store": "lidl",
    "source": "lidl_at",
-   "title": "KINDER Choco Fresh",
-   "price": 1.79,
-   "originalPrice": 2.29,
-   "validFrom": "2026-12-17",
-   "validTo": "2026-12-19",
+   "title": "Jägermeister Automat",
+   "price": 37.99,
+   "validFrom": "2026-12-28",
+   "validTo": "2026-12-29",
    "confidence": 0.0,
    "status": "unmatched",
    "club": false,
-   "pack": "102.5 g",
-   "url": "https://www.lidl.at/q/api/category/h/kaese-milchprodukte-eier/h10095761?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
+   "pack": "1.2 l",
+   "url": "https://www.lidl.at/q/api/category/h/wein-bier-spirituosen/h10096268?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
    "promo": true
   },
   {
    "store": "lidl",
    "source": "lidl_at",
-   "title": "Krapfen mit Marillenfüllung 12er",
-   "price": 3.99,
-   "validFrom": "2026-12-17",
-   "validTo": "2026-12-19",
+   "title": "KAISER Fasstyp Märzenbier",
+   "price": 13.8,
+   "originalPrice": 24.4,
+   "validFrom": "2026-12-23",
+   "validTo": "2026-12-24",
    "confidence": 0.0,
    "status": "unmatched",
    "club": false,
-   "pack": "900 g",
-   "url": "https://www.lidl.at/q/api/category/c/essen-trinken/s10068374?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
+   "pack": "10 l",
+   "url": "https://www.lidl.at/q/api/category/h/wein-bier-spirituosen/h10096268?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
    "promo": true
   },
   {
    "store": "lidl",
    "source": "lidl_at",
-   "title": "Käsescheiben",
-   "price": 1.49,
-   "originalPrice": 2.79,
-   "validFrom": "2026-12-17",
-   "validTo": "2026-12-19",
+   "title": "Kleiner Klopfer",
+   "price": 9.99,
+   "validFrom": "2026-12-28",
+   "validTo": "2026-12-29",
    "confidence": 0.0,
    "status": "unmatched",
    "club": false,
-   "pack": "150 g",
+   "pack": "0.5 l",
+   "url": "https://www.lidl.at/q/api/category/h/wein-bier-spirituosen/h10096268?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
+   "promo": true
+  },
+  {
+   "store": "lidl",
+   "source": "lidl_at",
+   "title": "Kräuterbutter",
+   "price": 1.59,
+   "validFrom": "2026-12-28",
+   "validTo": "2026-12-29",
+   "confidence": 0.0,
+   "status": "unmatched",
+   "club": false,
+   "pack": "100 g",
    "url": "https://www.lidl.at/q/api/category/h/kaese-milchprodukte-eier/h10095761?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
    "promo": true
   },
@@ -1945,29 +2841,43 @@
   {
    "store": "lidl",
    "source": "lidl_at",
-   "title": "METZGERFRISCH Frisches Putenfondue",
-   "price": 4.99,
-   "validFrom": "2026-12-21",
-   "validTo": "2026-12-22",
+   "title": "Limonade",
+   "price": 1.79,
+   "validFrom": "2026-12-28",
+   "validTo": "2026-12-29",
    "confidence": 0.0,
    "status": "unmatched",
    "club": false,
-   "pack": "500 g",
-   "url": "https://www.lidl.at/q/api/category/h/fleisch-gefluegel/h10095752?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
+   "pack": "1.25 l",
+   "url": "https://www.lidl.at/q/api/category/h/getraenke/h10071022?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
    "promo": true
   },
   {
    "store": "lidl",
    "source": "lidl_at",
-   "title": "MILBONA Roquefort AOP",
-   "price": 2.79,
-   "validFrom": "2026-12-17",
-   "validTo": "2026-12-19",
+   "title": "MARTINI Bellini",
+   "price": 5.99,
+   "validFrom": "2026-12-28",
+   "validTo": "2026-12-29",
    "confidence": 0.0,
    "status": "unmatched",
    "club": false,
-   "pack": "100 g",
-   "url": "https://www.lidl.at/q/api/category/c/essen-trinken/s10068374?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
+   "pack": "0.75 l",
+   "url": "https://www.lidl.at/q/api/category/h/wein-bier-spirituosen/h10096268?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
+   "promo": true
+  },
+  {
+   "store": "lidl",
+   "source": "lidl_at",
+   "title": "MARTINI Mimosa",
+   "price": 5.99,
+   "validFrom": "2026-12-28",
+   "validTo": "2026-12-29",
+   "confidence": 0.0,
+   "status": "unmatched",
+   "club": false,
+   "pack": "0.75 l",
+   "url": "https://www.lidl.at/q/api/category/h/wein-bier-spirituosen/h10096268?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
    "promo": true
   },
   {
@@ -1987,14 +2897,71 @@
   {
    "store": "lidl",
    "source": "lidl_at",
-   "title": "Messino",
-   "price": 1.99,
-   "validFrom": "2026-12-17",
-   "validTo": "2026-12-19",
+   "title": "Monte Mega",
+   "price": 1.69,
+   "validFrom": "2026-12-28",
+   "validTo": "2026-12-29",
    "confidence": 0.0,
    "status": "unmatched",
    "club": false,
-   "pack": "125 g",
+   "pack": "400 g",
+   "url": "https://www.lidl.at/q/api/category/h/kaese-milchprodukte-eier/h10095761?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
+   "promo": true
+  },
+  {
+   "store": "lidl",
+   "source": "lidl_at",
+   "title": "MÜLLER Milchreis",
+   "price": 0.59,
+   "originalPrice": 1.09,
+   "validFrom": "2026-12-23",
+   "validTo": "2026-12-24",
+   "confidence": 0.0,
+   "status": "unmatched",
+   "club": false,
+   "pack": "200 g",
+   "url": "https://www.lidl.at/q/api/category/h/kaese-milchprodukte-eier/h10095761?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
+   "promo": true
+  },
+  {
+   "store": "lidl",
+   "source": "lidl_at",
+   "title": "Märzenbier",
+   "price": 8.99,
+   "validFrom": "2026-12-28",
+   "validTo": "2026-12-29",
+   "confidence": 0.0,
+   "status": "unmatched",
+   "club": false,
+   "pack": "10 l",
+   "url": "https://www.lidl.at/q/api/category/h/wein-bier-spirituosen/h10096268?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
+   "promo": true
+  },
+  {
+   "store": "lidl",
+   "source": "lidl_at",
+   "title": "NESTLÉ 2 Kammer-Joghurt",
+   "price": 3.59,
+   "validFrom": "2026-12-28",
+   "validTo": "2026-12-29",
+   "confidence": 0.0,
+   "status": "unmatched",
+   "club": false,
+   "pack": "720 g",
+   "url": "https://www.lidl.at/q/api/category/h/kaese-milchprodukte-eier/h10095761?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
+   "promo": true
+  },
+  {
+   "store": "lidl",
+   "source": "lidl_at",
+   "title": "NESTLÉ After Eight",
+   "price": 2.99,
+   "validFrom": "2026-12-23",
+   "validTo": "2026-12-24",
+   "confidence": 0.0,
+   "status": "unmatched",
+   "club": false,
+   "pack": "200 g",
    "url": "https://www.lidl.at/q/api/category/h/suessigkeiten-snacks/h10096205?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
    "promo": true
   },
@@ -2044,15 +3011,15 @@
   {
    "store": "lidl",
    "source": "lidl_at",
-   "title": "Nutella Muffins",
-   "price": 3.99,
-   "validFrom": "2026-12-17",
-   "validTo": "2026-12-19",
+   "title": "ORIGINAL WAGNER Piccolinis 40er",
+   "price": 12.99,
+   "validFrom": "2026-12-28",
+   "validTo": "2026-12-29",
    "confidence": 0.0,
    "status": "unmatched",
    "club": false,
-   "pack": "264 g",
-   "url": "https://www.lidl.at/q/api/category/h/backwaren/h10096086?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
+   "pack": "1.2 kg",
+   "url": "https://www.lidl.at/q/api/category/h/tiefkuehlkost-gefrorene-lebensmittel/h10071049?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
    "promo": true
   },
   {
@@ -2072,15 +3039,73 @@
   {
    "store": "lidl",
    "source": "lidl_at",
-   "title": "Raclettekäse mit Pfeffer",
-   "price": 2.29,
-   "validFrom": "2026-12-17",
-   "validTo": "2026-12-19",
+   "title": "Partykranz",
+   "price": 1.49,
+   "validFrom": "2026-12-23",
+   "validTo": "2026-12-24",
    "confidence": 0.0,
    "status": "unmatched",
    "club": false,
-   "pack": "150 g",
+   "pack": "250 g",
+   "url": "https://www.lidl.at/q/api/category/c/essen-trinken/s10068374?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
+   "promo": true
+  },
+  {
+   "store": "lidl",
+   "source": "lidl_at",
+   "title": "Pingui",
+   "price": 1.79,
+   "originalPrice": 2.19,
+   "validFrom": "2026-12-23",
+   "validTo": "2026-12-24",
+   "confidence": 0.0,
+   "status": "unmatched",
+   "club": false,
+   "pack": "120 g",
    "url": "https://www.lidl.at/q/api/category/h/kaese-milchprodukte-eier/h10095761?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
+   "promo": true
+  },
+  {
+   "store": "lidl",
+   "source": "lidl_at",
+   "title": "Pingui 4er",
+   "price": 1.79,
+   "originalPrice": 2.19,
+   "validFrom": "2026-12-23",
+   "validTo": "2026-12-24",
+   "confidence": 0.0,
+   "status": "unmatched",
+   "club": false,
+   "pack": "120 g",
+   "url": "https://www.lidl.at/q/api/category/h/kaese-milchprodukte-eier/h10095761?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
+   "promo": true
+  },
+  {
+   "store": "lidl",
+   "source": "lidl_at",
+   "title": "Premium Käse-Selektion",
+   "price": 7.99,
+   "validFrom": "2026-12-28",
+   "validTo": "2026-12-29",
+   "confidence": 0.0,
+   "status": "unmatched",
+   "club": false,
+   "pack": "1000 g",
+   "url": "https://www.lidl.at/q/api/category/h/kaese-milchprodukte-eier/h10095761?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
+   "promo": true
+  },
+  {
+   "store": "lidl",
+   "source": "lidl_at",
+   "title": "Ron Diplomatico Reserva",
+   "price": 13.49,
+   "validFrom": "2026-12-28",
+   "validTo": "2026-12-29",
+   "confidence": 0.0,
+   "status": "unmatched",
+   "club": false,
+   "pack": "0.35 l",
+   "url": "https://www.lidl.at/q/api/category/h/wein-bier-spirituosen/h10096268?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
    "promo": true
   },
   {
@@ -2100,16 +3125,16 @@
   {
    "store": "lidl",
    "source": "lidl_at",
-   "title": "Saletti",
-   "price": 1.86,
-   "originalPrice": 2.79,
-   "validFrom": "2026-12-17",
-   "validTo": "2026-12-19",
+   "title": "SCHOGETTEN Schogetten",
+   "price": 0.99,
+   "originalPrice": 1.79,
+   "validFrom": "2026-12-28",
+   "validTo": "2026-12-29",
    "confidence": 0.0,
    "status": "unmatched",
    "club": false,
    "pack": "100 g",
-   "url": "https://www.lidl.at/q/api/category/h/fleisch-gefluegel/h10095752?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
+   "url": "https://www.lidl.at/q/api/category/c/essen-trinken/s10068374?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
    "promo": true
   },
   {
@@ -2125,6 +3150,20 @@
    "club": false,
    "pack": "240 ml",
    "url": "https://www.lidl.at/q/api/category/h/oele-gewuerze-saucen/h10096110?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
+   "promo": true
+  },
+  {
+   "store": "lidl",
+   "source": "lidl_at",
+   "title": "Schafkäse",
+   "price": 2.39,
+   "validFrom": "2026-12-28",
+   "validTo": "2026-12-29",
+   "confidence": 0.0,
+   "status": "unmatched",
+   "club": false,
+   "pack": "180 g",
+   "url": "https://www.lidl.at/q/api/category/c/essen-trinken/s10068374?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
    "promo": true
   },
   {
@@ -2216,15 +3255,30 @@
   {
    "store": "lidl",
    "source": "lidl_at",
-   "title": "VITA D'OR Sonneblumenöl",
-   "price": 2.35,
-   "validFrom": "2026-12-17",
-   "validTo": "2026-12-19",
+   "title": "UNILEVER Cremissimo",
+   "price": 2.99,
+   "originalPrice": 4.99,
+   "validFrom": "2026-12-28",
+   "validTo": "2026-12-29",
    "confidence": 0.0,
    "status": "unmatched",
    "club": false,
    "pack": "1 l",
-   "url": "https://www.lidl.at/q/api/category/c/essen-trinken/s10068374?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
+   "url": "https://www.lidl.at/q/api/category/h/tiefkuehlkost-gefrorene-lebensmittel/h10071049?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
+   "promo": true
+  },
+  {
+   "store": "lidl",
+   "source": "lidl_at",
+   "title": "WIESENTALER Almaufschnitt",
+   "price": 4.29,
+   "validFrom": "2026-12-28",
+   "validTo": "2026-12-29",
+   "confidence": 0.0,
+   "status": "unmatched",
+   "club": false,
+   "pack": "280 g",
+   "url": "https://www.lidl.at/q/api/category/h/fleisch-gefluegel/h10095752?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
    "promo": true
   },
   {
@@ -2244,72 +3298,57 @@
   {
    "store": "lidl",
    "source": "lidl_at",
-   "title": "WIESENTALER Frische Maishendl Keulenschnitzel",
-   "price": 4.99,
-   "validFrom": "2026-12-17",
-   "validTo": "2026-12-19",
+   "title": "WIESENTALER Cabanossi Klassik",
+   "price": 2.99,
+   "validFrom": "2026-12-23",
+   "validTo": "2026-12-24",
    "confidence": 0.0,
    "status": "unmatched",
    "club": false,
-   "pack": "1 kg",
+   "pack": "400 g",
    "url": "https://www.lidl.at/q/api/category/h/fleisch-gefluegel/h10095752?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
    "promo": true
   },
   {
    "store": "lidl",
    "source": "lidl_at",
-   "title": "WIESENTALER Frisches Faschiertes gemischt",
-   "price": 4.99,
-   "validFrom": "2026-12-17",
-   "validTo": "2026-12-19",
+   "title": "WIESENTALER Frische Maishendl Innenfilets",
+   "price": 6.99,
+   "validFrom": "2026-12-28",
+   "validTo": "2026-12-29",
    "confidence": 0.0,
    "status": "unmatched",
    "club": false,
-   "pack": "500 g",
-   "url": "https://www.lidl.at/q/api/category/c/essen-trinken/s10068374?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
+   "pack": "700 g",
+   "url": "https://www.lidl.at/q/api/category/h/fleisch-gefluegel/h10095752?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
    "promo": true
   },
   {
    "store": "lidl",
    "source": "lidl_at",
-   "title": "WIESENTALER Hausgeselchtes oder Schwarzwälder",
-   "price": 1.79,
-   "originalPrice": 2.79,
-   "validFrom": "2026-12-17",
-   "validTo": "2026-12-19",
+   "title": "WIESENTALER Frisches Maishendl Fondue Filet gewürfelt",
+   "price": 3.99,
+   "originalPrice": 5.69,
+   "validFrom": "2026-12-23",
+   "validTo": "2026-12-24",
    "confidence": 0.0,
    "status": "unmatched",
    "club": false,
-   "pack": "150 g",
-   "url": "https://www.lidl.at/q/api/category/c/essen-trinken/s10068374?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
+   "pack": "400 g",
+   "url": "https://www.lidl.at/q/api/category/h/fleisch-gefluegel/h10095752?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
    "promo": true
   },
   {
    "store": "lidl",
    "source": "lidl_at",
-   "title": "WIESENTALER Saletti",
-   "price": 1.86,
-   "originalPrice": 2.79,
-   "validFrom": "2026-12-17",
-   "validTo": "2026-12-19",
+   "title": "Wiesentaler Schweinsrüssel",
+   "price": 3.29,
+   "validFrom": "2026-12-28",
+   "validTo": "2026-12-29",
    "confidence": 0.0,
    "status": "unmatched",
    "club": false,
-   "pack": "100 g",
-   "url": "https://www.lidl.at/q/api/category/c/essen-trinken/s10068374?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
-   "promo": true
-  },
-  {
-   "store": "lidl",
-   "source": "lidl_at",
-   "title": "Weidegans",
-   "price": 13.99,
-   "validFrom": "2026-12-17",
-   "validTo": "2026-12-19",
-   "confidence": 0.0,
-   "status": "unmatched",
-   "club": false,
-   "pack": "1 kg",
+   "pack": "350 g",
    "url": "https://www.lidl.at/q/api/category/h/fleisch-gefluegel/h10095752?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
    "promo": true
   },
@@ -2324,38 +3363,24 @@
    "status": "unmatched",
    "club": false,
    "pack": "232 g",
-   "url": "https://www.lidl.at/q/api/category/c/essen-trinken/s10068374?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
+   "url": "https://www.lidl.at/q/api/category/h/kaese-milchprodukte-eier/h10095761?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
    "promo": true
   },
   {
    "store": "lidl",
    "source": "lidl_at",
-   "title": "Ćevapčići",
-   "price": 9.99,
-   "validFrom": "2026-12-17",
-   "validTo": "2026-12-19",
+   "title": "Zweigelt Cuvée",
+   "price": 2.99,
+   "validFrom": "2026-12-23",
+   "validTo": "2026-12-24",
    "confidence": 0.0,
    "status": "unmatched",
    "club": false,
-   "pack": "800 g",
-   "url": "https://www.lidl.at/q/api/category/h/fleisch-gefluegel/h10095752?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
-   "promo": true
-  },
-  {
-   "store": "lidl",
-   "source": "lidl_at",
-   "title": "Ćevapčići",
-   "price": 9.99,
-   "validFrom": "2026-12-17",
-   "validTo": "2026-12-19",
-   "confidence": 0.0,
-   "status": "unmatched",
-   "club": false,
-   "pack": "800 g",
-   "url": "https://www.lidl.at/q/api/category/h/tiefkuehlkost-gefrorene-lebensmittel/h10071049?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
+   "pack": "0.75 l",
+   "url": "https://www.lidl.at/q/api/category/h/wein-bier-spirituosen/h10096268?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
    "promo": true
   }
  ],
- "reviewTotal": 29,
- "unmatchedTotal": 79
+ "reviewTotal": 36,
+ "unmatchedTotal": 119
 }

@@ -2,21 +2,21 @@
  "v": 1,
  "market": "at",
  "currency": "EUR",
- "run": "2026-12-19T07:21:39+00:00",
- "today": "2026-12-19",
+ "run": "2026-12-20T07:28:03+00:00",
+ "today": "2026-12-20",
  "sources": {
   "lidl_at": {
    "source": "lidl_at",
    "ok": true,
-   "count": 124,
+   "count": 170,
    "error": null,
    "stores": {
-    "lidl": 124
+    "lidl": 170
    },
-   "requests": 15,
-   "elapsed_s": 14.2,
+   "requests": 16,
+   "elapsed_s": 15.2,
    "notes": [
-    "15 categories, 124 products"
+    "16 categories, 170 products"
    ],
    "tier": "primary",
    "market": "at"
@@ -24,9 +24,9 @@
  },
  "hosts": {
   "www.lidl.at": {
-   "requests": 15,
+   "requests": 16,
    "statuses": {
-    "200": 15
+    "200": 16
    },
    "server": "myracloud",
    "cf_mitigated": null
@@ -63,6 +63,6 @@
   "penny",
   "mpreis"
  ],
- "requests_made": 15,
+ "requests_made": 16,
  "cache_hits": 0
 }
