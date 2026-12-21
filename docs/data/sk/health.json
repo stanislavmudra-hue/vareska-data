@@ -1,38 +1,38 @@
 {
  "market": "sk",
  "currency": "EUR",
- "date": "2026-12-20",
- "generatedAt": "2026-12-20T07:28:30Z",
- "status": "ok",
+ "date": "2026-12-21",
+ "generatedAt": "2026-12-21T08:17:34Z",
+ "status": "warning",
  "ok": true,
  "run": {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "startedAt": null,
-  "finishedAt": "2026-12-20T07:28:30Z",
+  "finishedAt": "2026-12-21T08:17:34Z",
   "durationSec": null,
-  "offers": 22,
-  "deals": 5,
-  "priced": 21,
-  "matched": 8,
-  "review": 8,
-  "unmatched": 5,
+  "offers": 9,
+  "deals": 2,
+  "priced": 17,
+  "matched": 3,
+  "review": 4,
+  "unmatched": 2,
   "ok": true
  },
- "lastSuccessfulRun": "2026-12-20",
- "pricesUpdated": "2026-12-20",
+ "lastSuccessfulRun": "2026-12-21",
+ "pricesUpdated": "2026-12-21",
  "sources": {
   "lidl_sk": {
    "label": "lidl_sk",
    "ok": true,
    "skipped": false,
-   "items": 22,
-   "matched": 8,
+   "items": 9,
+   "matched": 3,
    "requests": 2,
    "durationSec": 1.5,
    "error": null,
    "robots": null,
    "notes": [
-    "0 categories, 22 products"
+    "0 categories, 9 products"
    ],
    "tier": "primary",
    "fetchedAt": null
@@ -47,9 +47,9 @@
    "notFetched": true
   },
   "lidl": {
-   "priced": 21,
-   "deals": 5,
-   "rowsToday": 8,
+   "priced": 17,
+   "deals": 2,
+   "rowsToday": 3,
    "missingToday": false,
    "notFetched": false
   },
@@ -98,43 +98,15 @@
   "fresh"
  ],
  "stale": 14,
- "dropped": 0,
- "warnings": [],
+ "dropped": 5,
+ "warnings": [
+  "5 stale price(s) dropped (> 21 days)"
+ ],
  "validation": {
   "ok": true,
   "errors": []
  },
  "recentRuns": [
-  {
-   "date": "2026-12-07",
-   "market": "sk",
-   "generatedAt": "2026-12-07T10:51:56Z",
-   "durationSec": null,
-   "status": "ok",
-   "ok": true,
-   "offers": 16,
-   "perSource": {
-    "lidl_sk": 16
-   },
-   "matched": 7,
-   "review": 5,
-   "unmatched": 4,
-   "deals": 6,
-   "priced": 19,
-   "pairsPriced": 19,
-   "perStore": {
-    "tesco": 0,
-    "lidl": 19,
-    "kaufland": 0,
-    "billa": 0,
-    "coopJednota": 0,
-    "terno": 0,
-    "fresh": 0
-   },
-   "stale": 15,
-   "dropped": 0,
-   "warnings": 0
-  },
   {
    "date": "2026-12-08",
    "market": "sk",
@@ -524,6 +496,36 @@
    "stale": 14,
    "dropped": 0,
    "warnings": 0
+  },
+  {
+   "date": "2026-12-21",
+   "market": "sk",
+   "generatedAt": "2026-12-21T08:17:34Z",
+   "durationSec": null,
+   "status": "warning",
+   "ok": true,
+   "offers": 9,
+   "perSource": {
+    "lidl_sk": 9
+   },
+   "matched": 3,
+   "review": 4,
+   "unmatched": 2,
+   "deals": 2,
+   "priced": 17,
+   "pairsPriced": 17,
+   "perStore": {
+    "tesco": 0,
+    "lidl": 17,
+    "kaufland": 0,
+    "billa": 0,
+    "coopJednota": 0,
+    "terno": 0,
+    "fresh": 0
+   },
+   "stale": 14,
+   "dropped": 5,
+   "warnings": 1
   }
  ]
 }

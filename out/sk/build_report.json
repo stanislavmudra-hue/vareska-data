@@ -5,31 +5,31 @@
  "catalogPath": "catalog/ingredients.json",
  "catalogSize": 1191,
  "skipped": {},
- "previousUpdated": "2026-12-19",
- "today": "2026-12-20",
- "rows": 8,
+ "previousUpdated": "2026-12-20",
+ "today": "2026-12-21",
+ "rows": 3,
  "rowsPerStore": {
-  "lidl": 8
+  "lidl": 3
  },
  "rowsPerSource": {
-  "lidl_sk": 8
+  "lidl_sk": 3
  },
- "promoRows": 6,
+ "promoRows": 3,
  "clubRows": 0,
- "ingredientsPriced": 21,
- "pairsPriced": 21,
- "pairsFresh": 7,
- "pairsFromPromoOnly": 5,
+ "ingredientsPriced": 17,
+ "pairsPriced": 17,
+ "pairsFresh": 3,
+ "pairsFromPromoOnly": 3,
  "storesPriced": {
   "tesco": 0,
-  "lidl": 21,
+  "lidl": 17,
   "kaufland": 0,
   "billa": 0,
   "coopJednota": 0,
   "terno": 0,
   "fresh": 0
  },
- "deals": 5,
+ "deals": 2,
  "dealsCarried": 0,
  "stale": [
   {
@@ -37,7 +37,7 @@
    "store": "lidl",
    "czkPerKg": 15.1,
    "lastSeen": "2026-12-13",
-   "ageDays": 7,
+   "ageDays": 8,
    "reason": "not_matched_today"
   },
   {
@@ -45,15 +45,15 @@
    "store": "lidl",
    "czkPerKg": 1.8,
    "lastSeen": "2026-12-13",
-   "ageDays": 7,
+   "ageDays": 8,
    "reason": "not_matched_today"
   },
   {
-   "ingredientId": "dzus_pomerancovy",
+   "ingredientId": "citron",
    "store": "lidl",
-   "czkPerKg": 1.9,
-   "lastSeen": "2026-11-29",
-   "ageDays": 21,
+   "czkPerKg": 2.0,
+   "lastSeen": "2026-12-20",
+   "ageDays": 1,
    "reason": "not_matched_today"
   },
   {
@@ -61,7 +61,7 @@
    "store": "lidl",
    "czkPerKg": 5.4,
    "lastSeen": "2026-12-13",
-   "ageDays": 7,
+   "ageDays": 8,
    "reason": "not_matched_today"
   },
   {
@@ -69,7 +69,15 @@
    "store": "lidl",
    "czkPerKg": 6.5,
    "lastSeen": "2026-12-06",
-   "ageDays": 14,
+   "ageDays": 15,
+   "reason": "not_matched_today"
+  },
+  {
+   "ingredientId": "kachna_cela",
+   "store": "lidl",
+   "czkPerKg": 3.0,
+   "lastSeen": "2026-12-20",
+   "ageDays": 1,
    "reason": "not_matched_today"
   },
   {
@@ -77,23 +85,23 @@
    "store": "lidl",
    "czkPerKg": 7.5,
    "lastSeen": "2026-12-06",
-   "ageDays": 14,
+   "ageDays": 15,
    "reason": "not_matched_today"
   },
   {
-   "ingredientId": "kompot_ananasovy",
+   "ingredientId": "kondenzovane_mleko",
    "store": "lidl",
-   "czkPerKg": 2.9,
-   "lastSeen": "2026-11-29",
-   "ageDays": 21,
+   "czkPerKg": 3.8,
+   "lastSeen": "2026-12-20",
+   "ageDays": 1,
    "reason": "not_matched_today"
   },
   {
-   "ingredientId": "kureci_stehna",
+   "ingredientId": "korbaciky",
    "store": "lidl",
-   "czkPerKg": 2.6,
-   "lastSeen": "2026-11-29",
-   "ageDays": 21,
+   "czkPerKg": 9.9,
+   "lastSeen": "2026-12-20",
+   "ageDays": 1,
    "reason": "not_matched_today"
   },
   {
@@ -101,7 +109,7 @@
    "store": "lidl",
    "czkPerKg": 4.8,
    "lastSeen": "2026-12-13",
-   "ageDays": 7,
+   "ageDays": 8,
    "reason": "not_matched_today"
   },
   {
@@ -109,15 +117,15 @@
    "store": "lidl",
    "czkPerKg": 3.2,
    "lastSeen": "2026-12-13",
-   "ageDays": 7,
+   "ageDays": 8,
    "reason": "not_matched_today"
   },
   {
-   "ingredientId": "rajcata_cherry",
+   "ingredientId": "pomeranc",
    "store": "lidl",
-   "czkPerKg": 3.4,
-   "lastSeen": "2026-11-29",
-   "ageDays": 21,
+   "czkPerKg": 1.0,
+   "lastSeen": "2026-12-20",
+   "ageDays": 1,
    "reason": "not_matched_today"
   },
   {
@@ -125,7 +133,7 @@
    "store": "lidl",
    "czkPerKg": 6.7,
    "lastSeen": "2026-12-13",
-   "ageDays": 7,
+   "ageDays": 8,
    "reason": "not_matched_today"
   },
   {
@@ -133,21 +141,49 @@
    "store": "lidl",
    "czkPerKg": 4.0,
    "lastSeen": "2026-12-06",
-   "ageDays": 14,
+   "ageDays": 15,
    "reason": "not_matched_today"
+  }
+ ],
+ "staleCount": 14,
+ "dropped": [
+  {
+   "ingredientId": "dzus_pomerancovy",
+   "store": "lidl",
+   "czkPerKg": 1.9,
+   "lastSeen": "2026-11-29",
+   "ageDays": 22
+  },
+  {
+   "ingredientId": "kompot_ananasovy",
+   "store": "lidl",
+   "czkPerKg": 2.9,
+   "lastSeen": "2026-11-29",
+   "ageDays": 22
+  },
+  {
+   "ingredientId": "kureci_stehna",
+   "store": "lidl",
+   "czkPerKg": 2.6,
+   "lastSeen": "2026-11-29",
+   "ageDays": 22
+  },
+  {
+   "ingredientId": "rajcata_cherry",
+   "store": "lidl",
+   "czkPerKg": 3.4,
+   "lastSeen": "2026-11-29",
+   "ageDays": 22
   },
   {
    "ingredientId": "veprovy_bucek",
    "store": "lidl",
    "czkPerKg": 3.5,
    "lastSeen": "2026-11-29",
-   "ageDays": 21,
-   "reason": "not_matched_today"
+   "ageDays": 22
   }
  ],
- "staleCount": 14,
- "dropped": [],
- "droppedCount": 0,
+ "droppedCount": 5,
  "storesMissing": [
   "tesco",
   "kaufland",
