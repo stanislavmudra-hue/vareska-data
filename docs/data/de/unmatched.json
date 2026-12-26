@@ -1,5 +1,5 @@
 {
- "date": "2026-12-25",
+ "date": "2026-12-26",
  "review": [
   {
    "ingredientId": "amaretto",
@@ -269,27 +269,26 @@
    "promo": false
   },
   {
-   "ingredientId": "gin",
+   "ingredientId": "vodka",
    "store": "lidl",
    "source": "lidl_de",
-   "title": "Gin Collection Ginpaket 4 x 0,05 l, 37,5-40% Vol",
-   "czkPerKg": 37.18,
-   "price": 6.99,
-   "originalPrice": 9.99,
-   "confidence": 0.725,
+   "title": "ABSOLUT Vodka 1,75-l-Flasche 40% Vol",
+   "czkPerKg": 20.05,
+   "price": 32.99,
+   "confidence": 0.714,
    "status": "review",
    "club": false,
    "suggestions": [
     {
-     "ingredientId": "gin",
-     "score": 0.725,
-     "via": "Gin",
-     "nameCs": "gin",
-     "name": "Gin"
+     "ingredientId": "vodka",
+     "score": 0.714,
+     "via": "vodka",
+     "nameCs": "vodka",
+     "name": "Wodka"
     },
     {
      "ingredientId": "chleb_celozrnny",
-     "score": 0.27,
+     "score": 0.285,
      "via": "Vollkornbrot",
      "nameCs": "celozrnný chléb",
      "name": "Vollkornbrot",
@@ -299,7 +298,7 @@
     },
     {
      "ingredientId": "cokolada_mlecna",
-     "score": 0.27,
+     "score": 0.285,
      "via": "Vollmilchschokolade",
      "nameCs": "mléčná čokoláda",
      "name": "Vollmilchschokolade",
@@ -309,15 +308,15 @@
     }
    ],
    "url": "https://www.lidl.de/q/api/category/c/essen-trinken/s10068374?assortment=DE&locale=de_DE&version=v2.0.0&fetchsize=200",
-   "promo": true
+   "promo": false
   },
   {
    "ingredientId": "vodka",
    "store": "lidl",
    "source": "lidl_de",
-   "title": "ABSOLUT Vodka 1,75-l-Flasche 40% Vol",
-   "czkPerKg": 20.05,
-   "price": 32.99,
+   "title": "BELVEDERE BIO Organic Vodka 40% Vol",
+   "czkPerKg": 48.62,
+   "price": 31.99,
    "confidence": 0.714,
    "status": "review",
    "club": false,
@@ -381,6 +380,48 @@
    "ingredientId": "ouzo",
    "store": "lidl",
    "source": "lidl_de",
+   "title": "KORIFEOS Ouzo 0,7-l 40% Vol",
+   "czkPerKg": 13.52,
+   "price": 8.99,
+   "confidence": 0.714,
+   "status": "review",
+   "club": false,
+   "suggestions": [
+    {
+     "ingredientId": "ouzo",
+     "score": 0.714,
+     "via": "Ouzo",
+     "nameCs": "ouzo",
+     "name": "Ouzo"
+    },
+    {
+     "ingredientId": "chleb_celozrnny",
+     "score": 0.285,
+     "via": "Vollkornbrot",
+     "nameCs": "celozrnný chléb",
+     "name": "Vollkornbrot",
+     "reasons": [
+      "hint-category:bakery"
+     ]
+    },
+    {
+     "ingredientId": "cokolada_mlecna",
+     "score": 0.285,
+     "via": "Vollmilchschokolade",
+     "nameCs": "mléčná čokoláda",
+     "name": "Vollmilchschokolade",
+     "reasons": [
+      "hint-category:other"
+     ]
+    }
+   ],
+   "url": "https://www.lidl.de/q/api/category/c/essen-trinken/s10068374?assortment=DE&locale=de_DE&version=v2.0.0&fetchsize=200",
+   "promo": false
+  },
+  {
+   "ingredientId": "ouzo",
+   "store": "lidl",
+   "source": "lidl_de",
    "title": "ZACHOS Ouzo 38% Vol",
    "czkPerKg": 10.52,
    "price": 6.99,
@@ -420,92 +461,6 @@
    "promo": false
   },
   {
-   "ingredientId": "rum",
-   "store": "lidl",
-   "source": "lidl_de",
-   "title": "DELUXE Rum 7 Jahre Bourbon Cask 40% Vol",
-   "czkPerKg": 23.3,
-   "price": 10.95,
-   "originalPrice": 13.99,
-   "confidence": 0.696,
-   "status": "review",
-   "club": false,
-   "suggestions": [
-    {
-     "ingredientId": "rum",
-     "score": 0.696,
-     "via": "Rum",
-     "nameCs": "rum",
-     "name": "Rum"
-    },
-    {
-     "ingredientId": "rumove_aroma",
-     "score": 0.278,
-     "via": "Rumaroma",
-     "nameCs": "rumové aroma",
-     "name": "Rumaroma",
-     "reasons": [
-      "hint-category:other"
-     ]
-    },
-    {
-     "ingredientId": "chleb_celozrnny",
-     "score": 0.259,
-     "via": "Vollkornbrot",
-     "nameCs": "celozrnný chléb",
-     "name": "Vollkornbrot",
-     "reasons": [
-      "hint-category:bakery"
-     ]
-    }
-   ],
-   "url": "https://www.lidl.de/q/api/category/c/essen-trinken/s10068374?assortment=DE&locale=de_DE&version=v2.0.0&fetchsize=200",
-   "promo": true
-  },
-  {
-   "ingredientId": "brandy",
-   "store": "lidl",
-   "source": "lidl_de",
-   "title": "Brandy de Jerez Solera Reserva 36% Vol",
-   "czkPerKg": 18.22,
-   "price": 11.99,
-   "originalPrice": 14.99,
-   "confidence": 0.674,
-   "status": "review",
-   "club": false,
-   "suggestions": [
-    {
-     "ingredientId": "brandy",
-     "score": 0.674,
-     "via": "Brandy",
-     "nameCs": "brandy",
-     "name": "Brandy"
-    },
-    {
-     "ingredientId": "chleb_celozrnny",
-     "score": 0.251,
-     "via": "Vollkornbrot",
-     "nameCs": "celozrnný chléb",
-     "name": "Vollkornbrot",
-     "reasons": [
-      "hint-category:bakery"
-     ]
-    },
-    {
-     "ingredientId": "cokolada_mlecna",
-     "score": 0.251,
-     "via": "Vollmilchschokolade",
-     "nameCs": "mléčná čokoláda",
-     "name": "Vollmilchschokolade",
-     "reasons": [
-      "hint-category:other"
-     ]
-    }
-   ],
-   "url": "https://www.lidl.de/q/api/category/c/essen-trinken/s10068374?assortment=DE&locale=de_DE&version=v2.0.0&fetchsize=200",
-   "promo": true
-  },
-  {
    "ingredientId": "vajecny_liker",
    "store": "lidl",
    "source": "lidl_de",
@@ -522,6 +477,48 @@
      "via": "Eierlikör",
      "nameCs": "vaječný likér",
      "name": "Eierlikör"
+    },
+    {
+     "ingredientId": "chleb_celozrnny",
+     "score": 0.27,
+     "via": "Vollkornbrot",
+     "nameCs": "celozrnný chléb",
+     "name": "Vollkornbrot",
+     "reasons": [
+      "hint-category:bakery"
+     ]
+    },
+    {
+     "ingredientId": "cokolada_mlecna",
+     "score": 0.27,
+     "via": "Vollmilchschokolade",
+     "nameCs": "mléčná čokoláda",
+     "name": "Vollmilchschokolade",
+     "reasons": [
+      "hint-category:other"
+     ]
+    }
+   ],
+   "url": "https://www.lidl.de/q/api/category/c/essen-trinken/s10068374?assortment=DE&locale=de_DE&version=v2.0.0&fetchsize=200",
+   "promo": false
+  },
+  {
+   "ingredientId": "tequila",
+   "store": "lidl",
+   "source": "lidl_de",
+   "title": "TOPANITO Tequila Blanco 40% Vol",
+   "czkPerKg": 36.46,
+   "price": 23.99,
+   "confidence": 0.674,
+   "status": "review",
+   "club": false,
+   "suggestions": [
+    {
+     "ingredientId": "tequila",
+     "score": 0.674,
+     "via": "Tequila",
+     "nameCs": "tequila",
+     "name": "Tequila"
     },
     {
      "ingredientId": "chleb_celozrnny",
@@ -699,6 +696,49 @@
    "promo": true
   },
   {
+   "ingredientId": "slivovice",
+   "store": "lidl",
+   "source": "lidl_de",
+   "title": "Slivovica 42% Vol",
+   "czkPerKg": 19.25,
+   "price": 8.95,
+   "originalPrice": 11.99,
+   "confidence": 0.671,
+   "status": "review",
+   "club": false,
+   "suggestions": [
+    {
+     "ingredientId": "slivovice",
+     "score": 0.671,
+     "via": "slivovice",
+     "nameCs": "slivovice",
+     "name": "Sliwowitz"
+    },
+    {
+     "ingredientId": "chleb_celozrnny",
+     "score": 0.312,
+     "via": "Vollkornbrot",
+     "nameCs": "celozrnný chléb",
+     "name": "Vollkornbrot",
+     "reasons": [
+      "hint-category:bakery"
+     ]
+    },
+    {
+     "ingredientId": "cokolada_mlecna",
+     "score": 0.312,
+     "via": "Vollmilchschokolade",
+     "nameCs": "mléčná čokoláda",
+     "name": "Vollmilchschokolade",
+     "reasons": [
+      "hint-category:other"
+     ]
+    }
+   ],
+   "url": "https://www.lidl.de/q/api/category/c/essen-trinken/s10068374?assortment=DE&locale=de_DE&version=v2.0.0&fetchsize=200",
+   "promo": true
+  },
+  {
    "ingredientId": "gin",
    "store": "lidl",
    "source": "lidl_de",
@@ -789,90 +829,6 @@
    "title": "KOROL Premium Vodka 5-fach destilliert 40% Vol",
    "czkPerKg": 13.81,
    "price": 6.49,
-   "confidence": 0.647,
-   "status": "review",
-   "club": false,
-   "suggestions": [
-    {
-     "ingredientId": "vodka",
-     "score": 0.647,
-     "via": "vodka",
-     "nameCs": "vodka",
-     "name": "Wodka"
-    },
-    {
-     "ingredientId": "chleb_celozrnny",
-     "score": 0.259,
-     "via": "Vollkornbrot",
-     "nameCs": "celozrnný chléb",
-     "name": "Vollkornbrot",
-     "reasons": [
-      "hint-category:bakery"
-     ]
-    },
-    {
-     "ingredientId": "cokolada_mlecna",
-     "score": 0.259,
-     "via": "Vollmilchschokolade",
-     "nameCs": "mléčná čokoláda",
-     "name": "Vollmilchschokolade",
-     "reasons": [
-      "hint-category:other"
-     ]
-    }
-   ],
-   "url": "https://www.lidl.de/q/api/category/c/essen-trinken/s10068374?assortment=DE&locale=de_DE&version=v2.0.0&fetchsize=200",
-   "promo": false
-  },
-  {
-   "ingredientId": "vodka",
-   "store": "lidl",
-   "source": "lidl_de",
-   "title": "Premium Superb Vodka 5-fach destilliert 42% Vol",
-   "czkPerKg": 13.66,
-   "price": 8.99,
-   "confidence": 0.647,
-   "status": "review",
-   "club": false,
-   "suggestions": [
-    {
-     "ingredientId": "vodka",
-     "score": 0.647,
-     "via": "vodka",
-     "nameCs": "vodka",
-     "name": "Wodka"
-    },
-    {
-     "ingredientId": "chleb_celozrnny",
-     "score": 0.259,
-     "via": "Vollkornbrot",
-     "nameCs": "celozrnný chléb",
-     "name": "Vollkornbrot",
-     "reasons": [
-      "hint-category:bakery"
-     ]
-    },
-    {
-     "ingredientId": "cokolada_mlecna",
-     "score": 0.259,
-     "via": "Vollmilchschokolade",
-     "nameCs": "mléčná čokoláda",
-     "name": "Vollmilchschokolade",
-     "reasons": [
-      "hint-category:other"
-     ]
-    }
-   ],
-   "url": "https://www.lidl.de/q/api/category/c/essen-trinken/s10068374?assortment=DE&locale=de_DE&version=v2.0.0&fetchsize=200",
-   "promo": false
-  },
-  {
-   "ingredientId": "vodka",
-   "store": "lidl",
-   "source": "lidl_de",
-   "title": "RACHMANINOFF Vodka 5-fach destilliert 40% Vol",
-   "czkPerKg": 11.38,
-   "price": 7.49,
    "confidence": 0.647,
    "status": "review",
    "club": false,
@@ -1038,72 +994,6 @@
    "promo": true
   },
   {
-   "ingredientId": "vino_cervene",
-   "store": "lidl",
-   "source": "lidl_de",
-   "title": "Amarone della Valpolicella DOCG halbtrocken, Rotwein 2022",
-   "czkPerKg": 33.66,
-   "price": 24.99,
-   "confidence": 0.627,
-   "status": "review",
-   "club": false,
-   "suggestions": [
-    {
-     "ingredientId": "vino_cervene",
-     "score": 0.627,
-     "via": "Rotwein",
-     "nameCs": "červené víno",
-     "name": "Rotwein"
-    }
-   ],
-   "url": "https://www.lidl.de/q/api/category/c/essen-trinken/s10068374?assortment=DE&locale=de_DE&version=v2.0.0&fetchsize=200",
-   "promo": false
-  },
-  {
-   "ingredientId": "vino_cervene",
-   "store": "lidl",
-   "source": "lidl_de",
-   "title": "Cabernet Merlot Peloponnes PGE trocken, Rotwein 2025",
-   "czkPerKg": 8.07,
-   "price": 5.99,
-   "confidence": 0.627,
-   "status": "review",
-   "club": false,
-   "suggestions": [
-    {
-     "ingredientId": "vino_cervene",
-     "score": 0.627,
-     "via": "Rotwein",
-     "nameCs": "červené víno",
-     "name": "Rotwein"
-    },
-    {
-     "ingredientId": "drozdi_cerstve",
-     "score": 0.251,
-     "via": "Trockenhefe",
-     "nameCs": "čerstvé droždí",
-     "name": "frische Hefe",
-     "reasons": [
-      "hint-category:other",
-      "sibling:chosen"
-     ]
-    },
-    {
-     "ingredientId": "drozdi_susene",
-     "score": 0.151,
-     "via": "Trockenhefe",
-     "nameCs": "sušené droždí",
-     "name": "Trockenhefe",
-     "reasons": [
-      "hint-category:other",
-      "sibling:other"
-     ]
-    }
-   ],
-   "url": "https://www.lidl.de/q/api/category/c/essen-trinken/s10068374?assortment=DE&locale=de_DE&version=v2.0.0&fetchsize=200",
-   "promo": false
-  },
-  {
    "ingredientId": "rum",
    "store": "lidl",
    "source": "lidl_de",
@@ -1188,12 +1078,54 @@
    "promo": false
   },
   {
+   "ingredientId": "rum",
+   "store": "lidl",
+   "source": "lidl_de",
+   "title": "JAMES COOK Echter Übersee Rum 54% Vol",
+   "czkPerKg": 12.9,
+   "price": 8.49,
+   "confidence": 0.627,
+   "status": "review",
+   "club": false,
+   "suggestions": [
+    {
+     "ingredientId": "rum",
+     "score": 0.627,
+     "via": "Rum",
+     "nameCs": "rum",
+     "name": "Rum"
+    },
+    {
+     "ingredientId": "jam_hliza",
+     "score": 0.27,
+     "via": "jam",
+     "nameCs": "jam",
+     "name": "Yamswurzel",
+     "reasons": [
+      "hint-category:vegetable"
+     ]
+    },
+    {
+     "ingredientId": "chleb_celozrnny",
+     "score": 0.251,
+     "via": "Vollkornbrot",
+     "nameCs": "celozrnný chléb",
+     "name": "Vollkornbrot",
+     "reasons": [
+      "hint-category:bakery"
+     ]
+    }
+   ],
+   "url": "https://www.lidl.de/q/api/category/c/essen-trinken/s10068374?assortment=DE&locale=de_DE&version=v2.0.0&fetchsize=200",
+   "promo": false
+  },
+  {
    "ingredientId": "vino_cervene",
    "store": "lidl",
    "source": "lidl_de",
-   "title": "Primitivo Merlot Puglia IGT halbtrocken, Rotwein 2025",
-   "czkPerKg": 4.97,
-   "price": 3.69,
+   "title": "MUSSLER Cuvée Liebe QbA trocken, Rotwein",
+   "czkPerKg": 9.41,
+   "price": 6.99,
    "confidence": 0.627,
    "status": "review",
    "club": false,
@@ -1204,6 +1136,27 @@
      "via": "Rotwein",
      "nameCs": "červené víno",
      "name": "Rotwein"
+    },
+    {
+     "ingredientId": "drozdi_cerstve",
+     "score": 0.251,
+     "via": "Trockenhefe",
+     "nameCs": "čerstvé droždí",
+     "name": "frische Hefe",
+     "reasons": [
+      "hint-category:other",
+      "sibling:chosen"
+     ]
+    },
+    {
+     "ingredientId": "libecek",
+     "score": 0.251,
+     "via": "Liebstöckel",
+     "nameCs": "libeček",
+     "name": "Liebstöckel",
+     "reasons": [
+      "hint-category:herb"
+     ]
     }
    ],
    "url": "https://www.lidl.de/q/api/category/c/essen-trinken/s10068374?assortment=DE&locale=de_DE&version=v2.0.0&fetchsize=200",
@@ -1448,41 +1401,43 @@
    "promo": true
   },
   {
-   "ingredientId": "rum",
+   "ingredientId": "vino_cervene",
    "store": "lidl",
    "source": "lidl_de",
-   "title": "BOTUCAL Mantuano Rum mit Geschenkbox + 50 ml Botucal Reserva 40% Vol",
-   "czkPerKg": 37.84,
-   "price": 24.9,
+   "title": "Amarone della Valpolicella Classico DOCG trocken, Rotwein 2021",
+   "czkPerKg": 20.19,
+   "price": 14.99,
    "confidence": 0.612,
    "status": "review",
    "club": false,
    "suggestions": [
     {
-     "ingredientId": "rum",
+     "ingredientId": "vino_cervene",
      "score": 0.612,
-     "via": "Rum",
-     "nameCs": "rum",
-     "name": "Rum"
+     "via": "Rotwein",
+     "nameCs": "červené víno",
+     "name": "Rotwein"
     },
     {
-     "ingredientId": "chleb_celozrnny",
+     "ingredientId": "drozdi_cerstve",
      "score": 0.245,
-     "via": "Vollkornbrot",
-     "nameCs": "celozrnný chléb",
-     "name": "Vollkornbrot",
+     "via": "Trockenhefe",
+     "nameCs": "čerstvé droždí",
+     "name": "frische Hefe",
      "reasons": [
-      "hint-category:bakery"
+      "hint-category:other",
+      "sibling:chosen"
      ]
     },
     {
-     "ingredientId": "cokolada_mlecna",
-     "score": 0.245,
-     "via": "Vollmilchschokolade",
-     "nameCs": "mléčná čokoláda",
-     "name": "Vollmilchschokolade",
+     "ingredientId": "drozdi_susene",
+     "score": 0.147,
+     "via": "Trockenhefe",
+     "nameCs": "sušené droždí",
+     "name": "Trockenhefe",
      "reasons": [
-      "hint-category:other"
+      "hint-category:other",
+      "sibling:other"
      ]
     }
    ],
@@ -1570,48 +1525,6 @@
      "name": "Granatapfelsirup",
      "reasons": [
       "hint-category:condiment"
-     ]
-    }
-   ],
-   "url": "https://www.lidl.de/q/api/category/c/essen-trinken/s10068374?assortment=DE&locale=de_DE&version=v2.0.0&fetchsize=200",
-   "promo": false
-  },
-  {
-   "ingredientId": "gin",
-   "store": "lidl",
-   "source": "lidl_de",
-   "title": "ROKU GIN The Japanese Craft Gin 43% Vol",
-   "czkPerKg": 36.32,
-   "price": 23.9,
-   "confidence": 0.612,
-   "status": "review",
-   "club": false,
-   "suggestions": [
-    {
-     "ingredientId": "gin",
-     "score": 0.612,
-     "via": "Gin",
-     "nameCs": "gin",
-     "name": "Gin"
-    },
-    {
-     "ingredientId": "chleb_celozrnny",
-     "score": 0.245,
-     "via": "Vollkornbrot",
-     "nameCs": "celozrnný chléb",
-     "name": "Vollkornbrot",
-     "reasons": [
-      "hint-category:bakery"
-     ]
-    },
-    {
-     "ingredientId": "cokolada_mlecna",
-     "score": 0.245,
-     "via": "Vollmilchschokolade",
-     "nameCs": "mléčná čokoláda",
-     "name": "Vollmilchschokolade",
-     "reasons": [
-      "hint-category:other"
      ]
     }
    ],
@@ -1707,6 +1620,48 @@
   {
    "store": "lidl",
    "source": "lidl_de",
+   "title": "BEN BRACKEN Highland Single Malt Scotch Whisky 40% Vol",
+   "czkPerKg": 22.78,
+   "price": 14.99,
+   "originalPrice": 17.99,
+   "confidence": 0.599,
+   "status": "unmatched",
+   "club": false,
+   "suggestions": [
+    {
+     "ingredientId": "whisky",
+     "score": 0.599,
+     "via": "Whisky",
+     "nameCs": "whisky",
+     "name": "Whisky"
+    },
+    {
+     "ingredientId": "chleb_celozrnny",
+     "score": 0.24,
+     "via": "Vollkornbrot",
+     "nameCs": "celozrnný chléb",
+     "name": "Vollkornbrot",
+     "reasons": [
+      "hint-category:bakery"
+     ]
+    },
+    {
+     "ingredientId": "cokolada_mlecna",
+     "score": 0.24,
+     "via": "Vollmilchschokolade",
+     "nameCs": "mléčná čokoláda",
+     "name": "Vollmilchschokolade",
+     "reasons": [
+      "hint-category:other"
+     ]
+    }
+   ],
+   "url": "https://www.lidl.de/q/api/category/c/essen-trinken/s10068374?assortment=DE&locale=de_DE&version=v2.0.0&fetchsize=200",
+   "promo": true
+  },
+  {
+   "store": "lidl",
+   "source": "lidl_de",
    "title": "BEN BRACKEN Speyside Single Malt Scotch Whisky 40% Vol",
    "czkPerKg": 21.27,
    "price": 13.99,
@@ -1792,49 +1747,6 @@
   {
    "store": "lidl",
    "source": "lidl_de",
-   "title": "CORTE ALLE MURA Chianti Riserva DOCG trocken, Rotwein 2022",
-   "czkPerKg": 6.72,
-   "price": 4.99,
-   "confidence": 0.599,
-   "status": "unmatched",
-   "club": false,
-   "suggestions": [
-    {
-     "ingredientId": "vino_cervene",
-     "score": 0.599,
-     "via": "Rotwein",
-     "nameCs": "červené víno",
-     "name": "Rotwein"
-    },
-    {
-     "ingredientId": "drozdi_cerstve",
-     "score": 0.24,
-     "via": "Trockenhefe",
-     "nameCs": "čerstvé droždí",
-     "name": "frische Hefe",
-     "reasons": [
-      "hint-category:other",
-      "sibling:chosen"
-     ]
-    },
-    {
-     "ingredientId": "drozdi_susene",
-     "score": 0.144,
-     "via": "Trockenhefe",
-     "nameCs": "sušené droždí",
-     "name": "Trockenhefe",
-     "reasons": [
-      "hint-category:other",
-      "sibling:other"
-     ]
-    }
-   ],
-   "url": "https://www.lidl.de/q/api/category/c/essen-trinken/s10068374?assortment=DE&locale=de_DE&version=v2.0.0&fetchsize=200",
-   "promo": false
-  },
-  {
-   "store": "lidl",
-   "source": "lidl_de",
    "title": "CORTE ALLE MURA Rosato Toscana IGT trocken, Roséwein 2025",
    "czkPerKg": 6.72,
    "price": 4.99,
@@ -1878,9 +1790,93 @@
   {
    "store": "lidl",
    "source": "lidl_de",
-   "title": "TORRE DE FERRO Dão DOC Reserva trocken, Rotwein 2023",
-   "czkPerKg": 9.41,
-   "price": 6.99,
+   "title": "CÀ DEI FRATI Rosa dei Frati trocken, Roséwein 2025",
+   "czkPerKg": 17.44,
+   "price": 12.95,
+   "confidence": 0.599,
+   "status": "unmatched",
+   "club": false,
+   "suggestions": [
+    {
+     "ingredientId": "vino_ruzove",
+     "score": 0.599,
+     "via": "Roséwein",
+     "nameCs": "růžové víno",
+     "name": "Roséwein"
+    },
+    {
+     "ingredientId": "drozdi_cerstve",
+     "score": 0.24,
+     "via": "Trockenhefe",
+     "nameCs": "čerstvé droždí",
+     "name": "frische Hefe",
+     "reasons": [
+      "hint-category:other",
+      "sibling:chosen"
+     ]
+    },
+    {
+     "ingredientId": "drozdi_susene",
+     "score": 0.144,
+     "via": "Trockenhefe",
+     "nameCs": "sušené droždí",
+     "name": "Trockenhefe",
+     "reasons": [
+      "hint-category:other",
+      "sibling:other"
+     ]
+    }
+   ],
+   "url": "https://www.lidl.de/q/api/category/c/essen-trinken/s10068374?assortment=DE&locale=de_DE&version=v2.0.0&fetchsize=200",
+   "promo": false
+  },
+  {
+   "store": "lidl",
+   "source": "lidl_de",
+   "title": "GLEN ORCHY Blended Malt Scotch Whisky 5 Jahre 40% Vol",
+   "czkPerKg": 16.7,
+   "price": 10.99,
+   "confidence": 0.599,
+   "status": "unmatched",
+   "club": false,
+   "suggestions": [
+    {
+     "ingredientId": "whisky",
+     "score": 0.599,
+     "via": "Whisky",
+     "nameCs": "whisky",
+     "name": "Whisky"
+    },
+    {
+     "ingredientId": "chleb_celozrnny",
+     "score": 0.24,
+     "via": "Vollkornbrot",
+     "nameCs": "celozrnný chléb",
+     "name": "Vollkornbrot",
+     "reasons": [
+      "hint-category:bakery"
+     ]
+    },
+    {
+     "ingredientId": "cokolada_mlecna",
+     "score": 0.24,
+     "via": "Vollmilchschokolade",
+     "nameCs": "mléčná čokoláda",
+     "name": "Vollmilchschokolade",
+     "reasons": [
+      "hint-category:other"
+     ]
+    }
+   ],
+   "url": "https://www.lidl.de/q/api/category/c/essen-trinken/s10068374?assortment=DE&locale=de_DE&version=v2.0.0&fetchsize=200",
+   "promo": false
+  },
+  {
+   "store": "lidl",
+   "source": "lidl_de",
+   "title": "KELLEREI KALTERN Lagrein Alto Adige DOC trocken, Rotwein 2025",
+   "czkPerKg": 18.17,
+   "price": 13.49,
    "confidence": 0.599,
    "status": "unmatched",
    "club": false,
@@ -2045,21 +2041,14 @@
   {
    "store": "lidl",
    "source": "lidl_de",
-   "title": "GLENALBA Blended Scotch Whisky 32 Jahre Sherry Cask Finish 40% vol",
-   "czkPerKg": 95.57,
-   "price": 66.9,
-   "originalPrice": 99.99,
+   "title": "GLENALBA Blended Scotch Whisky 30 Jahre PX Cask Finish 41,4% Vol",
+   "czkPerKg": 91.17,
+   "price": 59.99,
+   "originalPrice": 89.99,
    "confidence": 0.589,
    "status": "unmatched",
    "club": false,
    "suggestions": [
-    {
-     "ingredientId": "sherry",
-     "score": 0.589,
-     "via": "Sherry",
-     "nameCs": "sherry",
-     "name": "Sherry"
-    },
     {
      "ingredientId": "whisky",
      "score": 0.589,
@@ -2075,6 +2064,58 @@
      "name": "Vollkornbrot",
      "reasons": [
       "hint-category:bakery"
+     ]
+    },
+    {
+     "ingredientId": "cokolada_mlecna",
+     "score": 0.236,
+     "via": "Vollmilchschokolade",
+     "nameCs": "mléčná čokoláda",
+     "name": "Vollmilchschokolade",
+     "reasons": [
+      "hint-category:other"
+     ]
+    }
+   ],
+   "url": "https://www.lidl.de/q/api/category/c/essen-trinken/s10068374?assortment=DE&locale=de_DE&version=v2.0.0&fetchsize=200",
+   "promo": true
+  },
+  {
+   "store": "lidl",
+   "source": "lidl_de",
+   "title": "ABRACHAN Double Cask Matured Blended Malt Scotch Whisky 13 Jahre 45% Vol",
+   "czkPerKg": 45.44,
+   "price": 29.9,
+   "originalPrice": 34.99,
+   "confidence": 0.58,
+   "status": "unmatched",
+   "club": false,
+   "suggestions": [
+    {
+     "ingredientId": "whisky",
+     "score": 0.58,
+     "via": "Whisky",
+     "nameCs": "whisky",
+     "name": "Whisky"
+    },
+    {
+     "ingredientId": "chleb_celozrnny",
+     "score": 0.232,
+     "via": "Vollkornbrot",
+     "nameCs": "celozrnný chléb",
+     "name": "Vollkornbrot",
+     "reasons": [
+      "hint-category:bakery"
+     ]
+    },
+    {
+     "ingredientId": "cokolada_mlecna",
+     "score": 0.232,
+     "via": "Vollmilchschokolade",
+     "nameCs": "mléčná čokoláda",
+     "name": "Vollmilchschokolade",
+     "reasons": [
+      "hint-category:other"
      ]
     }
    ],
@@ -2126,49 +2167,6 @@
   {
    "store": "lidl",
    "source": "lidl_de",
-   "title": "CA' DEL LAGO Rosso del Pegher IGT Trevenezie trocken, Rotwein 2023",
-   "czkPerKg": 10.76,
-   "price": 7.99,
-   "confidence": 0.58,
-   "status": "unmatched",
-   "club": false,
-   "suggestions": [
-    {
-     "ingredientId": "vino_cervene",
-     "score": 0.58,
-     "via": "Rotwein",
-     "nameCs": "červené víno",
-     "name": "Rotwein"
-    },
-    {
-     "ingredientId": "drozdi_cerstve",
-     "score": 0.232,
-     "via": "Trockenhefe",
-     "nameCs": "čerstvé droždí",
-     "name": "frische Hefe",
-     "reasons": [
-      "hint-category:other",
-      "sibling:chosen"
-     ]
-    },
-    {
-     "ingredientId": "drozdi_susene",
-     "score": 0.139,
-     "via": "Trockenhefe",
-     "nameCs": "sušené droždí",
-     "name": "Trockenhefe",
-     "reasons": [
-      "hint-category:other",
-      "sibling:other"
-     ]
-    }
-   ],
-   "url": "https://www.lidl.de/q/api/category/c/essen-trinken/s10068374?assortment=DE&locale=de_DE&version=v2.0.0&fetchsize=200",
-   "promo": false
-  },
-  {
-   "store": "lidl",
-   "source": "lidl_de",
    "title": "GLENFIDDICH Solera Reserve Speyside Single Malt Scotch Whisky 15 Jahre mit Geschenkbox 40% Vol",
    "czkPerKg": 65.2,
    "price": 42.9,
@@ -2210,8 +2208,8 @@
   {
    "store": "lidl",
    "source": "lidl_de",
-   "title": "ALPENSCHNAPS Alte Marille 41,8% Vol",
-   "czkPerKg": 31.89,
+   "title": "ALPENSCHNAPS Steinbeisser Marille 35% Vol",
+   "czkPerKg": 15.95,
    "price": 14.99,
    "confidence": 0.539,
    "status": "unmatched",
@@ -2223,6 +2221,47 @@
      "via": "Marillenbrand",
      "nameCs": "meruňkovice",
      "name": "Marillenbrand"
+    },
+    {
+     "ingredientId": "chleb_celozrnny",
+     "score": 0.27,
+     "via": "Vollkornbrot",
+     "nameCs": "celozrnný chléb",
+     "name": "Vollkornbrot",
+     "reasons": [
+      "hint-category:bakery"
+     ]
+    },
+    {
+     "ingredientId": "cokolada_mlecna",
+     "score": 0.27,
+     "via": "Vollmilchschokolade",
+     "nameCs": "mléčná čokoláda",
+     "name": "Vollmilchschokolade",
+     "reasons": [
+      "hint-category:other"
+     ]
+    }
+   ],
+   "url": "https://www.lidl.de/q/api/category/c/essen-trinken/s10068374?assortment=DE&locale=de_DE&version=v2.0.0&fetchsize=200",
+   "promo": false
+  },
+  {
+   "store": "lidl",
+   "source": "lidl_de",
+   "title": "LICOR 43 Original Cuarenta y tres 31% Vol",
+   "czkPerKg": 24.3,
+   "price": 15.99,
+   "confidence": 0.539,
+   "status": "unmatched",
+   "club": false,
+   "suggestions": [
+    {
+     "ingredientId": "kirsch",
+     "score": 0.539,
+     "via": "třešňovice",
+     "nameCs": "třešňovice",
+     "name": "Kirschwasser"
     },
     {
      "ingredientId": "chleb_celozrnny",
@@ -2516,62 +2555,16 @@
   {
    "store": "lidl",
    "source": "lidl_de",
-   "title": "PASTIS 51 Anisée 45% Vol",
-   "czkPerKg": 21.41,
-   "price": 14.99,
-   "originalPrice": 17.9,
-   "confidence": 0.307,
-   "status": "unmatched",
-   "club": false,
-   "suggestions": [
-    {
-     "ingredientId": "pastinak",
-     "score": 0.307,
-     "via": "Pastinake",
-     "nameCs": "pastinák",
-     "name": "Pastinake",
-     "reasons": [
-      "hint-category:vegetable"
-     ]
-    },
-    {
-     "ingredientId": "anyz",
-     "score": 0.285,
-     "via": "Anis",
-     "nameCs": "anýz",
-     "name": "Anis",
-     "reasons": [
-      "hint-category:spice"
-     ]
-    },
-    {
-     "ingredientId": "chleb_celozrnny",
-     "score": 0.285,
-     "via": "Vollkornbrot",
-     "nameCs": "celozrnný chléb",
-     "name": "Vollkornbrot",
-     "reasons": [
-      "hint-category:bakery"
-     ]
-    }
-   ],
-   "url": "https://www.lidl.de/q/api/category/c/essen-trinken/s10068374?assortment=DE&locale=de_DE&version=v2.0.0&fetchsize=200",
-   "promo": true
-  },
-  {
-   "store": "lidl",
-   "source": "lidl_de",
-   "title": "MASSARI Sambuca 40% Vol",
-   "czkPerKg": 12.79,
-   "price": 8.95,
-   "originalPrice": 9.99,
-   "confidence": 0.285,
+   "title": "BITTEROL Aperitivo Italiano 11% Vol",
+   "czkPerKg": 6.41,
+   "price": 4.49,
+   "confidence": 0.27,
    "status": "unmatched",
    "club": false,
    "suggestions": [
     {
      "ingredientId": "chleb_celozrnny",
-     "score": 0.285,
+     "score": 0.27,
      "via": "Vollkornbrot",
      "nameCs": "celozrnný chléb",
      "name": "Vollkornbrot",
@@ -2581,7 +2574,7 @@
     },
     {
      "ingredientId": "cokolada_mlecna",
-     "score": 0.285,
+     "score": 0.27,
      "via": "Vollmilchschokolade",
      "nameCs": "mléčná čokoláda",
      "name": "Vollmilchschokolade",
@@ -2591,7 +2584,52 @@
     },
     {
      "ingredientId": "mleko_35",
-     "score": 0.285,
+     "score": 0.27,
+     "via": "Vollmilch",
+     "nameCs": "plnotučné mléko",
+     "name": "Vollmilch",
+     "reasons": [
+      "hint-category:dairy",
+      "sibling:chosen"
+     ]
+    }
+   ],
+   "url": "https://www.lidl.de/q/api/category/c/essen-trinken/s10068374?assortment=DE&locale=de_DE&version=v2.0.0&fetchsize=200",
+   "promo": false
+  },
+  {
+   "store": "lidl",
+   "source": "lidl_de",
+   "title": "EFE 3 x 0,7-l-Flasche Raki Gold 45 % Vol",
+   "price": 67.99,
+   "originalPrice": 71.97,
+   "confidence": 0.27,
+   "status": "unmatched",
+   "club": false,
+   "suggestions": [
+    {
+     "ingredientId": "chleb_celozrnny",
+     "score": 0.27,
+     "via": "Vollkornbrot",
+     "nameCs": "celozrnný chléb",
+     "name": "Vollkornbrot",
+     "reasons": [
+      "hint-category:bakery"
+     ]
+    },
+    {
+     "ingredientId": "cokolada_mlecna",
+     "score": 0.27,
+     "via": "Vollmilchschokolade",
+     "nameCs": "mléčná čokoláda",
+     "name": "Vollmilchschokolade",
+     "reasons": [
+      "hint-category:other"
+     ]
+    },
+    {
+     "ingredientId": "mleko_35",
+     "score": 0.27,
      "via": "Vollmilch",
      "nameCs": "plnotučné mléko",
      "name": "Vollmilch",
@@ -2697,6 +2735,51 @@
   {
    "store": "lidl",
    "source": "lidl_de",
+   "title": "ZÜNFTLER Alter Pflaumenbrand 40% Vol",
+   "czkPerKg": 15.7,
+   "price": 10.99,
+   "confidence": 0.27,
+   "status": "unmatched",
+   "club": false,
+   "suggestions": [
+    {
+     "ingredientId": "chleb_celozrnny",
+     "score": 0.27,
+     "via": "Vollkornbrot",
+     "nameCs": "celozrnný chléb",
+     "name": "Vollkornbrot",
+     "reasons": [
+      "hint-category:bakery"
+     ]
+    },
+    {
+     "ingredientId": "cokolada_mlecna",
+     "score": 0.27,
+     "via": "Vollmilchschokolade",
+     "nameCs": "mléčná čokoláda",
+     "name": "Vollmilchschokolade",
+     "reasons": [
+      "hint-category:other"
+     ]
+    },
+    {
+     "ingredientId": "mleko_35",
+     "score": 0.27,
+     "via": "Vollmilch",
+     "nameCs": "plnotučné mléko",
+     "name": "Vollmilch",
+     "reasons": [
+      "hint-category:dairy",
+      "sibling:chosen"
+     ]
+    }
+   ],
+   "url": "https://www.lidl.de/q/api/category/c/essen-trinken/s10068374?assortment=DE&locale=de_DE&version=v2.0.0&fetchsize=200",
+   "promo": false
+  },
+  {
+   "store": "lidl",
+   "source": "lidl_de",
    "title": "ANDALÖ 3 x 0,7-l-Flasche Nordischer Aperitif Sanddornlikör 15% Vol",
    "czkPerKg": 15.23,
    "price": 31.99,
@@ -2743,6 +2826,96 @@
   {
    "store": "lidl",
    "source": "lidl_de",
+   "title": "ANESSIA Griechische Spirituosen-Spezialität 40% Vol",
+   "czkPerKg": 10.41,
+   "price": 7.29,
+   "confidence": 0.259,
+   "status": "unmatched",
+   "club": false,
+   "suggestions": [
+    {
+     "ingredientId": "chleb_celozrnny",
+     "score": 0.259,
+     "via": "Vollkornbrot",
+     "nameCs": "celozrnný chléb",
+     "name": "Vollkornbrot",
+     "reasons": [
+      "hint-category:bakery"
+     ]
+    },
+    {
+     "ingredientId": "cokolada_mlecna",
+     "score": 0.259,
+     "via": "Vollmilchschokolade",
+     "nameCs": "mléčná čokoláda",
+     "name": "Vollmilchschokolade",
+     "reasons": [
+      "hint-category:other"
+     ]
+    },
+    {
+     "ingredientId": "mleko_35",
+     "score": 0.259,
+     "via": "Vollmilch",
+     "nameCs": "plnotučné mléko",
+     "name": "Vollmilch",
+     "reasons": [
+      "hint-category:dairy",
+      "sibling:chosen"
+     ]
+    }
+   ],
+   "url": "https://www.lidl.de/q/api/category/c/essen-trinken/s10068374?assortment=DE&locale=de_DE&version=v2.0.0&fetchsize=200",
+   "promo": false
+  },
+  {
+   "store": "lidl",
+   "source": "lidl_de",
+   "title": "DUNDALGAN Blended Irish Whiskey 40% Vol",
+   "czkPerKg": 15.7,
+   "price": 10.99,
+   "confidence": 0.259,
+   "status": "unmatched",
+   "club": false,
+   "suggestions": [
+    {
+     "ingredientId": "chleb_celozrnny",
+     "score": 0.259,
+     "via": "Vollkornbrot",
+     "nameCs": "celozrnný chléb",
+     "name": "Vollkornbrot",
+     "reasons": [
+      "hint-category:bakery"
+     ]
+    },
+    {
+     "ingredientId": "cokolada_mlecna",
+     "score": 0.259,
+     "via": "Vollmilchschokolade",
+     "nameCs": "mléčná čokoláda",
+     "name": "Vollmilchschokolade",
+     "reasons": [
+      "hint-category:other"
+     ]
+    },
+    {
+     "ingredientId": "mleko_35",
+     "score": 0.259,
+     "via": "Vollmilch",
+     "nameCs": "plnotučné mléko",
+     "name": "Vollmilch",
+     "reasons": [
+      "hint-category:dairy",
+      "sibling:chosen"
+     ]
+    }
+   ],
+   "url": "https://www.lidl.de/q/api/category/c/essen-trinken/s10068374?assortment=DE&locale=de_DE&version=v2.0.0&fetchsize=200",
+   "promo": false
+  },
+  {
+   "store": "lidl",
+   "source": "lidl_de",
    "title": "MILA'S WORLD Schleck Snack Geflügel & Leber",
    "czkPerKg": 8.8,
    "price": 1.69,
@@ -2768,16 +2941,26 @@
   {
    "store": "lidl",
    "source": "lidl_de",
-   "title": "WESTERN GOLD Bourbon Whiskey 40% Vol",
-   "czkPerKg": 12.84,
-   "price": 8.99,
-   "confidence": 0.259,
+   "title": "JACK DANIEL'S Single Barrel Select Tennessee Whiskey 45% Vol",
+   "czkPerKg": 49.99,
+   "price": 34.99,
+   "confidence": 0.25,
    "status": "unmatched",
    "club": false,
    "suggestions": [
     {
+     "ingredientId": "jackfruit",
+     "score": 0.25,
+     "via": "jackfruit v nálevu",
+     "nameCs": "jackfruit v nálevu",
+     "name": "junge Jackfruit in Lake",
+     "reasons": [
+      "hint-category:fruit"
+     ]
+    },
+    {
      "ingredientId": "chleb_celozrnny",
-     "score": 0.259,
+     "score": 0.245,
      "via": "Vollkornbrot",
      "nameCs": "celozrnný chléb",
      "name": "Vollkornbrot",
@@ -2787,113 +2970,12 @@
     },
     {
      "ingredientId": "cokolada_mlecna",
-     "score": 0.259,
+     "score": 0.245,
      "via": "Vollmilchschokolade",
      "nameCs": "mléčná čokoláda",
      "name": "Vollmilchschokolade",
      "reasons": [
       "hint-category:other"
-     ]
-    },
-    {
-     "ingredientId": "mleko_35",
-     "score": 0.259,
-     "via": "Vollmilch",
-     "nameCs": "plnotučné mléko",
-     "name": "Vollmilch",
-     "reasons": [
-      "hint-category:dairy",
-      "sibling:chosen"
-     ]
-    }
-   ],
-   "url": "https://www.lidl.de/q/api/category/c/essen-trinken/s10068374?assortment=DE&locale=de_DE&version=v2.0.0&fetchsize=200",
-   "promo": false
-  },
-  {
-   "store": "lidl",
-   "source": "lidl_de",
-   "title": "RÉMY MARTIN Cognac Fine Champagne VSOP 40% Vol",
-   "czkPerKg": 57.13,
-   "price": 39.99,
-   "confidence": 0.251,
-   "status": "unmatched",
-   "club": false,
-   "suggestions": [
-    {
-     "ingredientId": "chleb_celozrnny",
-     "score": 0.251,
-     "via": "Vollkornbrot",
-     "nameCs": "celozrnný chléb",
-     "name": "Vollkornbrot",
-     "reasons": [
-      "hint-category:bakery"
-     ]
-    },
-    {
-     "ingredientId": "cokolada_mlecna",
-     "score": 0.251,
-     "via": "Vollmilchschokolade",
-     "nameCs": "mléčná čokoláda",
-     "name": "Vollmilchschokolade",
-     "reasons": [
-      "hint-category:other"
-     ]
-    },
-    {
-     "ingredientId": "mleko_35",
-     "score": 0.251,
-     "via": "Vollmilch",
-     "nameCs": "plnotučné mléko",
-     "name": "Vollmilch",
-     "reasons": [
-      "hint-category:dairy",
-      "sibling:chosen"
-     ]
-    }
-   ],
-   "url": "https://www.lidl.de/q/api/category/c/essen-trinken/s10068374?assortment=DE&locale=de_DE&version=v2.0.0&fetchsize=200",
-   "promo": false
-  },
-  {
-   "store": "lidl",
-   "source": "lidl_de",
-   "title": "WESTERN GOLD Bourbon Whiskey 5 Jahre 40% Vol",
-   "czkPerKg": 16.41,
-   "price": 11.49,
-   "confidence": 0.251,
-   "status": "unmatched",
-   "club": false,
-   "suggestions": [
-    {
-     "ingredientId": "chleb_celozrnny",
-     "score": 0.251,
-     "via": "Vollkornbrot",
-     "nameCs": "celozrnný chléb",
-     "name": "Vollkornbrot",
-     "reasons": [
-      "hint-category:bakery"
-     ]
-    },
-    {
-     "ingredientId": "cokolada_mlecna",
-     "score": 0.251,
-     "via": "Vollmilchschokolade",
-     "nameCs": "mléčná čokoláda",
-     "name": "Vollmilchschokolade",
-     "reasons": [
-      "hint-category:other"
-     ]
-    },
-    {
-     "ingredientId": "mleko_35",
-     "score": 0.251,
-     "via": "Vollmilch",
-     "nameCs": "plnotučné mléko",
-     "name": "Vollmilch",
-     "reasons": [
-      "hint-category:dairy",
-      "sibling:chosen"
      ]
     }
    ],
@@ -3457,17 +3539,6 @@
   {
    "store": "lidl",
    "source": "lidl_de",
-   "title": "ROTKÄPPCHEN Sekt halbtrocken, Schaumwein",
-   "price": 4.99,
-   "confidence": 0.0,
-   "status": "unmatched",
-   "club": false,
-   "url": "https://www.lidl.de/q/api/category/c/essen-trinken/s10068374?assortment=DE&locale=de_DE&version=v2.0.0&fetchsize=200",
-   "promo": false
-  },
-  {
-   "store": "lidl",
-   "source": "lidl_de",
    "title": "SNACK DAY Flips",
    "price": 0.79,
    "originalPrice": 0.99,
@@ -3505,6 +3576,6 @@
    "promo": true
   }
  ],
- "reviewTotal": 44,
- "unmatchedTotal": 82
+ "reviewTotal": 41,
+ "unmatchedTotal": 85
 }
