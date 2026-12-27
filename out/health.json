@@ -2,21 +2,21 @@
  "v": 1,
  "market": "cz",
  "currency": "CZK",
- "run": "2026-12-26T07:59:59+00:00",
- "today": "2026-12-26",
+ "run": "2026-12-27T08:00:25+00:00",
+ "today": "2026-12-27",
  "sources": {
   "globus": {
    "source": "globus",
    "ok": true,
-   "count": 418,
+   "count": 606,
    "error": null,
    "stores": {
-    "globus": 418
+    "globus": 606
    },
-   "requests": 6,
-   "elapsed_s": 8.5,
+   "requests": 7,
+   "elapsed_s": 11.4,
    "notes": [
-    "house 4005: totalCount=253, offers=418"
+    "house 4005: totalCount=566, offers=606"
    ],
    "tier": "primary",
    "market": "cz"
@@ -24,15 +24,15 @@
   "lidl": {
    "source": "lidl",
    "ok": true,
-   "count": 60,
+   "count": 61,
    "error": null,
    "stores": {
-    "lidl": 60
+    "lidl": 61
    },
    "requests": 11,
-   "elapsed_s": 10.2,
+   "elapsed_s": 10.7,
    "notes": [
-    "12 categories, 60 products"
+    "12 categories, 61 products"
    ],
    "tier": "primary",
    "market": "cz"
@@ -46,7 +46,7 @@
     "penny": 24
    },
    "requests": 2,
-   "elapsed_s": 1.3,
+   "elapsed_s": 1.2,
    "notes": [
     "total=24, offers=24"
    ],
@@ -62,7 +62,7 @@
     "albert": 660
    },
    "requests": 5,
-   "elapsed_s": 4.2,
+   "elapsed_s": 3.9,
    "notes": [
     "Albert - 53HM_akcni_letak (2026-12-27..2027-01-03): 24 spreads, 403 offers",
     "Albert - 53SM_akcni_letak (2026-12-27..2027-01-03): 18 spreads, 257 offers"
@@ -79,7 +79,7 @@
     "billa": 266
    },
    "requests": 5,
-   "elapsed_s": 3.6,
+   "elapsed_s": 4.2,
    "notes": [
     "velky-letak-27-12-31-12-2026: 17 spreads, 232 offers",
     "maly-letak-27-12-31-12-2026: 6 spreads, 34 offers"
@@ -94,7 +94,7 @@
    "error": null,
    "stores": {},
    "requests": 2,
-   "elapsed_s": 2.1,
+   "elapsed_s": 1.7,
    "notes": [
     "21.12.2026 - 27.12.2026: 2026-12-21..2026-12-27",
     "28.12.2026 - 05.01.2027: 2026-12-28..2027-01-05",
@@ -156,21 +156,21 @@
   "kupi": {
    "source": "kupi",
    "ok": true,
-   "count": 626,
+   "count": 691,
    "error": null,
    "stores": {
     "albert": 137,
     "penny": 90,
-    "globus": 80,
-    "tesco": 87,
-    "kaufland": 76,
+    "globus": 70,
+    "tesco": 86,
+    "kaufland": 152,
     "billa": 115,
     "lidl": 41
    },
    "requests": 171,
-   "elapsed_s": 172.4,
+   "elapsed_s": 171.8,
    "notes": [
-    "170 terms, 0 failed, 626 offers"
+    "170 terms, 0 failed, 691 offers"
    ],
    "tier": "fallback",
    "market": "cz"
@@ -178,9 +178,9 @@
  },
  "hosts": {
   "www.globus.cz": {
-   "requests": 6,
+   "requests": 7,
    "statuses": {
-    "200": 6
+    "200": 7
    },
    "server": "cloudflare",
    "cf_mitigated": null
@@ -444,6 +444,6 @@
   }
  ],
  "notFetched": [],
- "requests_made": 202,
+ "requests_made": 203,
  "cache_hits": 0
 }
