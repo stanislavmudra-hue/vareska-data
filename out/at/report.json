@@ -1,13 +1,15 @@
 {
  "market": "at",
  "currency": "EUR",
- "date": "2026-12-30",
- "generatedAt": "2026-12-30T08:53:31Z",
+ "date": "2026-12-31",
+ "generatedAt": "2026-12-31T08:55:09Z",
  "startedAt": null,
  "durationSec": null,
- "status": "ok",
+ "status": "warning",
  "ok": true,
- "warnings": [],
+ "warnings": [
+  "1 stale price(s) dropped (> 21 days)"
+ ],
  "validation": {
   "ok": true,
   "errors": []
@@ -21,7 +23,7 @@
  },
  "matching": {
   "path": "out/at/matched.json",
-  "generated": "2026-12-30",
+  "generated": "2026-12-31",
   "matched": 10,
   "review": 17,
   "unmatched": 58,
@@ -56,8 +58,8 @@
   "catalogPath": "catalog/ingredients.json",
   "catalogSize": 1191,
   "skipped": {},
-  "previousUpdated": "2026-12-29",
-  "today": "2026-12-30",
+  "previousUpdated": "2026-12-30",
+  "today": "2026-12-31",
   "rows": 10,
   "rowsPerStore": {
    "lidl": 10
@@ -67,8 +69,8 @@
   },
   "promoRows": 8,
   "clubRows": 0,
-  "ingredientsPriced": 36,
-  "pairsPriced": 36,
+  "ingredientsPriced": 35,
+  "pairsPriced": 35,
   "pairsFresh": 9,
   "pairsFromPromoOnly": 7,
   "storesPriced": {
@@ -76,7 +78,7 @@
    "spar": 0,
    "interspar": 0,
    "hofer": 0,
-   "lidl": 36,
+   "lidl": 35,
    "penny": 0,
    "mpreis": 0
   },
@@ -88,7 +90,7 @@
     "store": "lidl",
     "czkPerKg": 3.4,
     "lastSeen": "2026-12-19",
-    "ageDays": 11,
+    "ageDays": 12,
     "reason": "not_matched_today"
    },
    {
@@ -96,15 +98,7 @@
     "store": "lidl",
     "czkPerKg": 11.9,
     "lastSeen": "2026-12-19",
-    "ageDays": 11,
-    "reason": "not_matched_today"
-   },
-   {
-    "ingredientId": "citron",
-    "store": "lidl",
-    "czkPerKg": 2.0,
-    "lastSeen": "2026-12-09",
-    "ageDays": 21,
+    "ageDays": 12,
     "reason": "not_matched_today"
    },
    {
@@ -112,7 +106,7 @@
     "store": "lidl",
     "czkPerKg": 7.0,
     "lastSeen": "2026-12-24",
-    "ageDays": 6,
+    "ageDays": 7,
     "reason": "not_matched_today"
    },
    {
@@ -120,7 +114,7 @@
     "store": "lidl",
     "czkPerKg": 8.7,
     "lastSeen": "2026-12-19",
-    "ageDays": 11,
+    "ageDays": 12,
     "reason": "not_matched_today"
    },
    {
@@ -128,7 +122,7 @@
     "store": "lidl",
     "czkPerKg": 7.5,
     "lastSeen": "2026-12-29",
-    "ageDays": 1,
+    "ageDays": 2,
     "reason": "not_matched_today"
    },
    {
@@ -136,7 +130,7 @@
     "store": "lidl",
     "czkPerKg": 1.0,
     "lastSeen": "2026-12-29",
-    "ageDays": 1,
+    "ageDays": 2,
     "reason": "not_matched_today"
    },
    {
@@ -144,7 +138,7 @@
     "store": "lidl",
     "czkPerKg": 38.8,
     "lastSeen": "2026-12-12",
-    "ageDays": 18,
+    "ageDays": 19,
     "reason": "not_matched_today"
    },
    {
@@ -152,7 +146,7 @@
     "store": "lidl",
     "czkPerKg": 29.7,
     "lastSeen": "2026-12-22",
-    "ageDays": 8,
+    "ageDays": 9,
     "reason": "not_matched_today"
    },
    {
@@ -160,7 +154,7 @@
     "store": "lidl",
     "czkPerKg": 29.7,
     "lastSeen": "2026-12-22",
-    "ageDays": 8,
+    "ageDays": 9,
     "reason": "not_matched_today"
    },
    {
@@ -168,7 +162,7 @@
     "store": "lidl",
     "czkPerKg": 4.5,
     "lastSeen": "2026-12-19",
-    "ageDays": 11,
+    "ageDays": 12,
     "reason": "not_matched_today"
    },
    {
@@ -176,7 +170,7 @@
     "store": "lidl",
     "czkPerKg": 2.9,
     "lastSeen": "2026-12-24",
-    "ageDays": 6,
+    "ageDays": 7,
     "reason": "not_matched_today"
    },
    {
@@ -184,7 +178,7 @@
     "store": "lidl",
     "czkPerKg": 18.0,
     "lastSeen": "2026-12-24",
-    "ageDays": 6,
+    "ageDays": 7,
     "reason": "not_matched_today"
    },
    {
@@ -192,7 +186,7 @@
     "store": "lidl",
     "czkPerKg": 10.0,
     "lastSeen": "2026-12-16",
-    "ageDays": 14,
+    "ageDays": 15,
     "reason": "not_matched_today"
    },
    {
@@ -200,7 +194,7 @@
     "store": "lidl",
     "czkPerKg": 5.0,
     "lastSeen": "2026-12-19",
-    "ageDays": 11,
+    "ageDays": 12,
     "reason": "not_matched_today"
    },
    {
@@ -208,7 +202,7 @@
     "store": "lidl",
     "czkPerKg": 0.3,
     "lastSeen": "2026-12-16",
-    "ageDays": 14,
+    "ageDays": 15,
     "reason": "not_matched_today"
    },
    {
@@ -216,7 +210,7 @@
     "store": "lidl",
     "czkPerKg": 29.7,
     "lastSeen": "2026-12-22",
-    "ageDays": 8,
+    "ageDays": 9,
     "reason": "not_matched_today"
    },
    {
@@ -224,7 +218,7 @@
     "store": "lidl",
     "czkPerKg": 29.7,
     "lastSeen": "2026-12-22",
-    "ageDays": 8,
+    "ageDays": 9,
     "reason": "not_matched_today"
    },
    {
@@ -232,7 +226,7 @@
     "store": "lidl",
     "czkPerKg": 1.1,
     "lastSeen": "2026-12-12",
-    "ageDays": 18,
+    "ageDays": 19,
     "reason": "not_matched_today"
    },
    {
@@ -240,7 +234,7 @@
     "store": "lidl",
     "czkPerKg": 4.0,
     "lastSeen": "2026-12-24",
-    "ageDays": 6,
+    "ageDays": 7,
     "reason": "not_matched_today"
    },
    {
@@ -248,7 +242,7 @@
     "store": "lidl",
     "czkPerKg": 8.9,
     "lastSeen": "2026-12-22",
-    "ageDays": 8,
+    "ageDays": 9,
     "reason": "not_matched_today"
    },
    {
@@ -256,7 +250,7 @@
     "store": "lidl",
     "czkPerKg": 2.0,
     "lastSeen": "2026-12-24",
-    "ageDays": 6,
+    "ageDays": 7,
     "reason": "not_matched_today"
    },
    {
@@ -264,7 +258,7 @@
     "store": "lidl",
     "czkPerKg": 25.5,
     "lastSeen": "2026-12-16",
-    "ageDays": 14,
+    "ageDays": 15,
     "reason": "not_matched_today"
    },
    {
@@ -272,7 +266,7 @@
     "store": "lidl",
     "czkPerKg": 9.7,
     "lastSeen": "2026-12-12",
-    "ageDays": 18,
+    "ageDays": 19,
     "reason": "not_matched_today"
    },
    {
@@ -280,7 +274,7 @@
     "store": "lidl",
     "czkPerKg": 14.2,
     "lastSeen": "2026-12-29",
-    "ageDays": 1,
+    "ageDays": 2,
     "reason": "not_matched_today"
    },
    {
@@ -288,7 +282,7 @@
     "store": "lidl",
     "czkPerKg": 14.0,
     "lastSeen": "2026-12-12",
-    "ageDays": 18,
+    "ageDays": 19,
     "reason": "not_matched_today"
    },
    {
@@ -296,13 +290,21 @@
     "store": "lidl",
     "czkPerKg": 1.0,
     "lastSeen": "2026-12-29",
-    "ageDays": 1,
+    "ageDays": 2,
     "reason": "not_matched_today"
    }
   ],
-  "staleCount": 27,
-  "dropped": [],
-  "droppedCount": 0,
+  "staleCount": 26,
+  "dropped": [
+   {
+    "ingredientId": "citron",
+    "store": "lidl",
+    "czkPerKg": 2.0,
+    "lastSeen": "2026-12-09",
+    "ageDays": 22
+   }
+  ],
+  "droppedCount": 1,
   "storesMissing": [
    "billa",
    "spar",
@@ -319,15 +321,15 @@
   "v": 2,
   "market": "at",
   "currency": "EUR",
-  "updated": "2026-12-30",
-  "ingredients": 36,
-  "pairs": 36,
+  "updated": "2026-12-31",
+  "ingredients": 35,
+  "pairs": 35,
   "perStore": {
    "billa": 0,
    "spar": 0,
    "interspar": 0,
    "hofer": 0,
-   "lidl": 36,
+   "lidl": 35,
    "penny": 0,
    "mpreis": 0
   },
@@ -341,15 +343,15 @@
    "penny": 0,
    "mpreis": 0
   },
-  "sizeBytes": 2874
+  "sizeBytes": 2840
  },
  "pricesV2Path": null,
  "fetch": {
   "v": 1,
   "market": "at",
   "currency": "EUR",
-  "run": "2026-12-30T08:53:08+00:00",
-  "today": "2026-12-30",
+  "run": "2026-12-31T08:54:48+00:00",
+  "today": "2026-12-31",
   "sources": {
    "lidl_at": {
     "source": "lidl_at",
@@ -360,7 +362,7 @@
      "lidl": 99
     },
     "requests": 14,
-    "elapsed_s": 13.2,
+    "elapsed_s": 13.8,
     "notes": [
      "15 categories, 99 products"
     ],
