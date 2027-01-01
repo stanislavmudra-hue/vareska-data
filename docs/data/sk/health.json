@@ -1,38 +1,38 @@
 {
  "market": "sk",
  "currency": "EUR",
- "date": "2026-12-31",
- "generatedAt": "2026-12-31T08:55:08Z",
+ "date": "2027-01-01",
+ "generatedAt": "2027-01-01T09:10:06Z",
  "status": "ok",
  "ok": true,
  "run": {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "startedAt": null,
-  "finishedAt": "2026-12-31T08:55:08Z",
+  "finishedAt": "2027-01-01T09:10:06Z",
   "durationSec": null,
-  "offers": 10,
+  "offers": 8,
   "deals": 3,
   "priced": 16,
   "matched": 4,
   "review": 2,
-  "unmatched": 4,
+  "unmatched": 2,
   "ok": true
  },
- "lastSuccessfulRun": "2026-12-31",
- "pricesUpdated": "2026-12-31",
+ "lastSuccessfulRun": "2027-01-01",
+ "pricesUpdated": "2027-01-01",
  "sources": {
   "lidl_sk": {
    "label": "lidl_sk",
    "ok": true,
    "skipped": false,
-   "items": 10,
+   "items": 8,
    "matched": 4,
    "requests": 2,
-   "durationSec": 1.7,
+   "durationSec": 1.4,
    "error": null,
    "robots": null,
    "notes": [
-    "0 categories, 10 products"
+    "0 categories, 8 products"
    ],
    "tier": "primary",
    "fetchedAt": null
@@ -105,36 +105,6 @@
   "errors": []
  },
  "recentRuns": [
-  {
-   "date": "2026-12-18",
-   "market": "sk",
-   "generatedAt": "2026-12-18T07:38:27Z",
-   "durationSec": null,
-   "status": "ok",
-   "ok": true,
-   "offers": 19,
-   "perSource": {
-    "lidl_sk": 19
-   },
-   "matched": 7,
-   "review": 7,
-   "unmatched": 4,
-   "deals": 4,
-   "priced": 21,
-   "pairsPriced": 21,
-   "perStore": {
-    "tesco": 0,
-    "lidl": 21,
-    "kaufland": 0,
-    "billa": 0,
-    "coopJednota": 0,
-    "terno": 0,
-    "fresh": 0
-   },
-   "stale": 14,
-   "dropped": 0,
-   "warnings": 0
-  },
   {
    "date": "2026-12-19",
    "market": "sk",
@@ -509,6 +479,36 @@
    "matched": 4,
    "review": 2,
    "unmatched": 4,
+   "deals": 3,
+   "priced": 16,
+   "pairsPriced": 16,
+   "perStore": {
+    "tesco": 0,
+    "lidl": 16,
+    "kaufland": 0,
+    "billa": 0,
+    "coopJednota": 0,
+    "terno": 0,
+    "fresh": 0
+   },
+   "stale": 12,
+   "dropped": 0,
+   "warnings": 0
+  },
+  {
+   "date": "2027-01-01",
+   "market": "sk",
+   "generatedAt": "2027-01-01T09:10:06Z",
+   "durationSec": null,
+   "status": "ok",
+   "ok": true,
+   "offers": 8,
+   "perSource": {
+    "lidl_sk": 8
+   },
+   "matched": 4,
+   "review": 2,
+   "unmatched": 2,
    "deals": 3,
    "priced": 16,
    "pairsPriced": 16,

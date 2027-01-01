@@ -2,22 +2,22 @@
  "v": 1,
  "market": "de",
  "currency": "EUR",
- "run": "2026-12-31T08:54:41+00:00",
- "today": "2026-12-31",
+ "run": "2027-01-01T09:09:42+00:00",
+ "today": "2027-01-01",
  "sources": {
   "lidl_de": {
    "source": "lidl_de",
    "ok": true,
-   "count": 121,
+   "count": 102,
    "error": null,
    "stores": {
-    "lidl": 121
+    "lidl": 102
    },
-   "requests": 7,
-   "elapsed_s": 7.0,
+   "requests": 5,
+   "elapsed_s": 4.3,
    "notes": [
     "category API lists the online wine shop only; in-store groceries are not exposed",
-    "7 categories, 121 products"
+    "5 categories, 102 products"
    ],
    "tier": "primary",
    "market": "de"
@@ -25,9 +25,9 @@
  },
  "hosts": {
   "www.lidl.de": {
-   "requests": 7,
+   "requests": 5,
    "statuses": {
-    "200": 7
+    "200": 5
    },
    "server": "myracloud",
    "cf_mitigated": null
@@ -66,6 +66,6 @@
   "netto",
   "norma"
  ],
- "requests_made": 7,
+ "requests_made": 5,
  "cache_hits": 0
 }

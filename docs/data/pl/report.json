@@ -1,15 +1,13 @@
 {
  "market": "pl",
  "currency": "PLN",
- "date": "2026-12-31",
- "generatedAt": "2026-12-31T08:55:08Z",
+ "date": "2027-01-01",
+ "generatedAt": "2027-01-01T09:10:06Z",
  "startedAt": null,
  "durationSec": null,
- "status": "warning",
+ "status": "ok",
  "ok": true,
- "warnings": [
-  "1 stale price(s) dropped (> 21 days)"
- ],
+ "warnings": [],
  "validation": {
   "ok": true,
   "errors": []
@@ -23,7 +21,7 @@
  },
  "matching": {
   "path": "out/pl/matched.json",
-  "generated": "2026-12-31",
+  "generated": "2027-01-01",
   "matched": 3,
   "review": 16,
   "unmatched": 18,
@@ -60,8 +58,8 @@
   "catalogPath": "catalog/ingredients.json",
   "catalogSize": 1191,
   "skipped": {},
-  "previousUpdated": "2026-12-30",
-  "today": "2026-12-31",
+  "previousUpdated": "2026-12-31",
+  "today": "2027-01-01",
   "rows": 3,
   "rowsPerStore": {
    "lidl": 3
@@ -94,7 +92,7 @@
     "store": "lidl",
     "czkPerKg": 60.0,
     "lastSeen": "2026-12-16",
-    "ageDays": 15,
+    "ageDays": 16,
     "reason": "not_matched_today"
    },
    {
@@ -102,7 +100,7 @@
     "store": "lidl",
     "czkPerKg": 9.8,
     "lastSeen": "2026-12-23",
-    "ageDays": 8,
+    "ageDays": 9,
     "reason": "not_matched_today"
    },
    {
@@ -110,7 +108,7 @@
     "store": "lidl",
     "czkPerKg": 4.0,
     "lastSeen": "2026-12-23",
-    "ageDays": 8,
+    "ageDays": 9,
     "reason": "not_matched_today"
    },
    {
@@ -118,7 +116,7 @@
     "store": "lidl",
     "czkPerKg": 9.0,
     "lastSeen": "2026-12-23",
-    "ageDays": 8,
+    "ageDays": 9,
     "reason": "not_matched_today"
    },
    {
@@ -126,7 +124,7 @@
     "store": "lidl",
     "czkPerKg": 18.0,
     "lastSeen": "2026-12-20",
-    "ageDays": 11,
+    "ageDays": 12,
     "reason": "not_matched_today"
    },
    {
@@ -134,7 +132,7 @@
     "store": "lidl",
     "czkPerKg": 7.0,
     "lastSeen": "2026-12-13",
-    "ageDays": 18,
+    "ageDays": 19,
     "reason": "not_matched_today"
    },
    {
@@ -142,7 +140,7 @@
     "store": "lidl",
     "czkPerKg": 19.0,
     "lastSeen": "2026-12-23",
-    "ageDays": 8,
+    "ageDays": 9,
     "reason": "not_matched_today"
    },
    {
@@ -150,21 +148,13 @@
     "store": "lidl",
     "czkPerKg": 16.9,
     "lastSeen": "2026-12-16",
-    "ageDays": 15,
+    "ageDays": 16,
     "reason": "not_matched_today"
    }
   ],
   "staleCount": 8,
-  "dropped": [
-   {
-    "ingredientId": "citron",
-    "store": "lidl",
-    "czkPerKg": 12.0,
-    "lastSeen": "2026-12-09",
-    "ageDays": 22
-   }
-  ],
-  "droppedCount": 1,
+  "dropped": [],
+  "droppedCount": 0,
   "storesMissing": [
    "biedronka",
    "kaufland",
@@ -183,7 +173,7 @@
   "v": 2,
   "market": "pl",
   "currency": "PLN",
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "ingredients": 11,
   "pairs": 11,
   "perStore": {
@@ -216,8 +206,8 @@
   "v": 1,
   "market": "pl",
   "currency": "PLN",
-  "run": "2026-12-31T08:54:31+00:00",
-  "today": "2026-12-31",
+  "run": "2027-01-01T09:09:32+00:00",
+  "today": "2027-01-01",
   "sources": {
    "lidl_pl": {
     "source": "lidl_pl",
@@ -228,7 +218,7 @@
      "lidl": 85
     },
     "requests": 10,
-    "elapsed_s": 9.7,
+    "elapsed_s": 9.4,
     "notes": [
      "8 categories, 85 products"
     ],
