@@ -1,25 +1,25 @@
 {
  "market": "at",
  "currency": "EUR",
- "date": "2027-01-01",
- "generatedAt": "2027-01-01T09:10:06Z",
+ "date": "2027-01-02",
+ "generatedAt": "2027-01-02T08:43:29Z",
  "status": "ok",
  "ok": true,
  "run": {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "startedAt": null,
-  "finishedAt": "2027-01-01T09:10:06Z",
+  "finishedAt": "2027-01-02T08:43:29Z",
   "durationSec": null,
   "offers": 67,
   "deals": 1,
   "priced": 35,
   "matched": 5,
-  "review": 9,
-  "unmatched": 38,
+  "review": 8,
+  "unmatched": 39,
   "ok": true
  },
- "lastSuccessfulRun": "2027-01-01",
- "pricesUpdated": "2027-01-01",
+ "lastSuccessfulRun": "2027-01-02",
+ "pricesUpdated": "2027-01-02",
  "sources": {
   "lidl_at": {
    "label": "lidl_at",
@@ -105,36 +105,6 @@
   "errors": []
  },
  "recentRuns": [
-  {
-   "date": "2026-12-19",
-   "market": "at",
-   "generatedAt": "2026-12-19T07:22:04Z",
-   "durationSec": null,
-   "status": "ok",
-   "ok": true,
-   "offers": 124,
-   "perSource": {
-    "lidl_at": 124
-   },
-   "matched": 13,
-   "review": 29,
-   "unmatched": 79,
-   "deals": 12,
-   "priced": 27,
-   "pairsPriced": 27,
-   "perStore": {
-    "billa": 0,
-    "spar": 0,
-    "interspar": 0,
-    "hofer": 0,
-    "lidl": 27,
-    "penny": 0,
-    "mpreis": 0
-   },
-   "stale": 20,
-   "dropped": 0,
-   "warnings": 0
-  },
   {
    "date": "2026-12-20",
    "market": "at",
@@ -509,6 +479,36 @@
    "matched": 5,
    "review": 9,
    "unmatched": 38,
+   "deals": 1,
+   "priced": 35,
+   "pairsPriced": 35,
+   "perStore": {
+    "billa": 0,
+    "spar": 0,
+    "interspar": 0,
+    "hofer": 0,
+    "lidl": 35,
+    "penny": 0,
+    "mpreis": 0
+   },
+   "stale": 31,
+   "dropped": 0,
+   "warnings": 0
+  },
+  {
+   "date": "2027-01-02",
+   "market": "at",
+   "generatedAt": "2027-01-02T08:43:29Z",
+   "durationSec": null,
+   "status": "ok",
+   "ok": true,
+   "offers": 67,
+   "perSource": {
+    "lidl_at": 67
+   },
+   "matched": 5,
+   "review": 8,
+   "unmatched": 39,
    "deals": 1,
    "priced": 35,
    "pairsPriced": 35,

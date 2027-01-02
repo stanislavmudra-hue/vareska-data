@@ -1,5 +1,5 @@
 {
- "date": "2027-01-01",
+ "date": "2027-01-02",
  "review": [
   {
    "ingredientId": "rajcata_cherry",
@@ -169,31 +169,6 @@
    "promo": true
   },
   {
-   "ingredientId": "maslo",
-   "store": "lidl",
-   "source": "lidl_at",
-   "title": "ALPENGUT Butterkäse in Scheiben",
-   "czkPerKg": 7.49,
-   "price": 5.99,
-   "validFrom": "2027-01-04",
-   "validTo": "2027-01-05",
-   "confidence": 0.671,
-   "status": "review",
-   "club": false,
-   "suggestions": [
-    {
-     "ingredientId": "maslo",
-     "score": 0.671,
-     "via": "Butter",
-     "nameCs": "máslo",
-     "name": "Butter"
-    }
-   ],
-   "pack": "800 g",
-   "url": "https://www.lidl.at/q/api/category/c/essen-trinken/s10068374?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
-   "promo": true
-  },
-  {
    "ingredientId": "proteinovy_prasek",
    "store": "lidl",
    "source": "lidl_at",
@@ -254,6 +229,30 @@
   }
  ],
  "unmatched": [
+  {
+   "store": "lidl",
+   "source": "lidl_at",
+   "title": "ALPENFEST Butterkäse in Scheiben",
+   "czkPerKg": 7.49,
+   "price": 5.99,
+   "validFrom": "2027-01-04",
+   "validTo": "2027-01-05",
+   "confidence": 0.571,
+   "status": "unmatched",
+   "club": false,
+   "suggestions": [
+    {
+     "ingredientId": "maslo",
+     "score": 0.571,
+     "via": "Butter",
+     "nameCs": "máslo",
+     "name": "Butter"
+    }
+   ],
+   "pack": "800 g",
+   "url": "https://www.lidl.at/q/api/category/c/essen-trinken/s10068374?assortment=AT&locale=de_AT&version=v2.0.0&fetchsize=200",
+   "promo": true
+  },
   {
    "store": "lidl",
    "source": "lidl_at",
@@ -957,6 +956,6 @@
    "promo": true
   }
  ],
- "reviewTotal": 9,
- "unmatchedTotal": 38
+ "reviewTotal": 8,
+ "unmatchedTotal": 39
 }
